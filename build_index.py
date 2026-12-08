@@ -34,9 +34,12 @@ PROWLARR_PATHS = ["definitions/v*/*.yml"]
 
 # Second-level labels under which the registrable domain has three labels.
 MULTI_PART_SUFFIXES = frozenset(
-    "co.uk org.uk ac.uk me.uk com.au net.au org.au co.nz co.jp ne.jp or.jp com.br "
-    "com.mx com.ar com.tr co.za co.in co.il com.cn com.hk com.sg com.tw".split()
-)
+    [
+        "co.uk", "org.uk", "ac.uk", "me.uk", "com.au", "net.au", "org.au", "co.nz", "co.jp", "ne.jp",
+        "or.jp", "com.br", "com.mx", "com.ar", "com.tr", "co.za", "co.in", "co.il", "com.cn", "com.hk",
+        "com.sg", "com.tw",
+    ]
+)  # fmt: skip
 URL_RE = re.compile(r"https?://[^\s'\",\]\)>]+")
 
 
@@ -90,7 +93,7 @@ def parse_yml(text: str) -> dict:
 
 
 def parse_cs(text: str, stem: str) -> dict:
-    chunks = re.findall(r"(?:SiteLink|LegacySiteLinks)\b[^=]*?\}\s*=\s*(.*?);", text, flags=re.S)
+    chunks = re.findall(r"(?:SiteLink|LegacySiteLinks)\b[^=]*?\}\s*=\s*(.*?);", text, flags=re.DOTALL)
     return {"id": stem, "name": stem, "domains": domains_in("\n".join(chunks)), "has_link": bool(chunks)}
 
 
@@ -205,7 +208,7 @@ def update(state: Path, data_url: str) -> None:
     sync_clone(JACKETT_URL, jackett)
     sync_clone(PROWLARR_URL, prowlarr)
     sync_clone(data_url, data)
-    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    today = dt.datetime.now(dt.UTC).strftime("%Y-%m-%d")
     index = build(jackett, prowlarr, today)
     if len(index["trackers"]) < 300:
         sys.exit(f"refusing to publish: only {len(index['trackers'])} trackers")
@@ -232,7 +235,7 @@ def main() -> None:
     u.add_argument("--data-url", default=DATA_URL)
     args = ap.parse_args()
     if args.cmd == "build":
-        today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+        today = dt.datetime.now(dt.UTC).strftime("%Y-%m-%d")
         index = build(args.jackett, args.prowlarr, today)
         args.out.write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"wrote {len(index['trackers'])} trackers to {args.out}")
