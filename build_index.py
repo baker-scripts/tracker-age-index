@@ -178,9 +178,7 @@ def merge(rows: list[dict]) -> list[dict]:
 
 
 def build(jackett: Path, prowlarr: Path, today: str) -> dict:
-    rows = collect(
-        jackett, "jackett", JACKETT_HISTORY_PATHS, [(JACKETT_YML_GLOB, "yml"), (JACKETT_CS_GLOB, "cs")]
-    )
+    rows = collect(jackett, "jackett", JACKETT_HISTORY_PATHS, [(JACKETT_YML_GLOB, "yml"), (JACKETT_CS_GLOB, "cs")])
     rows += collect(prowlarr, "prowlarr", PROWLARR_PATHS, [("definitions/v*/*.yml", "yml")])
     return {
         "version": 1,
