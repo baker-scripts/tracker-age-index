@@ -1,0 +1,6504 @@
+{
+ "version": 1,
+ "generated": "2026-12-08",
+ "sources": {
+  "jackett": "0bd98622b4bb7f42ed1e930f77eccf63b7ea1c8c",
+  "prowlarr": "b654d8d953398a6f7735bf57a0ef7420dff21d02"
+ },
+ "trackers": [
+  {
+   "id": "0dayfiles-api",
+   "name": "0DayFiles (API)",
+   "domains": [
+    "0dayfiles.net"
+   ],
+   "first_added": "2026-09-10",
+   "source": "jackett"
+  },
+  {
+   "id": "0daykiev",
+   "name": "0day.kiev",
+   "domains": [
+    "0day.community",
+    "kiev.ua"
+   ],
+   "first_added": "2019-08-05",
+   "source": "jackett"
+  },
+  {
+   "id": "0magnet",
+   "name": "0Magnet",
+   "domains": [
+    "0magnet.co",
+    "0magnet.com",
+    "13mag.net",
+    "16mag.net",
+    "9mag.net"
+   ],
+   "first_added": "2021-10-03",
+   "source": "prowlarr"
+  },
+  {
+   "id": "1337x",
+   "name": "1337x",
+   "domains": [
+    "1337x.gd",
+    "1337x.is",
+    "1337x.so",
+    "1337x.st",
+    "1337x.to",
+    "abcproxy.org",
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "proxyninja.net",
+    "proxyninja.org",
+    "torrentbay.st",
+    "torrentsbay.org",
+    "unblockit.download",
+    "unblockninja.com",
+    "x1337x.cc",
+    "x1337x.eu",
+    "x1337x.se",
+    "x1337x.ws"
+   ],
+   "first_added": "2017-09-18",
+   "source": "jackett"
+  },
+  {
+   "id": "13city",
+   "name": "13City",
+   "domains": [
+    "13city.org"
+   ],
+   "first_added": "2025-07-01",
+   "source": "prowlarr"
+  },
+  {
+   "id": "13city-api",
+   "name": "13City (API)",
+   "domains": [
+    "13city.org"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "1ptbar",
+   "name": "1ptbar",
+   "domains": [
+    "1ptba.com"
+   ],
+   "first_added": "2020-09-23",
+   "source": "jackett"
+  },
+  {
+   "id": "1ptbar-api",
+   "name": "1ptbar (API)",
+   "domains": [
+    "1ptba.com"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "3dtorrents",
+   "name": "3D Torrents",
+   "domains": [
+    "3dtorrents.org"
+   ],
+   "first_added": "2017-04-01",
+   "source": "jackett"
+  },
+  {
+   "id": "3dvault-api",
+   "name": "3D Vault (API)",
+   "domains": [
+    "3dvault.org"
+   ],
+   "first_added": "2026-08-30",
+   "source": "jackett"
+  },
+  {
+   "id": "4thd",
+   "name": "4thD",
+   "domains": [
+    "4thd.xyz"
+   ],
+   "first_added": "2019-08-04",
+   "source": "jackett"
+  },
+  {
+   "id": "52bt",
+   "name": "52BT",
+   "domains": [
+    "529075.xyz",
+    "529076.xyz",
+    "52btbt.icu"
+   ],
+   "first_added": "2024-03-28",
+   "source": "jackett"
+  },
+  {
+   "id": "52pt",
+   "name": "52PT",
+   "domains": [
+    "52pt.site"
+   ],
+   "first_added": "2020-01-01",
+   "source": "jackett"
+  },
+  {
+   "id": "abnormal-api",
+   "name": "Abnormal (API)",
+   "domains": [
+    "abn.lol",
+    "abnormal.ws"
+   ],
+   "first_added": "2026-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "abtorrents",
+   "name": "ABtorrents",
+   "domains": [
+    "abtorrents.me",
+    "abtorrents.xyz",
+    "usefultrash.net"
+   ],
+   "first_added": "2017-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "acgrip",
+   "name": "ACG.RIP",
+   "domains": [
+    "acg.rip"
+   ],
+   "first_added": "2019-02-13",
+   "source": "jackett"
+  },
+  {
+   "id": "acrossthetasman",
+   "name": "Across The Tasman",
+   "domains": [
+    "acrossthetasman.com"
+   ],
+   "first_added": "2021-02-12",
+   "source": "jackett"
+  },
+  {
+   "id": "aftershock",
+   "name": "Aftershock",
+   "domains": [
+    "aftershock-tracker.eu",
+    "aftershock-tracker.net",
+    "aftershock.hu"
+   ],
+   "first_added": "2019-03-11",
+   "source": "jackett"
+  },
+  {
+   "id": "agsvpt",
+   "name": "AGSVPT",
+   "domains": [
+    "agsvpt.cn",
+    "agsvpt.com"
+   ],
+   "first_added": "2024-01-04",
+   "source": "jackett"
+  },
+  {
+   "id": "aidoruonline",
+   "name": "Aidoru!Online",
+   "domains": [
+    "aidoru-online.me",
+    "aidoru-online.org"
+   ],
+   "first_added": "2020-09-11",
+   "source": "jackett"
+  },
+  {
+   "id": "aither-api",
+   "name": "Aither (API)",
+   "domains": [
+    "aither.cc"
+   ],
+   "first_added": "2021-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "alabala-api",
+   "name": "AlaBala (API)",
+   "domains": [
+    "alabala.net"
+   ],
+   "first_added": "2026-10-13",
+   "source": "jackett"
+  },
+  {
+   "id": "alingpt",
+   "name": "alingPT",
+   "domains": [
+    "aling.de"
+   ],
+   "first_added": "2025-10-11",
+   "source": "jackett"
+  },
+  {
+   "id": "alingpt-api",
+   "name": "alingPT (API)",
+   "domains": [
+    "aling.de"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "AlphaRatio",
+   "name": "AlphaRatio",
+   "domains": [
+    "alpharatio.cc"
+   ],
+   "first_added": "2015-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "amigosshare",
+   "name": "Amigos Share Club",
+   "domains": [
+    "amigos-share.club"
+   ],
+   "first_added": "2019-02-12",
+   "source": "jackett"
+  },
+  {
+   "id": "anibt",
+   "name": "Anibt",
+   "domains": [
+    "anibt.net"
+   ],
+   "first_added": "2026-07-18",
+   "source": "jackett"
+  },
+  {
+   "id": "AniDUB",
+   "name": "AniDUB",
+   "domains": [
+    "anidub.com"
+   ],
+   "first_added": "2019-06-15",
+   "source": "jackett"
+  },
+  {
+   "id": "Anilibria",
+   "name": "Anilibria",
+   "domains": [
+    "aniliberty.top"
+   ],
+   "first_added": "2020-10-17",
+   "source": "jackett"
+  },
+  {
+   "id": "animebybelka",
+   "name": "Anime by Belka",
+   "domains": [
+    "anibelka.com"
+   ],
+   "first_added": "2026-02-27",
+   "source": "jackett"
+  },
+  {
+   "id": "AnimeBytes",
+   "name": "AnimeBytes",
+   "domains": [
+    "animebytes.tv"
+   ],
+   "first_added": "2015-06-28",
+   "source": "jackett"
+  },
+  {
+   "id": "animelayer",
+   "name": "AnimeLayer",
+   "domains": [
+    "animelayer.ru"
+   ],
+   "first_added": "2021-12-15",
+   "source": "jackett"
+  },
+  {
+   "id": "animetorrentsro",
+   "name": "AnimeTorrents.ro",
+   "domains": [
+    "animetorrents.io",
+    "animetorrents.ro"
+   ],
+   "first_added": "2023-10-18",
+   "source": "jackett"
+  },
+  {
+   "id": "animetosho-xyz",
+   "name": "Anime Tosho",
+   "domains": [
+    "animetosho.net",
+    "animetosho.xyz"
+   ],
+   "first_added": "2026-05-20",
+   "source": "jackett"
+  },
+  {
+   "id": "animeworld-api",
+   "name": "AnimeWorld (API)",
+   "domains": [
+    "animeworld.cx"
+   ],
+   "first_added": "2021-10-23",
+   "source": "jackett"
+  },
+  {
+   "id": "AnimeZ",
+   "name": "AnimeZ",
+   "domains": [
+    "animez.to"
+   ],
+   "first_added": "2026-03-13",
+   "source": "jackett"
+  },
+  {
+   "id": "aniRena",
+   "name": "AniRena",
+   "domains": [
+    "anirena.com"
+   ],
+   "first_added": "2017-05-22",
+   "source": "jackett"
+  },
+  {
+   "id": "anisource",
+   "name": "AniSource",
+   "domains": [
+    "asnet.pw"
+   ],
+   "first_added": "2020-04-27",
+   "source": "jackett"
+  },
+  {
+   "id": "anthelion-api",
+   "name": "Anthelion (API)",
+   "domains": [
+    "anthelion.me"
+   ],
+   "first_added": "2022-08-08",
+   "source": "jackett"
+  },
+  {
+   "id": "arabafenice",
+   "name": "ArabaFenice",
+   "domains": [
+    "arabafenice.me"
+   ],
+   "first_added": "2017-02-13",
+   "source": "jackett"
+  },
+  {
+   "id": "arabicsource-api",
+   "name": "ArabicSource (API)",
+   "domains": [
+    "arabicsource.net"
+   ],
+   "first_added": "2025-12-28",
+   "source": "jackett"
+  },
+  {
+   "id": "arabp2p",
+   "name": "ArabP2P",
+   "domains": [
+    "arabp2p.com",
+    "arabp2p.net"
+   ],
+   "first_added": "2020-04-21",
+   "source": "jackett"
+  },
+  {
+   "id": "arabscene",
+   "name": "ArabScene",
+   "domains": [
+    "arabscene.me"
+   ],
+   "first_added": "2026-01-16",
+   "source": "jackett"
+  },
+  {
+   "id": "arabtorrents",
+   "name": "ArabTorrents",
+   "domains": [
+    "arab-torrents.net"
+   ],
+   "first_added": "2023-03-01",
+   "source": "jackett"
+  },
+  {
+   "id": "asiancinema",
+   "name": "AsianCinema",
+   "domains": [
+    "asiancinema.me",
+    "eiga.moi"
+   ],
+   "first_added": "2018-12-29",
+   "source": "jackett"
+  },
+  {
+   "id": "asiandvdclub",
+   "name": "AsianDVDClub",
+   "domains": [
+    "asiandvdclub.org"
+   ],
+   "first_added": "2017-02-06",
+   "source": "jackett"
+  },
+  {
+   "id": "astratorrent",
+   "name": "AstraTorrent",
+   "domains": [
+    "astratorrent.la"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "audiences",
+   "name": "Audiences",
+   "domains": [
+    "audiences.me"
+   ],
+   "first_added": "2022-04-20",
+   "source": "jackett"
+  },
+  {
+   "id": "AudioBookBay",
+   "name": "AudioBookBay",
+   "domains": [
+    "audiobookbay.lu"
+   ],
+   "first_added": "2018-09-17",
+   "source": "jackett"
+  },
+  {
+   "id": "audionews",
+   "name": "AudioNews",
+   "domains": [
+    "audionews.org"
+   ],
+   "first_added": "2019-02-08",
+   "source": "jackett"
+  },
+  {
+   "id": "aussierules",
+   "name": "Aussierul.es",
+   "domains": [
+    "aussierul.es"
+   ],
+   "first_added": "2021-03-29",
+   "source": "jackett"
+  },
+  {
+   "id": "AvistaZ",
+   "name": "AvistaZ",
+   "domains": [
+    "avistaz.to"
+   ],
+   "first_added": "2015-08-23",
+   "source": "jackett"
+  },
+  {
+   "id": "azusa",
+   "name": "Azusa (梓喵)",
+   "domains": [
+    "azusa.wiki"
+   ],
+   "first_added": "2023-06-19",
+   "source": "jackett"
+  },
+  {
+   "id": "backups",
+   "name": "Back-ups",
+   "domains": [
+    "back-ups.me"
+   ],
+   "first_added": "2017-09-15",
+   "source": "jackett"
+  },
+  {
+   "id": "BakaBT",
+   "name": "BakaBT",
+   "domains": [
+    "bakabt.me"
+   ],
+   "first_added": "2015-07-26",
+   "source": "jackett"
+  },
+  {
+   "id": "bangumi-moe",
+   "name": "Bangumi Moe",
+   "domains": [
+    "bangumi.moe"
+   ],
+   "first_added": "2021-10-21",
+   "source": "jackett"
+  },
+  {
+   "id": "baozipt",
+   "name": "baoziPT",
+   "domains": [
+    "t-baozi.cc"
+   ],
+   "first_added": "2025-12-28",
+   "source": "jackett"
+  },
+  {
+   "id": "baozipt-api",
+   "name": "baoziPT (API)",
+   "domains": [
+    "t-baozi.cc"
+   ],
+   "first_added": "2026-09-29",
+   "source": "jackett"
+  },
+  {
+   "id": "beload",
+   "name": "Beload",
+   "domains": [
+    "beload.org"
+   ],
+   "first_added": "2023-10-30",
+   "source": "jackett"
+  },
+  {
+   "id": "best-torrents",
+   "name": "Best-Torrents",
+   "domains": [
+    "best-torrents.com"
+   ],
+   "first_added": "2024-08-10",
+   "source": "jackett"
+  },
+  {
+   "id": "bestcore",
+   "name": "Best-Core",
+   "domains": [
+    "best-core.info"
+   ],
+   "first_added": "2021-11-09",
+   "source": "jackett"
+  },
+  {
+   "id": "BeyondHDAPI",
+   "name": "BeyondHDAPI",
+   "domains": [
+    "beyond-hd.me"
+   ],
+   "first_added": "2021-05-05",
+   "source": "jackett"
+  },
+  {
+   "id": "bibliotik",
+   "name": "Bibliotik",
+   "domains": [
+    "bibliotik.me"
+   ],
+   "first_added": "2020-01-05",
+   "source": "jackett"
+  },
+  {
+   "id": "BigBbs",
+   "name": "BigBbs",
+   "domains": [
+    "bigbbs.eu"
+   ],
+   "first_added": "2025-12-29",
+   "source": "jackett"
+  },
+  {
+   "id": "bigcore",
+   "name": "BigCore",
+   "domains": [
+    "bigcore.eu"
+   ],
+   "first_added": "2025-07-12",
+   "source": "jackett"
+  },
+  {
+   "id": "bigfangroup",
+   "name": "BigFANGroup",
+   "domains": [
+    "bigfangroup.org",
+    "freebfg.org"
+   ],
+   "first_added": "2019-10-31",
+   "source": "jackett"
+  },
+  {
+   "id": "binarybay",
+   "name": "BinaryBay",
+   "domains": [
+    "binarybay.cc"
+   ],
+   "first_added": "2026-10-25",
+   "source": "jackett"
+  },
+  {
+   "id": "bitagent",
+   "name": "BitAgent",
+   "domains": [
+    "bit-agent.org"
+   ],
+   "first_added": "2026-10-03",
+   "source": "jackett"
+  },
+  {
+   "id": "bitbazis",
+   "name": "Bit-Bázis",
+   "domains": [
+    "bitbazis.net"
+   ],
+   "first_added": "2021-11-10",
+   "source": "jackett"
+  },
+  {
+   "id": "bitded",
+   "name": "Bitded",
+   "domains": [
+    "dedbit.com"
+   ],
+   "first_added": "2021-07-16",
+   "source": "jackett"
+  },
+  {
+   "id": "bitgamer",
+   "name": "bitGAMER",
+   "domains": [
+    "bitgamer.ch"
+   ],
+   "first_added": "2025-03-13",
+   "source": "jackett"
+  },
+  {
+   "id": "BitHDTV",
+   "name": "BitHDTV",
+   "domains": [
+    "bit-hdtv.com"
+   ],
+   "first_added": "2015-04-19",
+   "source": "jackett"
+  },
+  {
+   "id": "bithumen",
+   "name": "BitHUmen",
+   "domains": [
+    "bithumen.be"
+   ],
+   "first_added": "2017-01-05",
+   "source": "jackett"
+  },
+  {
+   "id": "bitmagnet",
+   "name": "BitMagnet (Local DHT)",
+   "domains": [
+    "127.0.0.1",
+    "bitmagnet"
+   ],
+   "first_added": "2024-03-14",
+   "source": "jackett"
+  },
+  {
+   "id": "bitporn",
+   "name": "BitPorn (API)",
+   "domains": [
+    "bitporn.eu"
+   ],
+   "first_added": "2023-11-04",
+   "source": "jackett"
+  },
+  {
+   "id": "Bittorrentfiles",
+   "name": "Bittorrentfiles",
+   "domains": [
+    "bittorrentfiles.me"
+   ],
+   "first_added": "2018-01-21",
+   "source": "jackett"
+  },
+  {
+   "id": "bitturk",
+   "name": "BiTTuRK",
+   "domains": [
+    "bitturk.net"
+   ],
+   "first_added": "2019-02-20",
+   "source": "jackett"
+  },
+  {
+   "id": "bjshare",
+   "name": "BJ-Share",
+   "domains": [
+    "bj-share.info",
+    "bj-share.me"
+   ],
+   "first_added": "2016-10-29",
+   "source": "jackett"
+  },
+  {
+   "id": "blueroms",
+   "name": "BlueRoms",
+   "domains": [
+    "blueroms.ws"
+   ],
+   "first_added": "2024-09-06",
+   "source": "prowlarr"
+  },
+  {
+   "id": "bluetorrents",
+   "name": "BlueTorrents",
+   "domains": [
+    "bluetorrents.com"
+   ],
+   "first_added": "2026-02-09",
+   "source": "jackett"
+  },
+  {
+   "id": "bluraytracker",
+   "name": "BlurayTracker",
+   "domains": [
+    "bluraytracker.cz"
+   ],
+   "first_added": "2024-07-02",
+   "source": "prowlarr"
+  },
+  {
+   "id": "blutopia-api",
+   "name": "Blutopia (API)",
+   "domains": [
+    "blutopia.cc",
+    "blutopia.xyz"
+   ],
+   "first_added": "2021-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "booktracker",
+   "name": "BookTracker",
+   "domains": [
+    "booktracker.org"
+   ],
+   "first_added": "2019-08-18",
+   "source": "jackett"
+  },
+  {
+   "id": "bootytape",
+   "name": "BootyTape",
+   "domains": [
+    "bootytape.com"
+   ],
+   "first_added": "2020-10-27",
+   "source": "jackett"
+  },
+  {
+   "id": "borgzelle",
+   "name": "Borgzelle",
+   "domains": [
+    "borgzelle.borg"
+   ],
+   "first_added": "2020-10-18",
+   "source": "jackett"
+  },
+  {
+   "id": "boxingtorrents",
+   "name": "Boxing Torrents",
+   "domains": [
+    "tc-boxing.com"
+   ],
+   "first_added": "2020-02-28",
+   "source": "jackett"
+  },
+  {
+   "id": "BrasilTracker",
+   "name": "BrasilTracker",
+   "domains": [
+    "brasiltracker.org"
+   ],
+   "first_added": "2018-03-23",
+   "source": "jackett"
+  },
+  {
+   "id": "BroadcasTheNet",
+   "name": "BroadcasTheNet",
+   "domains": [
+    "broadcasthe.net"
+   ],
+   "first_added": "2015-09-24",
+   "source": "jackett"
+  },
+  {
+   "id": "BrokenStones",
+   "name": "BrokenStones",
+   "domains": [
+    "brokenstones.is"
+   ],
+   "first_added": "2017-05-19",
+   "source": "jackett"
+  },
+  {
+   "id": "btarg",
+   "name": "BTArg",
+   "domains": [
+    "btarg.com.ar"
+   ],
+   "first_added": "2023-10-04",
+   "source": "jackett"
+  },
+  {
+   "id": "btdirectory",
+   "name": "BTdirectory",
+   "domains": [
+    "btmulu.asia",
+    "btmulu.beauty",
+    "btmulu.cfd",
+    "btmulu.cyou",
+    "btmulu.digital",
+    "btmulu.help",
+    "btmulu.live",
+    "btmulu.one",
+    "btmulu.pw",
+    "btmulu.quest",
+    "btmulu.work"
+   ],
+   "first_added": "2024-07-30",
+   "source": "jackett"
+  },
+  {
+   "id": "btetree",
+   "name": "BT.etree",
+   "domains": [
+    "etree.org"
+   ],
+   "first_added": "2019-11-27",
+   "source": "jackett"
+  },
+  {
+   "id": "btnext",
+   "name": "BTNext",
+   "domains": [
+    "btnext.com"
+   ],
+   "first_added": "2017-02-06",
+   "source": "jackett"
+  },
+  {
+   "id": "btschool",
+   "name": "BTSCHOOL",
+   "domains": [
+    "btschool.club"
+   ],
+   "first_added": "2019-07-31",
+   "source": "jackett"
+  },
+  {
+   "id": "bwtorrents",
+   "name": "BwTorrents",
+   "domains": [
+    "bwtorrents.cc",
+    "bwtorrents.co",
+    "bwtorrents.fun",
+    "bwtorrents.life",
+    "bwtorrents.live",
+    "bwtorrents.pro",
+    "bwtorrents.tv",
+    "bwtorrents.us",
+    "bwtorrents.xyz"
+   ],
+   "first_added": "2020-05-12",
+   "source": "jackett"
+  },
+  {
+   "id": "byrbt",
+   "name": "BYRBT",
+   "domains": [
+    "byr.pt"
+   ],
+   "first_added": "2021-11-13",
+   "source": "prowlarr"
+  },
+  {
+   "id": "byrutor",
+   "name": "Byrutor",
+   "domains": [
+    "byrut.org",
+    "byrutdb.org",
+    "byrutgame.org",
+    "byruthub.org",
+    "byrutor.org",
+    "thebyrut.org"
+   ],
+   "first_added": "2020-10-18",
+   "source": "jackett"
+  },
+  {
+   "id": "c411",
+   "name": "C411",
+   "domains": [
+    "c411.org"
+   ],
+   "first_added": "2026-01-03",
+   "source": "jackett"
+  },
+  {
+   "id": "cangbaoge",
+   "name": "cangbaoge (CBG)",
+   "domains": [
+    "cangbao.ge"
+   ],
+   "first_added": "2025-10-11",
+   "source": "jackett"
+  },
+  {
+   "id": "capybarabr",
+   "name": "CapybaraBR (API)",
+   "domains": [
+    "capybarabr.com"
+   ],
+   "first_added": "2024-04-09",
+   "source": "jackett"
+  },
+  {
+   "id": "carpathians",
+   "name": "Carpathians",
+   "domains": [
+    "mycarpathians.net"
+   ],
+   "first_added": "2017-02-27",
+   "source": "jackett"
+  },
+  {
+   "id": "carpt",
+   "name": "CarPT",
+   "domains": [
+    "carpt.net"
+   ],
+   "first_added": "2022-07-20",
+   "source": "prowlarr"
+  },
+  {
+   "id": "cathoderaytube",
+   "name": "Cathode-Ray.Tube",
+   "domains": [
+    "cathode-ray.tube"
+   ],
+   "first_added": "2021-08-26",
+   "source": "jackett"
+  },
+  {
+   "id": "catorrent",
+   "name": "Catorrent",
+   "domains": [
+    "catorrent.net",
+    "catorrent.org"
+   ],
+   "first_added": "2021-03-09",
+   "source": "jackett"
+  },
+  {
+   "id": "ceskeforum",
+   "name": "CeskeForum",
+   "domains": [
+    "ceskeforum.com"
+   ],
+   "first_added": "2021-07-15",
+   "source": "jackett"
+  },
+  {
+   "id": "cgpeers",
+   "name": "CGPeers",
+   "domains": [
+    "cgpeers.com",
+    "cgpeers.to"
+   ],
+   "first_added": "2017-02-02",
+   "source": "jackett"
+  },
+  {
+   "id": "chdbits",
+   "name": "CHDBits",
+   "domains": [
+    "chdbits.co",
+    "ptchdbits.co"
+   ],
+   "first_added": "2016-12-30",
+   "source": "jackett"
+  },
+  {
+   "id": "cinemageddon",
+   "name": "Cinemageddon",
+   "domains": [
+    "cinemageddon.net"
+   ],
+   "first_added": "2017-03-22",
+   "source": "jackett"
+  },
+  {
+   "id": "cinemamovies",
+   "name": "CinemaMovieS_ZT",
+   "domains": [
+    "cinemamovies.pl"
+   ],
+   "first_added": "2019-12-24",
+   "source": "jackett"
+  },
+  {
+   "id": "cinematik",
+   "name": "Cinematik (API)",
+   "domains": [
+    "cinematik.net"
+   ],
+   "first_added": "2017-03-22",
+   "source": "jackett"
+  },
+  {
+   "id": "CinemaZ",
+   "name": "CinemaZ",
+   "domains": [
+    "cinemaz.to"
+   ],
+   "first_added": "2016-09-11",
+   "source": "jackett"
+  },
+  {
+   "id": "clearjav-api",
+   "name": "ClearJAV (API)",
+   "domains": [
+    "clearjav.com"
+   ],
+   "first_added": "2025-06-21",
+   "source": "jackett"
+  },
+  {
+   "id": "coastalcrew",
+   "name": "Coastal-Music-Crew",
+   "domains": [
+    "bounceme.net"
+   ],
+   "first_added": "2021-01-10",
+   "source": "jackett"
+  },
+  {
+   "id": "comicat",
+   "name": "comicat",
+   "domains": [
+    "comicat.org"
+   ],
+   "first_added": "2021-04-07",
+   "source": "jackett"
+  },
+  {
+   "id": "concertos",
+   "name": "Concertos (API)",
+   "domains": [
+    "concertos.live"
+   ],
+   "first_added": "2019-10-09",
+   "source": "jackett"
+  },
+  {
+   "id": "crabpt",
+   "name": "CrabPT (蟹黄堡)",
+   "domains": [
+    "crabpt.vip"
+   ],
+   "first_added": "2024-03-13",
+   "source": "jackett"
+  },
+  {
+   "id": "crabpt-api",
+   "name": "CrabPT (蟹黄堡) (API)",
+   "domains": [
+    "crabpt.vip"
+   ],
+   "first_added": "2026-09-29",
+   "source": "jackett"
+  },
+  {
+   "id": "crackingpatching",
+   "name": "CrackingPatching",
+   "domains": [
+    "crackingpatching.com"
+   ],
+   "first_added": "2022-02-28",
+   "source": "prowlarr"
+  },
+  {
+   "id": "crazyspirits-api",
+   "name": "CrazySpirits (API)",
+   "domains": [
+    "crazyspirits.ca",
+    "crazyspirits.com"
+   ],
+   "first_added": "2026-04-01",
+   "source": "jackett"
+  },
+  {
+   "id": "crnaberza",
+   "name": "CrnaBerza",
+   "domains": [
+    "crnaberza.com"
+   ],
+   "first_added": "2019-02-13",
+   "source": "jackett"
+  },
+  {
+   "id": "crnaberza2fa",
+   "name": "CrnaBerza2FA",
+   "domains": [
+    "crnaberza.com"
+   ],
+   "first_added": "2026-04-02",
+   "source": "prowlarr"
+  },
+  {
+   "id": "crt2fa",
+   "name": "CRT2FA",
+   "domains": [
+    "cathode-ray.tube"
+   ],
+   "first_added": "2021-09-05",
+   "source": "jackett"
+  },
+  {
+   "id": "Crumbs",
+   "name": "Crumbs",
+   "domains": [
+    "crumbs.wtf"
+   ],
+   "first_added": "2026-12-07",
+   "source": "jackett"
+  },
+  {
+   "id": "cspt",
+   "name": "Caishen (财神)",
+   "domains": [
+    "cspt.top"
+   ],
+   "first_added": "2025-04-11",
+   "source": "prowlarr"
+  },
+  {
+   "id": "cyanbug",
+   "name": "cyanbug (大青虫)",
+   "domains": [
+    "cyanbug.net"
+   ],
+   "first_added": "2024-06-11",
+   "source": "jackett"
+  },
+  {
+   "id": "cyanbug-api",
+   "name": "cyanbug (大青虫) (API)",
+   "domains": [
+    "cyanbug.net"
+   ],
+   "first_added": "2026-11-11",
+   "source": "jackett"
+  },
+  {
+   "id": "cyclingarchiveclub",
+   "name": "CyclingArchiveClub",
+   "domains": [
+    "cyclingarchive.club"
+   ],
+   "first_added": "2026-05-14",
+   "source": "jackett"
+  },
+  {
+   "id": "czteam-api",
+   "name": "CZTeam (API)",
+   "domains": [
+    "czteam.me"
+   ],
+   "first_added": "2026-05-10",
+   "source": "jackett"
+  },
+  {
+   "id": "damagnet",
+   "name": "DaMagNet",
+   "domains": [
+    "damag.net"
+   ],
+   "first_added": "2025-04-08",
+   "source": "prowlarr"
+  },
+  {
+   "id": "danishbits-api",
+   "name": "DanishBits (API)",
+   "domains": [
+    "danishbits.me"
+   ],
+   "first_added": "2026-09-04",
+   "source": "jackett"
+  },
+  {
+   "id": "darkpeers-api",
+   "name": "Darkpeers (API)",
+   "domains": [
+    "darkpeers.org"
+   ],
+   "first_added": "2025-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "dasunerwartete",
+   "name": "Das Unerwartete",
+   "domains": [
+    "dasunerwartete.biz"
+   ],
+   "first_added": "2019-03-24",
+   "source": "jackett"
+  },
+  {
+   "id": "dasunerwartete-api",
+   "name": "Das Unerwartete (API)",
+   "domains": [
+    "dasunerwartete.biz"
+   ],
+   "first_added": "2025-11-08",
+   "source": "jackett"
+  },
+  {
+   "id": "datascene-api",
+   "name": "DataScene (API)",
+   "domains": [
+    "datascene.net",
+    "datascene.xyz"
+   ],
+   "first_added": "2021-10-23",
+   "source": "jackett"
+  },
+  {
+   "id": "daxiangjiao",
+   "name": "DaXiangJiao (大香蕉)",
+   "domains": [
+    "daxiangjiao.org"
+   ],
+   "first_added": "2026-07-13",
+   "source": "prowlarr"
+  },
+  {
+   "id": "daxiangjiao-api",
+   "name": "DaXiangJiao (大香蕉) (API)",
+   "domains": [
+    "daxiangjiao.org"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "deep-water-api",
+   "name": "Deep-Water (API)",
+   "domains": [
+    "deep-water.info"
+   ],
+   "first_added": "2026-11-01",
+   "source": "jackett"
+  },
+  {
+   "id": "deildu",
+   "name": "Deildu",
+   "domains": [
+    "deildu.net",
+    "icetracker.org"
+   ],
+   "first_added": "2017-05-16",
+   "source": "jackett"
+  },
+  {
+   "id": "depthstudio",
+   "name": "Depth Studio",
+   "domains": [
+    "dstudio.me"
+   ],
+   "first_added": "2026-06-22",
+   "source": "jackett"
+  },
+  {
+   "id": "depthstudio-api",
+   "name": "Depth Studio (API)",
+   "domains": [
+    "dstudio.me"
+   ],
+   "first_added": "2026-09-29",
+   "source": "jackett"
+  },
+  {
+   "id": "DesiGaane",
+   "name": "DesiGaane",
+   "domains": [
+    "desigaane.rocks"
+   ],
+   "first_added": "2026-04-04",
+   "source": "jackett"
+  },
+  {
+   "id": "desitorrents-api",
+   "name": "DesiTorrents (API)",
+   "domains": [
+    "desitorrents.rocks",
+    "desitorrents.tv",
+    "torrent.desi"
+   ],
+   "first_added": "2021-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "devil-torrents",
+   "name": "Devil-Torrents",
+   "domains": [
+    "devil-torrents.pl"
+   ],
+   "first_added": "2023-01-31",
+   "source": "jackett"
+  },
+  {
+   "id": "diablotorrent",
+   "name": "Diablo Torrent",
+   "domains": [
+    "diablotorrent.net"
+   ],
+   "first_added": "2017-02-08",
+   "source": "jackett"
+  },
+  {
+   "id": "DICMusic",
+   "name": "DICMusic",
+   "domains": [
+    "dicmusic.com"
+   ],
+   "first_added": "2020-07-08",
+   "source": "jackett"
+  },
+  {
+   "id": "digitalcore-api",
+   "name": "DigitalCore (API)",
+   "domains": [
+    "digitalcore.club"
+   ],
+   "first_added": "2021-10-27",
+   "source": "jackett"
+  },
+  {
+   "id": "dimeadozen",
+   "name": "DimeADozen",
+   "domains": [
+    "dimeadozen.org"
+   ],
+   "first_added": "2020-04-12",
+   "source": "jackett"
+  },
+  {
+   "id": "dirtybytes-api",
+   "name": "DirtyBytes (API)",
+   "domains": [
+    "dirtybytes.net"
+   ],
+   "first_added": "2026-10-03",
+   "source": "jackett"
+  },
+  {
+   "id": "discfan",
+   "name": "DiscFan",
+   "domains": [
+    "discfan.net"
+   ],
+   "first_added": "2021-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "discfan-api",
+   "name": "DiscFan (API)",
+   "domains": [
+    "discfan.net"
+   ],
+   "first_added": "2026-10-14",
+   "source": "prowlarr"
+  },
+  {
+   "id": "DivxTotal",
+   "name": "DivxTotal",
+   "domains": [
+    "divxtotal.foo"
+   ],
+   "first_added": "2020-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "dmhy",
+   "name": "dmhy",
+   "domains": [
+    "dmhy.org"
+   ],
+   "first_added": "2019-08-06",
+   "source": "jackett"
+  },
+  {
+   "id": "docspedia",
+   "name": "DocsPedia",
+   "domains": [
+    "docspedia.world"
+   ],
+   "first_added": "2021-10-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "DonTorrent",
+   "name": "DonTorrent",
+   "domains": [
+    "dontorrent.bargains"
+   ],
+   "first_added": "2022-01-13",
+   "source": "jackett"
+  },
+  {
+   "id": "draupnirr",
+   "name": "Draupnirr",
+   "domains": [
+    "draupnirr.xyz",
+    "yggrasil.xyz"
+   ],
+   "first_added": "2026-08-31",
+   "source": "jackett"
+  },
+  {
+   "id": "dreadvault-api",
+   "name": "DreadVault (API)",
+   "domains": [
+    "dreadvault.org"
+   ],
+   "first_added": "2026-08-24",
+   "source": "jackett"
+  },
+  {
+   "id": "dreamingtree",
+   "name": "DreamingTree",
+   "domains": [
+    "dreamingtree.org"
+   ],
+   "first_added": "2023-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "drugari",
+   "name": "Drugari",
+   "domains": [
+    "drugari.org"
+   ],
+   "first_added": "2023-06-19",
+   "source": "jackett"
+  },
+  {
+   "id": "ds-reloaded",
+   "name": "DS-Reloaded",
+   "domains": [
+    "dark-shadow.me",
+    "dark-shadow.ml",
+    "ds-reloaded.com"
+   ],
+   "first_added": "2026-03-23",
+   "source": "jackett"
+  },
+  {
+   "id": "dubhe",
+   "name": "dubhe (天枢)",
+   "domains": [
+    "dubhe.site"
+   ],
+   "first_added": "2026-01-08",
+   "source": "jackett"
+  },
+  {
+   "id": "dxp",
+   "name": "DXP",
+   "domains": [
+    "dxp.ru"
+   ],
+   "first_added": "2019-11-19",
+   "source": "jackett"
+  },
+  {
+   "id": "ebookbay",
+   "name": "EBookBay",
+   "domains": [
+    "ebb.la"
+   ],
+   "first_added": "2023-02-08",
+   "source": "jackett"
+  },
+  {
+   "id": "ehentai",
+   "name": "E-Hentai",
+   "domains": [
+    "e-hentai.org"
+   ],
+   "first_added": "2020-04-28",
+   "source": "jackett"
+  },
+  {
+   "id": "electro-torrent",
+   "name": "Electro-Torrent",
+   "domains": [
+    "electro-torrent.pl"
+   ],
+   "first_added": "2023-02-01",
+   "source": "jackett"
+  },
+  {
+   "id": "empornium",
+   "name": "Empornium",
+   "domains": [
+    "emparadise.rs",
+    "empornium.is",
+    "empornium.me",
+    "empornium.sx"
+   ],
+   "first_added": "2018-01-05",
+   "source": "jackett"
+  },
+  {
+   "id": "empornium2fa",
+   "name": "Empornium2FA",
+   "domains": [
+    "emparadise.rs",
+    "empornium.is",
+    "empornium.me",
+    "empornium.sx"
+   ],
+   "first_added": "2020-05-15",
+   "source": "jackett"
+  },
+  {
+   "id": "emuwarez",
+   "name": "eMuwarez (API)",
+   "domains": [
+    "emu-warez.com",
+    "emuwarez.com",
+    "emuwarez.it"
+   ],
+   "first_added": "2024-12-23",
+   "source": "jackett"
+  },
+  {
+   "id": "EpubLibre",
+   "name": "EpubLibre",
+   "domains": [
+    "epublibre.org"
+   ],
+   "first_added": "2020-03-15",
+   "source": "jackett"
+  },
+  {
+   "id": "EraiRaws",
+   "name": "EraiRaws",
+   "domains": [
+    "erai-raws.info"
+   ],
+   "first_added": "2021-04-18",
+   "source": "jackett"
+  },
+  {
+   "id": "estone",
+   "name": "eStone",
+   "domains": [
+    "estone.cc"
+   ],
+   "first_added": "2017-01-17",
+   "source": "jackett"
+  },
+  {
+   "id": "ex-torrenty",
+   "name": "Ex-torrenty",
+   "domains": [
+    "ex-torrenty.org"
+   ],
+   "first_added": "2023-03-19",
+   "source": "jackett"
+  },
+  {
+   "id": "exitorrent-org",
+   "name": "exitorrent.org",
+   "domains": [
+    "exitorrent.org"
+   ],
+   "first_added": "2023-09-23",
+   "source": "jackett"
+  },
+  {
+   "id": "exkinoray",
+   "name": "ExKinoRay",
+   "domains": [
+    "exkinoray.fun",
+    "exkinoray.ru",
+    "exkinoray.tv"
+   ],
+   "first_added": "2020-02-28",
+   "source": "jackett"
+  },
+  {
+   "id": "ExoticaZ",
+   "name": "ExoticaZ",
+   "domains": [
+    "exoticaz.to"
+   ],
+   "first_added": "2018-02-09",
+   "source": "jackett"
+  },
+  {
+   "id": "explosiv-world",
+   "name": "Explosiv-World",
+   "domains": [
+    "explosiv-world.biz",
+    "hopto.org",
+    "torrent-explosiv.eu",
+    "torrent-explosiv.me"
+   ],
+   "first_added": "2023-06-18",
+   "source": "prowlarr"
+  },
+  {
+   "id": "extratorrent-st",
+   "name": "ExtraTorrent.st",
+   "domains": [
+    "extratorrent.st",
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "nocensor.cloud",
+    "proxyninja.net",
+    "proxyninja.org",
+    "unblockit.download"
+   ],
+   "first_added": "2021-10-10",
+   "source": "prowlarr"
+  },
+  {
+   "id": "extremebits",
+   "name": "ExtremeBits",
+   "domains": [
+    "extremebits.net"
+   ],
+   "first_added": "2020-05-30",
+   "source": "jackett"
+  },
+  {
+   "id": "eztv",
+   "name": "EZTV",
+   "domains": [
+    "abcproxy.org",
+    "eztv.ag",
+    "eztv.ch",
+    "eztv.io",
+    "eztv.it",
+    "eztv.li",
+    "eztv.re",
+    "eztv.tf",
+    "eztv.wf",
+    "eztv.yt",
+    "eztv1.xyz",
+    "eztvx.to",
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "nocensor.cloud",
+    "proxyninja.org",
+    "unblockit.download",
+    "unblockninja.com"
+   ],
+   "first_added": "2017-01-24",
+   "source": "jackett"
+  },
+  {
+   "id": "eztvl",
+   "name": "EZTVL",
+   "domains": [
+    "abcproxy.org",
+    "eztv.ag",
+    "eztv.ch",
+    "eztv.io",
+    "eztv.it",
+    "eztv.li",
+    "eztv.re",
+    "eztv.tf",
+    "eztv.wf",
+    "eztv.yt",
+    "eztv1.xyz",
+    "eztvx.to",
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "nocensor.cloud",
+    "proxyninja.org",
+    "unblockit.download",
+    "unblockninja.com"
+   ],
+   "first_added": "2025-08-09",
+   "source": "jackett"
+  },
+  {
+   "id": "f1carreras-api",
+   "name": "F1Carreras (API)",
+   "domains": [
+    "f1carreras.xyz"
+   ],
+   "first_added": "2024-04-24",
+   "source": "jackett"
+  },
+  {
+   "id": "fanoin",
+   "name": "FANO.IN",
+   "domains": [
+    "fano.in"
+   ],
+   "first_added": "2016-12-21",
+   "source": "jackett"
+  },
+  {
+   "id": "fappaizuri",
+   "name": "Fappaizuri",
+   "domains": [
+    "fappaizuri.me"
+   ],
+   "first_added": "2023-06-08",
+   "source": "jackett"
+  },
+  {
+   "id": "fappaizuri2fa",
+   "name": "Fappaizuri2FA",
+   "domains": [
+    "fappaizuri.me"
+   ],
+   "first_added": "2025-12-25",
+   "source": "prowlarr"
+  },
+  {
+   "id": "femdomcult",
+   "name": "Femdomcult",
+   "domains": [
+    "femdomcult.org"
+   ],
+   "first_added": "2018-02-06",
+   "source": "jackett"
+  },
+  {
+   "id": "fenyarnyek-tracker",
+   "name": "Fenyarnyek-Tracker",
+   "domains": [
+    "fenyarnyek.com"
+   ],
+   "first_added": "2022-03-15",
+   "source": "prowlarr"
+  },
+  {
+   "id": "file-tracker",
+   "name": "File-Tracker",
+   "domains": [
+    "file-tracker.net"
+   ],
+   "first_added": "2022-05-02",
+   "source": "jackett"
+  },
+  {
+   "id": "fileiplay",
+   "name": "FileIplay",
+   "domains": [
+    "fileiplay.org"
+   ],
+   "first_added": "2026-10-05",
+   "source": "jackett"
+  },
+  {
+   "id": "FileList",
+   "name": "FileList",
+   "domains": [
+    "filelist.io"
+   ],
+   "first_added": "2015-08-11",
+   "source": "jackett"
+  },
+  {
+   "id": "filemood",
+   "name": "FileMood",
+   "domains": [
+    "filemood.com"
+   ],
+   "first_added": "2025-06-11",
+   "source": "jackett"
+  },
+  {
+   "id": "finelite",
+   "name": "FinElite",
+   "domains": [
+    "finelite.org"
+   ],
+   "first_added": "2020-03-26",
+   "source": "jackett"
+  },
+  {
+   "id": "flood",
+   "name": "Flood",
+   "domains": [
+    "flood.st"
+   ],
+   "first_added": "2025-08-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "freefarm",
+   "name": "Free Farm (自由农场)",
+   "domains": [
+    "0ff.cc"
+   ],
+   "first_added": "2023-06-21",
+   "source": "jackett"
+  },
+  {
+   "id": "freefarm-api",
+   "name": "Free Farm (自由农场) (API)",
+   "domains": [
+    "0ff.cc"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "freejavtorrent",
+   "name": "Free JAV Torrent",
+   "domains": [
+    "freejavtorrent.com"
+   ],
+   "first_added": "2025-09-04",
+   "source": "jackett"
+  },
+  {
+   "id": "funfile",
+   "name": "FunFile",
+   "domains": [
+    "funfile.org"
+   ],
+   "first_added": "2016-09-18",
+   "source": "jackett"
+  },
+  {
+   "id": "funzone-api",
+   "name": "funZone (API)",
+   "domains": [
+    "myfunzone.org"
+   ],
+   "first_added": "2026-04-16",
+   "source": "jackett"
+  },
+  {
+   "id": "futuretorrent",
+   "name": "FutureTorrent",
+   "domains": [
+    "futuretorrent.org"
+   ],
+   "first_added": "2023-08-15",
+   "source": "jackett"
+  },
+  {
+   "id": "fuzer",
+   "name": "Fuzer",
+   "domains": [
+    "fuzer.me",
+    "fuzer.xyz"
+   ],
+   "first_added": "2016-03-27",
+   "source": "jackett"
+  },
+  {
+   "id": "g3minitr4ck3r-api",
+   "name": "G3MINI TR4CK3R (API)",
+   "domains": [
+    "gemini-tracker.org"
+   ],
+   "first_added": "2026-01-26",
+   "source": "jackett"
+  },
+  {
+   "id": "gay-torrents",
+   "name": "Gay-Torrents.net",
+   "domains": [
+    "gay-torrents.net"
+   ],
+   "first_added": "2017-08-20",
+   "source": "jackett"
+  },
+  {
+   "id": "gaytorrentru",
+   "name": "GAYtorrent.ru",
+   "domains": [
+    "gaytor.rent",
+    "gaytorrent.ru"
+   ],
+   "first_added": "2017-08-20",
+   "source": "jackett"
+  },
+  {
+   "id": "GazelleGamesAPI",
+   "name": "GazelleGamesAPI",
+   "domains": [
+    "gazellegames.net"
+   ],
+   "first_added": "2022-09-26",
+   "source": "jackett"
+  },
+  {
+   "id": "generationfree-api",
+   "name": "Generation-Free (API)",
+   "domains": [
+    "generation-free.biz",
+    "generation-free.org"
+   ],
+   "first_added": "2022-02-17",
+   "source": "prowlarr"
+  },
+  {
+   "id": "ggpt",
+   "name": "GGPT",
+   "domains": [
+    "gamegamept.com"
+   ],
+   "first_added": "2025-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "gigatorrents",
+   "name": "GigaTorrents",
+   "domains": [
+    "gigatorrents.ws"
+   ],
+   "first_added": "2017-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "girotorrent",
+   "name": "Girotorrent",
+   "domains": [
+    "girotorrent.org"
+   ],
+   "first_added": "2018-05-29",
+   "source": "jackett"
+  },
+  {
+   "id": "goldengate",
+   "name": "Golden Gate (GG)",
+   "domains": [
+    "bounceme.net",
+    "leo-test.store"
+   ],
+   "first_added": "2026-02-02",
+   "source": "jackett"
+  },
+  {
+   "id": "GreatPosterWall",
+   "name": "GreatPosterWall",
+   "domains": [
+    "greatposterwall.com"
+   ],
+   "first_added": "2022-02-23",
+   "source": "jackett"
+  },
+  {
+   "id": "haidan",
+   "name": "HaiDan",
+   "domains": [
+    "haidan.cc",
+    "haidan.video"
+   ],
+   "first_added": "2020-04-20",
+   "source": "jackett"
+  },
+  {
+   "id": "haitang",
+   "name": "Hǎitáng (海棠PT)",
+   "domains": [
+    "htpt.cc"
+   ],
+   "first_added": "2021-07-24",
+   "source": "jackett"
+  },
+  {
+   "id": "happyfappy",
+   "name": "HappyFappy",
+   "domains": [
+    "happyfappy.net",
+    "happyfappy.org"
+   ],
+   "first_added": "2021-07-25",
+   "source": "jackett"
+  },
+  {
+   "id": "happyfappy2fa",
+   "name": "HappyFappy2FA",
+   "domains": [
+    "happyfappy.net",
+    "happyfappy.org"
+   ],
+   "first_added": "2024-05-22",
+   "source": "prowlarr"
+  },
+  {
+   "id": "hawke-uno",
+   "name": "hawke-uno",
+   "domains": [
+    "hawke.uno"
+   ],
+   "first_added": "2022-01-10",
+   "source": "prowlarr"
+  },
+  {
+   "id": "hd-club",
+   "name": "HD-CLUB",
+   "domains": [
+    "freecztorrent.eu",
+    "hd-czech.eu"
+   ],
+   "first_added": "2016-12-23",
+   "source": "jackett"
+  },
+  {
+   "id": "hd-unit3d-api",
+   "name": "HD-UNiT3D (API)",
+   "domains": [
+    "hd-united.vn"
+   ],
+   "first_added": "2022-10-07",
+   "source": "jackett"
+  },
+  {
+   "id": "hdarea",
+   "name": "HDArea",
+   "domains": [
+    "hdarea.club",
+    "hdarea.co"
+   ],
+   "first_added": "2019-02-12",
+   "source": "jackett"
+  },
+  {
+   "id": "hdbao",
+   "name": "HDBao",
+   "domains": [
+    "hdbao.cc"
+   ],
+   "first_added": "2025-03-08",
+   "source": "jackett"
+  },
+  {
+   "id": "hdbao-api",
+   "name": "HDBao (API)",
+   "domains": [
+    "hdbao.cc"
+   ],
+   "first_added": "2026-10-08",
+   "source": "jackett"
+  },
+  {
+   "id": "HDBitsApi",
+   "name": "HDBitsApi",
+   "domains": [
+    "hdbits.org"
+   ],
+   "first_added": "2020-01-20",
+   "source": "jackett"
+  },
+  {
+   "id": "hdc",
+   "name": "HDCiTY",
+   "domains": [
+    "hdcity.city",
+    "hdcity.work",
+    "leniter.org"
+   ],
+   "first_added": "2020-05-25",
+   "source": "jackett"
+  },
+  {
+   "id": "hdchina",
+   "name": "HDChina",
+   "domains": [
+    "hdchina.club",
+    "hdchina.org",
+    "hdwing.org"
+   ],
+   "first_added": "2017-04-08",
+   "source": "jackett"
+  },
+  {
+   "id": "hdclone",
+   "name": "HDClone",
+   "domains": [
+    "hdclone.org",
+    "hdclone.top"
+   ],
+   "first_added": "2024-11-13",
+   "source": "jackett"
+  },
+  {
+   "id": "hddolby",
+   "name": "HD Dolby",
+   "domains": [
+    "hddolby.com",
+    "uhddolby.com"
+   ],
+   "first_added": "2019-11-12",
+   "source": "jackett"
+  },
+  {
+   "id": "hdfans",
+   "name": "HDFans",
+   "domains": [
+    "hdfans.org"
+   ],
+   "first_added": "2022-08-08",
+   "source": "jackett"
+  },
+  {
+   "id": "hdforever-api",
+   "name": "HD-Forever (API)",
+   "domains": [
+    "hdf.world"
+   ],
+   "first_added": "2026-09-14",
+   "source": "jackett"
+  },
+  {
+   "id": "hdgalaktik",
+   "name": "HDGalaKtik",
+   "domains": [
+    "freetmd.com",
+    "hdgalaktik.com",
+    "kinoradiomagia.tv",
+    "trackerpmr.com"
+   ],
+   "first_added": "2022-04-30",
+   "source": "jackett"
+  },
+  {
+   "id": "hdhome",
+   "name": "HDHome",
+   "domains": [
+    "hdhome.org"
+   ],
+   "first_added": "2017-01-30",
+   "source": "jackett"
+  },
+  {
+   "id": "hdkylin",
+   "name": "HDKylin (麒麟)",
+   "domains": [
+    "hdkyl.in",
+    "hdkylin.com"
+   ],
+   "first_added": "2024-06-10",
+   "source": "jackett"
+  },
+  {
+   "id": "hdolimpo-api",
+   "name": "HD-Olimpo (API)",
+   "domains": [
+    "hd-olimpo.club",
+    "hdolimpo.co"
+   ],
+   "first_added": "2022-01-13",
+   "source": "prowlarr"
+  },
+  {
+   "id": "hdonly-api",
+   "name": "HD-Only (API)",
+   "domains": [
+    "hd-only.org"
+   ],
+   "first_added": "2020-10-12",
+   "source": "jackett"
+  },
+  {
+   "id": "hdroute",
+   "name": "HDRoute",
+   "domains": [
+    "hdroute.org"
+   ],
+   "first_added": "2019-12-05",
+   "source": "jackett"
+  },
+  {
+   "id": "HDRTorrent",
+   "name": "HDRTorrent",
+   "domains": [
+    "hdrtorrents.net"
+   ],
+   "first_added": "2025-10-25",
+   "source": "jackett"
+  },
+  {
+   "id": "hdsky",
+   "name": "HDSky",
+   "domains": [
+    "hdsky.me"
+   ],
+   "first_added": "2017-01-03",
+   "source": "jackett"
+  },
+  {
+   "id": "hdspace",
+   "name": "HD-Space",
+   "domains": [
+    "hd-space.org"
+   ],
+   "first_added": "2015-07-25",
+   "source": "jackett"
+  },
+  {
+   "id": "hdspacecookie",
+   "name": "HD-SpaceCookie",
+   "domains": [
+    "hd-space.org"
+   ],
+   "first_added": "2026-08-20",
+   "source": "jackett"
+  },
+  {
+   "id": "hdtime",
+   "name": "HDtime",
+   "domains": [
+    "hdtime.org"
+   ],
+   "first_added": "2020-02-07",
+   "source": "jackett"
+  },
+  {
+   "id": "hdtorrents",
+   "name": "HD-Torrents",
+   "domains": [
+    "hd-torrents.me",
+    "hd-torrents.net",
+    "hd-torrents.org",
+    "hdts.ru"
+   ],
+   "first_added": "2015-07-11",
+   "source": "jackett"
+  },
+  {
+   "id": "hdtorrentsit",
+   "name": "HDTorrents.it (API)",
+   "domains": [
+    "hdtorrents.eu"
+   ],
+   "first_added": "2017-03-23",
+   "source": "jackett"
+  },
+  {
+   "id": "hdturk",
+   "name": "HDTurk",
+   "domains": [
+    "hdturk.club",
+    "hdturk.de"
+   ],
+   "first_added": "2019-10-03",
+   "source": "jackett"
+  },
+  {
+   "id": "hdu",
+   "name": "HDU",
+   "domains": [
+    "upxin.net"
+   ],
+   "first_added": "2019-12-06",
+   "source": "jackett"
+  },
+  {
+   "id": "hdvideo",
+   "name": "HDVideo",
+   "domains": [
+    "hdvideo.top"
+   ],
+   "first_added": "2023-05-02",
+   "source": "jackett"
+  },
+  {
+   "id": "hdvideo-api",
+   "name": "HDVideo (API)",
+   "domains": [
+    "hdvideo.top"
+   ],
+   "first_added": "2026-09-29",
+   "source": "jackett"
+  },
+  {
+   "id": "hdzero-api",
+   "name": "HDZero (API)",
+   "domains": [
+    "hdzero.org"
+   ],
+   "first_added": "2024-10-20",
+   "source": "jackett"
+  },
+  {
+   "id": "hebits",
+   "name": "Hebits",
+   "domains": [
+    "hebits.net"
+   ],
+   "first_added": "2016-07-27",
+   "source": "jackett"
+  },
+  {
+   "id": "hellashut",
+   "name": "HellasHut",
+   "domains": [
+    "hellashut.de",
+    "hellashut.net"
+   ],
+   "first_added": "2022-11-10",
+   "source": "prowlarr"
+  },
+  {
+   "id": "hellashut-api",
+   "name": "HellasHut (API)",
+   "domains": [
+    "hellashut.de",
+    "hellashut.net"
+   ],
+   "first_added": "2024-07-15",
+   "source": "prowlarr"
+  },
+  {
+   "id": "hellenic-hd-api",
+   "name": "HELLENIC-HD (API)",
+   "domains": [
+    "hellenic-hd.cc"
+   ],
+   "first_added": "2025-10-26",
+   "source": "prowlarr"
+  },
+  {
+   "id": "helltorrents",
+   "name": "HellTorrents",
+   "domains": [
+    "helltorrents.com"
+   ],
+   "first_added": "2023-03-19",
+   "source": "jackett"
+  },
+  {
+   "id": "herobit",
+   "name": "HeroBit",
+   "domains": [
+    "carp-hunter.hu",
+    "herobit.info"
+   ],
+   "first_added": "2026-05-28",
+   "source": "jackett"
+  },
+  {
+   "id": "hhanclub",
+   "name": "HHanClub",
+   "domains": [
+    "hhan.club",
+    "hhanclub.net",
+    "hhanclub.top"
+   ],
+   "first_added": "2022-09-12",
+   "source": "jackett"
+  },
+  {
+   "id": "hhd-api",
+   "name": "HHD (API)",
+   "domains": [
+    "homiehelpdesk.net"
+   ],
+   "first_added": "2024-11-30",
+   "source": "prowlarr"
+  },
+  {
+   "id": "houseofdevil",
+   "name": "House of Devil",
+   "domains": [
+    "h-o-d.org"
+   ],
+   "first_added": "2022-03-13",
+   "source": "prowlarr"
+  },
+  {
+   "id": "hqmusic",
+   "name": "HQMusic",
+   "domains": [
+    "hqmusic.info"
+   ],
+   "first_added": "2023-01-16",
+   "source": "jackett"
+  },
+  {
+   "id": "hudbt",
+   "name": "HUDBT (蝴蝶)",
+   "domains": [
+    "edu.cn"
+   ],
+   "first_added": "2024-05-12",
+   "source": "jackett"
+  },
+  {
+   "id": "huntorrent",
+   "name": "HunTorrent",
+   "domains": [
+    "bithorlo.info",
+    "huntorrent.eu",
+    "huntorrent.net",
+    "huntorrent.org"
+   ],
+   "first_added": "2021-03-25",
+   "source": "jackett"
+  },
+  {
+   "id": "ilcorsaroblu",
+   "name": "Il Corsaro Blu",
+   "domains": [
+    "ilcorsaroblu.info",
+    "ilcorsaroblu.online",
+    "ilcorsaroblu.org"
+   ],
+   "first_added": "2018-05-23",
+   "source": "jackett"
+  },
+  {
+   "id": "ildragonero",
+   "name": "ilDraGoNeRo",
+   "domains": [
+    "ildragonero2.info"
+   ],
+   "first_added": "2023-09-25",
+   "source": "jackett"
+  },
+  {
+   "id": "ImmortalSeed",
+   "name": "ImmortalSeed",
+   "domains": [
+    "immortalseed.me"
+   ],
+   "first_added": "2015-07-29",
+   "source": "jackett"
+  },
+  {
+   "id": "immortuos",
+   "name": "Immortuos",
+   "domains": [
+    "immortuos.life"
+   ],
+   "first_added": "2019-08-17",
+   "source": "jackett"
+  },
+  {
+   "id": "indietorrents",
+   "name": "Indietorrents",
+   "domains": [
+    "indietorrents.com"
+   ],
+   "first_added": "2021-10-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "infinityhd-api",
+   "name": "InfinityHD (API)",
+   "domains": [
+    "infinityhd.net"
+   ],
+   "first_added": "2025-11-11",
+   "source": "jackett"
+  },
+  {
+   "id": "infire",
+   "name": "Infire",
+   "domains": [
+    "infire.si"
+   ],
+   "first_added": "2023-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "insanetracker",
+   "name": "Insane Tracker",
+   "domains": [
+    "newinsane.info"
+   ],
+   "first_added": "2017-02-02",
+   "source": "jackett"
+  },
+  {
+   "id": "internetarchive",
+   "name": "Internet Archive",
+   "domains": [
+    "archive.org"
+   ],
+   "first_added": "2020-02-01",
+   "source": "jackett"
+  },
+  {
+   "id": "IPTorrents",
+   "name": "IPTorrents",
+   "domains": [
+    "iptorrents.com"
+   ],
+   "first_added": "2015-04-15",
+   "source": "jackett"
+  },
+  {
+   "id": "itatorrents",
+   "name": "ItaTorrents",
+   "domains": [
+    "itatorrents.xyz"
+   ],
+   "first_added": "2023-05-12",
+   "source": "jackett"
+  },
+  {
+   "id": "jme-reunit3d-api",
+   "name": "JME-REUNIT3D (API)",
+   "domains": [
+    "jme-reunit3d.de",
+    "jme-reunit3d.eu"
+   ],
+   "first_added": "2022-04-10",
+   "source": "jackett"
+  },
+  {
+   "id": "jpopsuki",
+   "name": "JPopsuki",
+   "domains": [
+    "jpopsuki.eu"
+   ],
+   "first_added": "2017-01-26",
+   "source": "jackett"
+  },
+  {
+   "id": "jptv4us-api",
+   "name": "JPTV4us (API)",
+   "domains": [
+    "jptv4.us"
+   ],
+   "first_added": "2026-01-08",
+   "source": "jackett"
+  },
+  {
+   "id": "kamept",
+   "name": "KamePT",
+   "domains": [
+    "kamept.com"
+   ],
+   "first_added": "2023-03-12",
+   "source": "jackett"
+  },
+  {
+   "id": "karagarga",
+   "name": "Karagarga",
+   "domains": [
+    "karagarga.in"
+   ],
+   "first_added": "2017-03-22",
+   "source": "jackett"
+  },
+  {
+   "id": "keepfriends",
+   "name": "Keep Friends",
+   "domains": [
+    "keepfrds.com"
+   ],
+   "first_added": "2020-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "kelu",
+   "name": "Kelu",
+   "domains": [
+    "kelu.one"
+   ],
+   "first_added": "2024-03-29",
+   "source": "jackett"
+  },
+  {
+   "id": "kickasstorrents-to",
+   "name": "kickasstorrents.to",
+   "domains": [
+    "abcproxy.org",
+    "katcr.to",
+    "kickasstorrent.cr",
+    "kickasstorrents.do",
+    "kickasstorrents.to",
+    "ninjaproxy1.com",
+    "proxyninja.net",
+    "proxyninja.org",
+    "root.yt",
+    "torrentbay.st",
+    "torrentsbay.org",
+    "unblockninja.com"
+   ],
+   "first_added": "2020-10-26",
+   "source": "jackett"
+  },
+  {
+   "id": "kickasstorrents-ws",
+   "name": "kickasstorrents.ws",
+   "domains": [
+    "kat.how",
+    "kat.li",
+    "katcr.io",
+    "katcr.to",
+    "kattracker.com",
+    "kick4ss.com",
+    "kickass-kat.com",
+    "kickass.gg",
+    "kickass.sh",
+    "kickass.ws",
+    "kickasshydra.dev",
+    "kickasst.net",
+    "kickasstorrent.cr",
+    "kickasstorrents.bz",
+    "kickasstorrents.id",
+    "kkat.net",
+    "kkickass.com",
+    "thekat.cc",
+    "thekat.nz",
+    "thekat.se",
+    "unblockninja.com"
+   ],
+   "first_added": "2017-01-28",
+   "source": "jackett"
+  },
+  {
+   "id": "kinorun",
+   "name": "Kinorun",
+   "domains": [
+    "kinorun.top"
+   ],
+   "first_added": "2020-04-15",
+   "source": "jackett"
+  },
+  {
+   "id": "kinozal",
+   "name": "Kinozal",
+   "domains": [
+    "appspot.com",
+    "kinozal.guru",
+    "kinozal.me",
+    "kinozal.tv"
+   ],
+   "first_added": "2017-10-27",
+   "source": "jackett"
+  },
+  {
+   "id": "kinozal-magnet",
+   "name": "Kinozal (M)",
+   "domains": [
+    "appspot.com",
+    "kinozal.guru",
+    "kinozal.me",
+    "kinozal.tv"
+   ],
+   "first_added": "2023-11-11",
+   "source": "jackett"
+  },
+  {
+   "id": "Knaben",
+   "name": "Knaben",
+   "domains": [
+    "knaben.org"
+   ],
+   "first_added": "2022-05-27",
+   "source": "jackett"
+  },
+  {
+   "id": "korsar",
+   "name": "Korsar",
+   "domains": [
+    "filbi1976.org",
+    "korsar.info",
+    "korsar.rest",
+    "korsar.tv"
+   ],
+   "first_added": "2020-02-12",
+   "source": "jackett"
+  },
+  {
+   "id": "krazyzone",
+   "name": "KrazyZone",
+   "domains": [
+    "krazyzone.net"
+   ],
+   "first_added": "2021-12-10",
+   "source": "jackett"
+  },
+  {
+   "id": "kufei",
+   "name": "Kufei (库非)",
+   "domains": [
+    "kufei.org"
+   ],
+   "first_added": "2023-06-15",
+   "source": "jackett"
+  },
+  {
+   "id": "kufei-api",
+   "name": "Kufei (库非) (API)",
+   "domains": [
+    "kufei.org"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "kufirc",
+   "name": "Kufirc",
+   "domains": [
+    "kufirc.com"
+   ],
+   "first_added": "2022-04-28",
+   "source": "jackett"
+  },
+  {
+   "id": "kufirc2fa",
+   "name": "Kufirc2FA",
+   "domains": [
+    "kufirc.com"
+   ],
+   "first_added": "2025-08-17",
+   "source": "jackett"
+  },
+  {
+   "id": "lajidui",
+   "name": "lajidui",
+   "domains": [
+    "lajidui.top"
+   ],
+   "first_added": "2025-10-11",
+   "source": "jackett"
+  },
+  {
+   "id": "lajidui-api",
+   "name": "lajidui (API)",
+   "domains": [
+    "lajidui.top"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "lastdigitalunderground",
+   "name": "Last Digital Underground",
+   "domains": [
+    "theldu.net",
+    "theldu.to"
+   ],
+   "first_added": "2024-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "lastfiles",
+   "name": "LastFiles",
+   "domains": [
+    "last-torrents.org",
+    "lastfiles.ro"
+   ],
+   "first_added": "2020-03-12",
+   "source": "jackett"
+  },
+  {
+   "id": "lat-team-api",
+   "name": "Lat-Team (API)",
+   "domains": [
+    "lat-team.com"
+   ],
+   "first_added": "2022-02-06",
+   "source": "prowlarr"
+  },
+  {
+   "id": "learnflakes",
+   "name": "LearnFlakes",
+   "domains": [
+    "learnflakes.net"
+   ],
+   "first_added": "2019-07-21",
+   "source": "jackett"
+  },
+  {
+   "id": "leech24",
+   "name": "leech24",
+   "domains": [
+    "leech24.net"
+   ],
+   "first_added": "2021-11-14",
+   "source": "prowlarr"
+  },
+  {
+   "id": "lemonhd-net",
+   "name": "LemonHD.net",
+   "domains": [
+    "lemonhd.net"
+   ],
+   "first_added": "2025-12-23",
+   "source": "jackett"
+  },
+  {
+   "id": "lemonhd-net-api",
+   "name": "LemonHD.net (API)",
+   "domains": [
+    "lemonhd.net"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "lesaloon",
+   "name": "LeSaloon",
+   "domains": [
+    "lesaloonv2-0.lol",
+    "lesaloonv2-0.net",
+    "lesaloonv2-0.xyz"
+   ],
+   "first_added": "2019-02-07",
+   "source": "jackett"
+  },
+  {
+   "id": "letseed",
+   "name": "LetSeed",
+   "domains": [
+    "letseed.org"
+   ],
+   "first_added": "2025-03-13",
+   "source": "jackett"
+  },
+  {
+   "id": "Libble",
+   "name": "Libble",
+   "domains": [
+    "libble.me"
+   ],
+   "first_added": "2020-09-13",
+   "source": "jackett"
+  },
+  {
+   "id": "libranet",
+   "name": "LibraNet",
+   "domains": [
+    "libranet.org"
+   ],
+   "first_added": "2019-06-23",
+   "source": "jackett"
+  },
+  {
+   "id": "limetorrents",
+   "name": "LimeTorrents",
+   "domains": [
+    "abcproxy.org",
+    "limetorrents.fun",
+    "limetorrents.lol",
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "nocensor.cloud",
+    "proxyninja.net",
+    "proxyninja.org",
+    "torrentbay.st",
+    "torrentsbay.org",
+    "unblockit.download",
+    "unblockninja.com"
+   ],
+   "first_added": "2017-01-24",
+   "source": "jackett"
+  },
+  {
+   "id": "linkomanija",
+   "name": "LinkoManija",
+   "domains": [
+    "linkomanija.net"
+   ],
+   "first_added": "2017-01-18",
+   "source": "jackett"
+  },
+  {
+   "id": "linuxtracker",
+   "name": "LinuxTracker",
+   "domains": [
+    "linuxtracker.org"
+   ],
+   "first_added": "2020-03-03",
+   "source": "jackett"
+  },
+  {
+   "id": "locadora",
+   "name": "Locadora (API)",
+   "domains": [
+    "locadora.cc",
+    "locadora.xyz"
+   ],
+   "first_added": "2022-07-03",
+   "source": "jackett"
+  },
+  {
+   "id": "longpt",
+   "name": "LongPT",
+   "domains": [
+    "longpt.org"
+   ],
+   "first_added": "2026-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "longpt-api",
+   "name": "LongPT (API)",
+   "domains": [
+    "longpt.org"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "losslessclub",
+   "name": "LosslessClub",
+   "domains": [
+    "losslessclub.com"
+   ],
+   "first_added": "2017-02-02",
+   "source": "jackett"
+  },
+  {
+   "id": "LostFilm",
+   "name": "LostFilm",
+   "domains": [
+    "lostfilm.tv"
+   ],
+   "first_added": "2017-10-17",
+   "source": "jackett"
+  },
+  {
+   "id": "lp-bits",
+   "name": "LP-Bits 2.0",
+   "domains": [
+    "lp-bits.com"
+   ],
+   "first_added": "2026-01-31",
+   "source": "prowlarr"
+  },
+  {
+   "id": "lst",
+   "name": "LST",
+   "domains": [
+    "lst.gg"
+   ],
+   "first_added": "2022-07-25",
+   "source": "prowlarr"
+  },
+  {
+   "id": "luckpt",
+   "name": "LuckPT",
+   "domains": [
+    "luckpt.de"
+   ],
+   "first_added": "2025-09-02",
+   "source": "jackett"
+  },
+  {
+   "id": "luminarr-api",
+   "name": "Luminarr (API)",
+   "domains": [
+    "luminarr.me"
+   ],
+   "first_added": "2026-01-23",
+   "source": "jackett"
+  },
+  {
+   "id": "mactorrentsdownload",
+   "name": "Mac Torrents Download",
+   "domains": [
+    "torrentmac.net"
+   ],
+   "first_added": "2021-10-10",
+   "source": "prowlarr"
+  },
+  {
+   "id": "madsrevolution",
+   "name": "MaDs Revolution",
+   "domains": [
+    "madsrevolution.net"
+   ],
+   "first_added": "2020-10-17",
+   "source": "jackett"
+  },
+  {
+   "id": "magico",
+   "name": "Magico",
+   "domains": [
+    "magico.club",
+    "magico.fun",
+    "magico.info",
+    "magico.one",
+    "magico.to",
+    "mpellas.me",
+    "trelas.club",
+    "trellas.info",
+    "trellas.me",
+    "trellas.net"
+   ],
+   "first_added": "2017-01-18",
+   "source": "jackett"
+  },
+  {
+   "id": "magnetcat",
+   "name": "Magnet Cat",
+   "domains": [
+    "8800591.xyz",
+    "8800592.xyz",
+    "8800593.xyz",
+    "8800594.xyz",
+    "clmclm.com",
+    "magnetcatcat.com"
+   ],
+   "first_added": "2024-09-09",
+   "source": "jackett"
+  },
+  {
+   "id": "magnetdownload",
+   "name": "MagnetDownload",
+   "domains": [
+    "magnetdownload.com"
+   ],
+   "first_added": "2025-06-24",
+   "source": "jackett"
+  },
+  {
+   "id": "Magnetico",
+   "name": "Magnetico",
+   "domains": [
+    "127.0.0.1"
+   ],
+   "first_added": "2020-11-08",
+   "source": "jackett"
+  },
+  {
+   "id": "magnetz",
+   "name": "Magnetz",
+   "domains": [
+    "magnetz.eu"
+   ],
+   "first_added": "2025-11-09",
+   "source": "jackett"
+  },
+  {
+   "id": "majomparade",
+   "name": "Majomparádé",
+   "domains": [
+    "majomparade.eu",
+    "majomparade.net"
+   ],
+   "first_added": "2017-02-09",
+   "source": "jackett"
+  },
+  {
+   "id": "malayabits-api",
+   "name": "Malayabits (API)",
+   "domains": [
+    "malayabits.cc"
+   ],
+   "first_added": "2024-06-28",
+   "source": "jackett"
+  },
+  {
+   "id": "march",
+   "name": "March",
+   "domains": [
+    "duckboobee.org"
+   ],
+   "first_added": "2026-01-08",
+   "source": "jackett"
+  },
+  {
+   "id": "marinetracker",
+   "name": "Marine Tracker",
+   "domains": [
+    "seatracker.org",
+    "seatracker.ru"
+   ],
+   "first_added": "2019-08-10",
+   "source": "jackett"
+  },
+  {
+   "id": "matrix",
+   "name": "Matrix",
+   "domains": [
+    "matrixworld.info"
+   ],
+   "first_added": "2025-03-04",
+   "source": "jackett"
+  },
+  {
+   "id": "mazepa",
+   "name": "Mazepa",
+   "domains": [
+    "mazepa.to"
+   ],
+   "first_added": "2022-07-29",
+   "source": "prowlarr"
+  },
+  {
+   "id": "mdan",
+   "name": "MDAN",
+   "domains": [
+    "mdan.org"
+   ],
+   "first_added": "2023-05-19",
+   "source": "jackett"
+  },
+  {
+   "id": "megapeer",
+   "name": "MegaPeer",
+   "domains": [
+    "megapeer.ru",
+    "megapeer.vip"
+   ],
+   "first_added": "2021-10-03",
+   "source": "prowlarr"
+  },
+  {
+   "id": "MejorTorrent",
+   "name": "MejorTorrent",
+   "domains": [
+    "mejortorrent.eu"
+   ],
+   "first_added": "2018-06-22",
+   "source": "jackett"
+  },
+  {
+   "id": "mesevilag",
+   "name": "MeseVilág",
+   "domains": [
+    "mese-vilag.net"
+   ],
+   "first_added": "2020-11-15",
+   "source": "jackett"
+  },
+  {
+   "id": "metalguru",
+   "name": "MetalGuru",
+   "domains": [
+    "metalguru.me"
+   ],
+   "first_added": "2023-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "metaltracker",
+   "name": "Metal Tracker",
+   "domains": [
+    "metal-tracker.com"
+   ],
+   "first_added": "2017-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "midnightscene",
+   "name": "MidnightScene",
+   "domains": [
+    "midnightscene.cc"
+   ],
+   "first_added": "2026-04-18",
+   "source": "jackett"
+  },
+  {
+   "id": "mikan",
+   "name": "Mikan",
+   "domains": [
+    "mikanani.me"
+   ],
+   "first_added": "2021-10-10",
+   "source": "prowlarr"
+  },
+  {
+   "id": "milkie",
+   "name": "Milkie",
+   "domains": [
+    "milkie.cc"
+   ],
+   "first_added": "2020-04-21",
+   "source": "jackett"
+  },
+  {
+   "id": "milnueve-api",
+   "name": "Milnueve (API)",
+   "domains": [
+    "milnueve.cc"
+   ],
+   "first_added": "2026-05-15",
+   "source": "jackett"
+  },
+  {
+   "id": "miobt",
+   "name": "MioBT",
+   "domains": [
+    "kisssub.org",
+    "miobt.com"
+   ],
+   "first_added": "2021-10-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "mixtapetorrent",
+   "name": "MixtapeTorrent",
+   "domains": [
+    "mixtapetorrent.com"
+   ],
+   "first_added": "2020-10-28",
+   "source": "jackett"
+  },
+  {
+   "id": "mma-torrents",
+   "name": "MMA-torrents",
+   "domains": [
+    "mma-torrents.com"
+   ],
+   "first_added": "2020-03-08",
+   "source": "jackett"
+  },
+  {
+   "id": "mnv",
+   "name": "MNV",
+   "domains": [
+    "mnvv2.info"
+   ],
+   "first_added": "2020-10-04",
+   "source": "jackett"
+  },
+  {
+   "id": "mojblink",
+   "name": "MOJBLiNK",
+   "domains": [
+    "mojblink.si"
+   ],
+   "first_added": "2022-11-23",
+   "source": "prowlarr"
+  },
+  {
+   "id": "monikadesign-api",
+   "name": "MonikaDesign (API)",
+   "domains": [
+    "monikadesign.uk"
+   ],
+   "first_added": "2023-05-03",
+   "source": "jackett"
+  },
+  {
+   "id": "mousebits",
+   "name": "MouseBits",
+   "domains": [
+    "mousebits.com"
+   ],
+   "first_added": "2021-07-29",
+   "source": "jackett"
+  },
+  {
+   "id": "MTeamTp",
+   "name": "MTeamTp",
+   "domains": [
+    "m-team.cc"
+   ],
+   "first_added": "2017-01-03",
+   "source": "jackett"
+  },
+  {
+   "id": "musebootlegs",
+   "name": "MuseBootlegs",
+   "domains": [
+    "musebootlegs.com"
+   ],
+   "first_added": "2023-06-20",
+   "source": "jackett"
+  },
+  {
+   "id": "musopia",
+   "name": "Musopia (音乐乌托邦)",
+   "domains": [
+    "musopia.vip"
+   ],
+   "first_added": "2026-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "musopia-api",
+   "name": "Musopia (音乐乌托邦) (API)",
+   "domains": [
+    "musopia.vip"
+   ],
+   "first_added": "2026-09-29",
+   "source": "jackett"
+  },
+  {
+   "id": "muxuege",
+   "name": "Muxuege",
+   "domains": [
+    "muxuege.org"
+   ],
+   "first_added": "2026-02-13",
+   "source": "jackett"
+  },
+  {
+   "id": "mvgroupforum",
+   "name": "MVGroup Forum",
+   "domains": [
+    "mvgroup.org"
+   ],
+   "first_added": "2017-10-25",
+   "source": "jackett"
+  },
+  {
+   "id": "mvgroupmain",
+   "name": "MVGroup Main",
+   "domains": [
+    "mvgroup.org"
+   ],
+   "first_added": "2017-10-25",
+   "source": "jackett"
+  },
+  {
+   "id": "MyAnonamouse",
+   "name": "MyAnonamouse",
+   "domains": [
+    "myanonamouse.net"
+   ],
+   "first_added": "2016-04-18",
+   "source": "jackett"
+  },
+  {
+   "id": "mypornclub",
+   "name": "MyPornClub",
+   "domains": [
+    "myporn.club"
+   ],
+   "first_added": "2020-02-29",
+   "source": "jackett"
+  },
+  {
+   "id": "myspleen",
+   "name": "MySpleen",
+   "domains": [
+    "myspleen.org"
+   ],
+   "first_added": "2016-12-09",
+   "source": "jackett"
+  },
+  {
+   "id": "nanyangpt",
+   "name": "NanyangPT (南洋)",
+   "domains": [
+    "52pt.site",
+    "nanyangpt.com"
+   ],
+   "first_added": "2026-02-16",
+   "source": "prowlarr"
+  },
+  {
+   "id": "ncore",
+   "name": "nCore",
+   "domains": [
+    "ncore.cc",
+    "ncore.pro"
+   ],
+   "first_added": "2015-07-31",
+   "source": "jackett"
+  },
+  {
+   "id": "NebulanceAPI",
+   "name": "NebulanceAPI",
+   "domains": [
+    "nebulance.io"
+   ],
+   "first_added": "2022-10-28",
+   "source": "jackett"
+  },
+  {
+   "id": "nekobt",
+   "name": "nekoBT",
+   "domains": [
+    "nekobt.to"
+   ],
+   "first_added": "2025-12-25",
+   "source": "prowlarr"
+  },
+  {
+   "id": "nethd",
+   "name": "NetHD",
+   "domains": [
+    "nethd.org"
+   ],
+   "first_added": "2016-12-09",
+   "source": "jackett"
+  },
+  {
+   "id": "new-team",
+   "name": "New-Team",
+   "domains": [
+    "new-team.org"
+   ],
+   "first_added": "2026-02-18",
+   "source": "jackett"
+  },
+  {
+   "id": "newheaven",
+   "name": "New Heaven",
+   "domains": [
+    "myfqdn.info",
+    "newheaven.nl"
+   ],
+   "first_added": "2024-08-09",
+   "source": "jackett"
+  },
+  {
+   "id": "newretro",
+   "name": "The New Retro",
+   "domains": [
+    "new-retro.eu"
+   ],
+   "first_added": "2016-11-15",
+   "source": "jackett"
+  },
+  {
+   "id": "newstudio",
+   "name": "NewStudio",
+   "domains": [
+    "newstudio.tv"
+   ],
+   "first_added": "2017-11-16",
+   "source": "jackett"
+  },
+  {
+   "id": "newstudiol",
+   "name": "NewStudioL",
+   "domains": [
+    "newstudio.tv"
+   ],
+   "first_added": "2019-11-07",
+   "source": "jackett"
+  },
+  {
+   "id": "nicept",
+   "name": "NicePT",
+   "domains": [
+    "nicept.net"
+   ],
+   "first_added": "2023-02-02",
+   "source": "jackett"
+  },
+  {
+   "id": "nicept-api",
+   "name": "NicePT (API)",
+   "domains": [
+    "nicept.net"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "nightbloom-api",
+   "name": "NightBloom (API)",
+   "domains": [
+    "nightbloom.cx"
+   ],
+   "first_added": "2026-11-14",
+   "source": "jackett"
+  },
+  {
+   "id": "nipponsei",
+   "name": "Nipponsei",
+   "domains": [
+    "minglong.org"
+   ],
+   "first_added": "2021-10-03",
+   "source": "prowlarr"
+  },
+  {
+   "id": "nirvana",
+   "name": "Nirvana (API)",
+   "domains": [
+    "nirvana.li"
+   ],
+   "first_added": "2025-01-16",
+   "source": "jackett"
+  },
+  {
+   "id": "njtupt",
+   "name": "njtupt (浦园)",
+   "domains": [
+    "njtupt.top"
+   ],
+   "first_added": "2026-02-20",
+   "source": "jackett"
+  },
+  {
+   "id": "nobs",
+   "name": "NOBS",
+   "domains": [
+    "rawsmoke.net"
+   ],
+   "first_added": "2026-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "noname-club",
+   "name": "NoNaMe Club",
+   "domains": [
+    "nnm-club.me",
+    "nnm-club.name",
+    "nnmclub.to"
+   ],
+   "first_added": "2017-11-23",
+   "source": "jackett"
+  },
+  {
+   "id": "noname-clubl",
+   "name": "NoNaMe ClubL",
+   "domains": [
+    "nnm-club.me",
+    "nnm-club.name",
+    "nnmclub.to"
+   ],
+   "first_added": "2020-12-17",
+   "source": "jackett"
+  },
+  {
+   "id": "NorBits",
+   "name": "NorBits",
+   "domains": [
+    "norbits.net"
+   ],
+   "first_added": "2016-12-06",
+   "source": "jackett"
+  },
+  {
+   "id": "nordicbytes",
+   "name": "NordicBytes",
+   "domains": [
+    "danishbytes.art",
+    "danishbytes.club",
+    "danishbytes.org",
+    "danishbytes2.org",
+    "dbytes.org",
+    "nordicbytes.org"
+   ],
+   "first_added": "2026-03-21",
+   "source": "jackett"
+  },
+  {
+   "id": "nordicquality-api",
+   "name": "NordicQuality (API)",
+   "domains": [
+    "nordicq.cc",
+    "nordicq.info",
+    "nordicq.org"
+   ],
+   "first_added": "2025-02-01",
+   "source": "jackett"
+  },
+  {
+   "id": "nostradamus",
+   "name": "Nostradamus",
+   "domains": [
+    "nostradamus.foo"
+   ],
+   "first_added": "2026-03-16",
+   "source": "jackett"
+  },
+  {
+   "id": "novahd",
+   "name": "NovaHD",
+   "domains": [
+    "novahd.top"
+   ],
+   "first_added": "2026-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "nyaasi",
+   "name": "Nyaa.si",
+   "domains": [
+    "black-mirror.xyz",
+    "ind-unblock.xyz",
+    "iss.ink",
+    "mrunblock.bond",
+    "nocensor.cloud",
+    "nyaa.land",
+    "nyaa.lol",
+    "nyaa.media",
+    "nyaa.mom",
+    "nyaa.si",
+    "nyaa.wiki",
+    "proxyportal.fun",
+    "proxyportal.pw",
+    "root.yt",
+    "uk-unblock.pro",
+    "uk-unblock.xyz",
+    "unblocked.bar",
+    "unblocked.casa",
+    "unblockninja.com"
+   ],
+   "first_added": "2017-05-14",
+   "source": "jackett"
+  },
+  {
+   "id": "okpt",
+   "name": "OKPT",
+   "domains": [
+    "okpt.net"
+   ],
+   "first_added": "2023-07-04",
+   "source": "jackett"
+  },
+  {
+   "id": "oldgreektracker",
+   "name": "Old Greek Tracker (OGT)",
+   "domains": [
+    "greekseeders.site",
+    "oldgreektracker.xyz"
+   ],
+   "first_added": "2024-03-03",
+   "source": "jackett"
+  },
+  {
+   "id": "oldtoonsworld",
+   "name": "OldToonsWorld (API)",
+   "domains": [
+    "oldtoons.world"
+   ],
+   "first_added": "2022-11-10",
+   "source": "jackett"
+  },
+  {
+   "id": "onejav",
+   "name": "OneJAV",
+   "domains": [
+    "onejav.com"
+   ],
+   "first_added": "2020-03-02",
+   "source": "jackett"
+  },
+  {
+   "id": "onlyencodes-api",
+   "name": "OnlyEncodes+ (API)",
+   "domains": [
+    "onlyencodes.cc"
+   ],
+   "first_added": "2023-08-15",
+   "source": "jackett"
+  },
+  {
+   "id": "opencd",
+   "name": "OpenCD",
+   "domains": [
+    "open.cd"
+   ],
+   "first_added": "2021-04-12",
+   "source": "jackett"
+  },
+  {
+   "id": "opensharing",
+   "name": "OpenSharing",
+   "domains": [
+    "opensharing.org"
+   ],
+   "first_added": "2021-10-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "order66",
+   "name": "Order66",
+   "domains": [
+    "executeorder66.info"
+   ],
+   "first_added": "2026-06-17",
+   "source": "jackett"
+  },
+  {
+   "id": "Orpheus",
+   "name": "Orpheus",
+   "domains": [
+    "orpheus.network"
+   ],
+   "first_added": "2018-11-12",
+   "source": "jackett"
+  },
+  {
+   "id": "oshenpt",
+   "name": "OshenPT",
+   "domains": [
+    "oshen.win"
+   ],
+   "first_added": "2020-05-02",
+   "source": "jackett"
+  },
+  {
+   "id": "oshenpt-api",
+   "name": "OshenPT (API)",
+   "domains": [
+    "oshen.win"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "ourbits",
+   "name": "OurBits",
+   "domains": [
+    "ourbits.club"
+   ],
+   "first_added": "2017-02-13",
+   "source": "jackett"
+  },
+  {
+   "id": "p2pbg",
+   "name": "P2PBG",
+   "domains": [
+    "p2pbg.com"
+   ],
+   "first_added": "2019-03-16",
+   "source": "jackett"
+  },
+  {
+   "id": "panda",
+   "name": "Panda",
+   "domains": [
+    "pandapt.net"
+   ],
+   "first_added": "2023-06-19",
+   "source": "jackett"
+  },
+  {
+   "id": "pandacd",
+   "name": "PandaCD",
+   "domains": [
+    "pandacd.io"
+   ],
+   "first_added": "2026-04-15",
+   "source": "jackett"
+  },
+  {
+   "id": "parabellumhd-api",
+   "name": "ParabellumHD (API)",
+   "domains": [
+    "parabellumhd.cx"
+   ],
+   "first_added": "2025-12-22",
+   "source": "jackett"
+  },
+  {
+   "id": "party-tracker",
+   "name": "Party-Tracker",
+   "domains": [
+    "party-tracker.info"
+   ],
+   "first_added": "2023-05-20",
+   "source": "jackett"
+  },
+  {
+   "id": "PassThePopcorn",
+   "name": "PassThePopcorn",
+   "domains": [
+    "passthepopcorn.me"
+   ],
+   "first_added": "2016-06-23",
+   "source": "jackett"
+  },
+  {
+   "id": "pctorrent",
+   "name": "PC-torrent",
+   "domains": [
+    "pc-torrent.org",
+    "pc-torrent.pro",
+    "pc-torrents.games"
+   ],
+   "first_added": "2020-03-30",
+   "source": "jackett"
+  },
+  {
+   "id": "peeratiko",
+   "name": "Peeratiko",
+   "domains": [
+    "peeratiko.org"
+   ],
+   "first_added": "2021-12-10",
+   "source": "prowlarr"
+  },
+  {
+   "id": "peergarden",
+   "name": "PeerGarden",
+   "domains": [
+    "peergarden.org"
+   ],
+   "first_added": "2026-06-08",
+   "source": "jackett"
+  },
+  {
+   "id": "peersfm",
+   "name": "Peers.FM",
+   "domains": [
+    "peers.fm"
+   ],
+   "first_added": "2019-03-27",
+   "source": "jackett"
+  },
+  {
+   "id": "phoenixproject",
+   "name": "Phoenix Project",
+   "domains": [
+    "phoenixproject.app"
+   ],
+   "first_added": "2025-03-12",
+   "source": "jackett"
+  },
+  {
+   "id": "phoenixpt",
+   "name": "PhoenixPT (凤凰PT)",
+   "domains": [
+    "521.best"
+   ],
+   "first_added": "2026-09-30",
+   "source": "jackett"
+  },
+  {
+   "id": "phoenixpt-api",
+   "name": "PhoenixPT (凤凰PT) (API)",
+   "domains": [
+    "521.best"
+   ],
+   "first_added": "2026-09-30",
+   "source": "jackett"
+  },
+  {
+   "id": "pier720",
+   "name": "720pier",
+   "domains": [
+    "720pier.ru"
+   ],
+   "first_added": "2018-08-17",
+   "source": "jackett"
+  },
+  {
+   "id": "pixelcove",
+   "name": "PixelCove",
+   "domains": [
+    "pixelcove.me"
+   ],
+   "first_added": "2019-07-30",
+   "source": "jackett"
+  },
+  {
+   "id": "pixelcove2fa",
+   "name": "PixelCove2FA",
+   "domains": [
+    "pixelcove.me"
+   ],
+   "first_added": "2022-10-24",
+   "source": "jackett"
+  },
+  {
+   "id": "PixelHD",
+   "name": "PixelHD",
+   "domains": [
+    "pixelhd.me"
+   ],
+   "first_added": "2017-01-17",
+   "source": "jackett"
+  },
+  {
+   "id": "playletpt",
+   "name": "PlayletPT",
+   "domains": [
+    "playlet.cc",
+    "playletpt.xyz"
+   ],
+   "first_added": "2026-02-14",
+   "source": "jackett"
+  },
+  {
+   "id": "plugintorrent",
+   "name": "plugintorrent",
+   "domains": [
+    "plugintorrent.com"
+   ],
+   "first_added": "2025-02-24",
+   "source": "jackett"
+  },
+  {
+   "id": "podzemlje",
+   "name": "Podzemlje",
+   "domains": [
+    "podzemlje.net"
+   ],
+   "first_added": "2026-03-22",
+   "source": "jackett"
+  },
+  {
+   "id": "polishtorrent",
+   "name": "Polish Torrent (API)",
+   "domains": [
+    "polishtorrent.top"
+   ],
+   "first_added": "2024-03-15",
+   "source": "jackett"
+  },
+  {
+   "id": "polishtracker-api",
+   "name": "PolishTracker (API)",
+   "domains": [
+    "polishtracker.net",
+    "pte.nu"
+   ],
+   "first_added": "2022-09-19",
+   "source": "jackett"
+  },
+  {
+   "id": "pornolab",
+   "name": "PornoLab",
+   "domains": [
+    "pornolab.biz",
+    "pornolab.cc",
+    "pornolab.net"
+   ],
+   "first_added": "2019-12-04",
+   "source": "jackett"
+  },
+  {
+   "id": "pornorip",
+   "name": "Pornorip",
+   "domains": [
+    "pornorip.si"
+   ],
+   "first_added": "2020-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "pornotorrent",
+   "name": "PornoTorrent",
+   "domains": [
+    "net.br",
+    "pornotorrent.com.br",
+    "pornotorrent.eu"
+   ],
+   "first_added": "2021-09-28",
+   "source": "prowlarr"
+  },
+  {
+   "id": "pornrips",
+   "name": "PornRips",
+   "domains": [
+    "pornrips.to"
+   ],
+   "first_added": "2024-07-30",
+   "source": "jackett"
+  },
+  {
+   "id": "pornxlab",
+   "name": "PornXLab",
+   "domains": [
+    "pornxlab.com",
+    "ptorrents.com"
+   ],
+   "first_added": "2025-08-17",
+   "source": "jackett"
+  },
+  {
+   "id": "portugas-api",
+   "name": "Portugas (API)",
+   "domains": [
+    "portugas.org"
+   ],
+   "first_added": "2022-09-14",
+   "source": "jackett"
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "domains": [
+    "postman.i2p"
+   ],
+   "first_added": "2023-11-08",
+   "source": "jackett"
+  },
+  {
+   "id": "postman-api",
+   "name": "Postman (API)",
+   "domains": [
+    "postman.i2p"
+   ],
+   "first_added": "2025-08-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "PreToMe",
+   "name": "PreToMe",
+   "domains": [
+    "pretome.info"
+   ],
+   "first_added": "2015-07-25",
+   "source": "jackett"
+  },
+  {
+   "id": "PrivateHD",
+   "name": "PrivateHD",
+   "domains": [
+    "privatehd.to"
+   ],
+   "first_added": "2015-07-22",
+   "source": "jackett"
+  },
+  {
+   "id": "proaudiotorrents",
+   "name": "ProAudioTorrents",
+   "domains": [
+    "proaudiotorrents.org"
+   ],
+   "first_added": "2019-02-06",
+   "source": "jackett"
+  },
+  {
+   "id": "proporno",
+   "name": "ProPorno",
+   "domains": [
+    "proporno.org"
+   ],
+   "first_added": "2020-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "ptcafe",
+   "name": "PTCafe (咖啡)",
+   "domains": [
+    "ptcafe.club"
+   ],
+   "first_added": "2023-08-22",
+   "source": "jackett"
+  },
+  {
+   "id": "ptcafe-api",
+   "name": "PTCafe (咖啡) (API)",
+   "domains": [
+    "ptcafe.club"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "ptcc",
+   "name": "PTCC (我的PT)",
+   "domains": [
+    "mypt.cc"
+   ],
+   "first_added": "2026-02-03",
+   "source": "jackett"
+  },
+  {
+   "id": "pterclub",
+   "name": "PTerClub (PT之友俱乐部)",
+   "domains": [
+    "pterclub.com",
+    "pterclub.net"
+   ],
+   "first_added": "2020-04-01",
+   "source": "jackett"
+  },
+  {
+   "id": "ptfans",
+   "name": "PTFans",
+   "domains": [
+    "cusat.win",
+    "ptfans.cc"
+   ],
+   "first_added": "2024-08-27",
+   "source": "jackett"
+  },
+  {
+   "id": "ptfiles",
+   "name": "PTFiles",
+   "domains": [
+    "ptfiles.net"
+   ],
+   "first_added": "2017-03-01",
+   "source": "jackett"
+  },
+  {
+   "id": "ptgtk",
+   "name": "PT GTK",
+   "domains": [
+    "gtk.pw"
+   ],
+   "first_added": "2024-03-08",
+   "source": "jackett"
+  },
+  {
+   "id": "ptgtk-api",
+   "name": "PT GTK (API)",
+   "domains": [
+    "gtk.pw"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "pthome",
+   "name": "PThome",
+   "domains": [
+    "pthome.net"
+   ],
+   "first_added": "2019-03-02",
+   "source": "jackett"
+  },
+  {
+   "id": "ptitzmx",
+   "name": "PT分享站 (itzmx)",
+   "domains": [
+    "itzmx.com"
+   ],
+   "first_added": "2023-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "ptlgs",
+   "name": "PTLGS",
+   "domains": [
+    "ptlgs.org"
+   ],
+   "first_added": "2026-02-10",
+   "source": "jackett"
+  },
+  {
+   "id": "ptsbao",
+   "name": "PTSBAO (烧包)",
+   "domains": [
+    "ptsbao.club"
+   ],
+   "first_added": "2020-03-27",
+   "source": "jackett"
+  },
+  {
+   "id": "ptsbao-api",
+   "name": "PTSBAO (API)",
+   "domains": [
+    "ptsbao.club"
+   ],
+   "first_added": "2026-12-04",
+   "source": "prowlarr"
+  },
+  {
+   "id": "ptskit",
+   "name": "PTSKIT",
+   "domains": [
+    "ptskit.org"
+   ],
+   "first_added": "2025-08-08",
+   "source": "jackett"
+  },
+  {
+   "id": "ptskit-api",
+   "name": "PTSKIT (API)",
+   "domains": [
+    "ptskit.org"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "pttey",
+   "name": "PTTey",
+   "domains": [
+    "tey.cc"
+   ],
+   "first_added": "2026-02-20",
+   "source": "jackett"
+  },
+  {
+   "id": "pttime",
+   "name": "PTTime",
+   "domains": [
+    "pttime.org"
+   ],
+   "first_added": "2020-12-08",
+   "source": "jackett"
+  },
+  {
+   "id": "ptzone",
+   "name": "PTzone",
+   "domains": [
+    "ptzone.xyz"
+   ],
+   "first_added": "2026-02-09",
+   "source": "jackett"
+  },
+  {
+   "id": "ptzone-api",
+   "name": "PTzone (API)",
+   "domains": [
+    "ptzone.xyz"
+   ],
+   "first_added": "2026-09-28",
+   "source": "jackett"
+  },
+  {
+   "id": "punkshorror",
+   "name": "Punk's Horror Tracker",
+   "domains": [
+    "punck-tracker.net"
+   ],
+   "first_added": "2021-10-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "puntotorrent",
+   "name": "PuntoTorrent",
+   "domains": [
+    "puntotorrent.ch",
+    "puntotorrent.com"
+   ],
+   "first_added": "2018-01-17",
+   "source": "jackett"
+  },
+  {
+   "id": "pussytorrents",
+   "name": "PussyTorrents",
+   "domains": [
+    "pussytorrents.org"
+   ],
+   "first_added": "2020-04-07",
+   "source": "jackett"
+  },
+  {
+   "id": "putao",
+   "name": "PuTao (葡萄)",
+   "domains": [
+    "edu.cn"
+   ],
+   "first_added": "2021-11-14",
+   "source": "prowlarr"
+  },
+  {
+   "id": "pwtorrents",
+   "name": "PWTorrents",
+   "domains": [
+    "pwtorrents.net"
+   ],
+   "first_added": "2019-02-05",
+   "source": "jackett"
+  },
+  {
+   "id": "pwtorrents2fa",
+   "name": "PWTorrents2FA",
+   "domains": [
+    "pwtorrents.net"
+   ],
+   "first_added": "2026-07-15",
+   "source": "prowlarr"
+  },
+  {
+   "id": "qingwa",
+   "name": "Qingwa (青蛙)",
+   "domains": [
+    "qingwa.pro",
+    "qingwapt.com"
+   ],
+   "first_added": "2024-04-06",
+   "source": "jackett"
+  },
+  {
+   "id": "r3vwtf",
+   "name": "R3V WTF!",
+   "domains": [
+    "r3vuk.wtf"
+   ],
+   "first_added": "2019-07-21",
+   "source": "jackett"
+  },
+  {
+   "id": "racing4everyone-api",
+   "name": "Racing4Everyone (API)",
+   "domains": [
+    "racing4everyone.eu",
+    "racing4everyone.jp"
+   ],
+   "first_added": "2022-02-17",
+   "source": "prowlarr"
+  },
+  {
+   "id": "racing4us",
+   "name": "Racing4us",
+   "domains": [
+    "f1gp.site",
+    "f1gp.xyz",
+    "racing4us.site",
+    "sportz247.bar"
+   ],
+   "first_added": "2025-06-27",
+   "source": "jackett"
+  },
+  {
+   "id": "racingforme",
+   "name": "RacingForMe",
+   "domains": [
+    "racingfor.me"
+   ],
+   "first_added": "2019-02-25",
+   "source": "jackett"
+  },
+  {
+   "id": "railgunpt",
+   "name": "RailgunPT",
+   "domains": [
+    "bilibili.download"
+   ],
+   "first_added": "2025-04-12",
+   "source": "jackett"
+  },
+  {
+   "id": "railgunpt-api",
+   "name": "RailgunPT (API)",
+   "domains": [
+    "bilibili.download"
+   ],
+   "first_added": "2026-11-16",
+   "source": "jackett"
+  },
+  {
+   "id": "rainbowtracker",
+   "name": "Rainbow Tracker",
+   "domains": [
+    "gaytracker.ru"
+   ],
+   "first_added": "2020-07-19",
+   "source": "jackett"
+  },
+  {
+   "id": "rastastugan-api",
+   "name": "Rastastugan (API)",
+   "domains": [
+    "rastastugan.org"
+   ],
+   "first_added": "2025-03-17",
+   "source": "jackett"
+  },
+  {
+   "id": "Redacted",
+   "name": "Redacted",
+   "domains": [
+    "redacted.sh"
+   ],
+   "first_added": "2016-12-17",
+   "source": "jackett"
+  },
+  {
+   "id": "redangel",
+   "name": "Red Angel",
+   "domains": [
+    "red-angel.net"
+   ],
+   "first_added": "2026-11-03",
+   "source": "jackett"
+  },
+  {
+   "id": "redstartorrent",
+   "name": "Red Star Torrent",
+   "domains": [
+    "org.pl"
+   ],
+   "first_added": "2018-08-17",
+   "source": "jackett"
+  },
+  {
+   "id": "reelflix-api",
+   "name": "ReelFLiX (API)",
+   "domains": [
+    "legacyhd.org",
+    "reelflix.cc",
+    "reelflix.xyz"
+   ],
+   "first_added": "2021-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "RetroFlix",
+   "name": "RetroFlix",
+   "domains": [
+    "retroflix.net"
+   ],
+   "first_added": "2018-08-28",
+   "source": "jackett"
+  },
+  {
+   "id": "retromoviesclub-api",
+   "name": "RetroMoviesClub (API)",
+   "domains": [
+    "retro-movies.club"
+   ],
+   "first_added": "2026-03-30",
+   "source": "prowlarr"
+  },
+  {
+   "id": "retrotoon",
+   "name": "RetroToon",
+   "domains": [
+    "retrotoon.world"
+   ],
+   "first_added": "2026-05-12",
+   "source": "jackett"
+  },
+  {
+   "id": "RevoPeers",
+   "name": "RevoPeers",
+   "domains": [
+    "revopeers.me"
+   ],
+   "first_added": "2015-12-21",
+   "source": "jackett"
+  },
+  {
+   "id": "rgfootball",
+   "name": "RGFootball",
+   "domains": [
+    "rgfootball.net"
+   ],
+   "first_added": "2021-06-29",
+   "source": "jackett"
+  },
+  {
+   "id": "rintor",
+   "name": "RinTor",
+   "domains": [
+    "rintor.org"
+   ],
+   "first_added": "2020-03-26",
+   "source": "jackett"
+  },
+  {
+   "id": "rintornet",
+   "name": "RinTor.NeT",
+   "domains": [
+    "rintor.net"
+   ],
+   "first_added": "2020-09-07",
+   "source": "jackett"
+  },
+  {
+   "id": "riperam",
+   "name": "RiperAM",
+   "domains": [
+    "riper.online",
+    "riperam.org"
+   ],
+   "first_added": "2019-11-27",
+   "source": "jackett"
+  },
+  {
+   "id": "rockethd",
+   "name": "RocketHD (API)",
+   "domains": [
+    "r0k3t.li",
+    "rocket-hd.cc"
+   ],
+   "first_added": "2019-05-24",
+   "source": "jackett"
+  },
+  {
+   "id": "romanianmetaltorrents",
+   "name": "Romanian Metal Torrents",
+   "domains": [
+    "iplay.ro",
+    "stream.bike"
+   ],
+   "first_added": "2018-10-12",
+   "source": "jackett"
+  },
+  {
+   "id": "rousi-pro",
+   "name": "Rousi.pro",
+   "domains": [
+    "rousi.pro"
+   ],
+   "first_added": "2026-01-21",
+   "source": "jackett"
+  },
+  {
+   "id": "rudub",
+   "name": "RUDUB",
+   "domains": [
+    "rudub.bet",
+    "rudub.world"
+   ],
+   "first_added": "2019-07-23",
+   "source": "jackett"
+  },
+  {
+   "id": "rustorka",
+   "name": "Rustorka",
+   "domains": [
+    "rustorka.com"
+   ],
+   "first_added": "2020-01-13",
+   "source": "jackett"
+  },
+  {
+   "id": "rutor",
+   "name": "RuTor",
+   "domains": [
+    "6tor.org",
+    "ind-unblock.xyz",
+    "mrunblock.bond",
+    "new-rutor.org",
+    "nocensor.cloud",
+    "proxyportal.pw",
+    "root.yt",
+    "rutor.info",
+    "rutor.is",
+    "uk-unblock.pro",
+    "uk-unblock.xyz",
+    "unblocked.bar",
+    "unblocked.monster",
+    "unblocked.rest"
+   ],
+   "first_added": "2015-08-06",
+   "source": "jackett"
+  },
+  {
+   "id": "RuTracker",
+   "name": "RuTracker",
+   "domains": [
+    "rutracker.org"
+   ],
+   "first_added": "2017-01-05",
+   "source": "jackett"
+  },
+  {
+   "id": "rutracker-ru",
+   "name": "RuTracker.RU",
+   "domains": [
+    "rutracker.ru"
+   ],
+   "first_added": "2020-03-09",
+   "source": "jackett"
+  },
+  {
+   "id": "sagmire",
+   "name": "Sagmire",
+   "domains": [
+    "sagmire.org"
+   ],
+   "first_added": "2026-10-28",
+   "source": "jackett"
+  },
+  {
+   "id": "samaritano",
+   "name": "SAMARITANO (API)",
+   "domains": [
+    "samaritano.cc"
+   ],
+   "first_added": "2024-12-30",
+   "source": "jackett"
+  },
+  {
+   "id": "sapibr",
+   "name": "SAPIbr (API)",
+   "domains": [
+    "sapibr.com",
+    "tocashare.biz",
+    "tocashare.com"
+   ],
+   "first_added": "2024-01-19",
+   "source": "jackett"
+  },
+  {
+   "id": "sbpt",
+   "name": "SBPT",
+   "domains": [
+    "sbpt.link"
+   ],
+   "first_added": "2025-10-11",
+   "source": "jackett"
+  },
+  {
+   "id": "SceneHD",
+   "name": "SceneHD",
+   "domains": [
+    "scenehd.org"
+   ],
+   "first_added": "2018-11-09",
+   "source": "jackett"
+  },
+  {
+   "id": "scenerush",
+   "name": "SceneRush",
+   "domains": [
+    "scene-rush.com",
+    "scene-rush.pt"
+   ],
+   "first_added": "2018-12-02",
+   "source": "jackett"
+  },
+  {
+   "id": "scenetime-api",
+   "name": "SceneTime (API)",
+   "domains": [
+    "scenetime.com"
+   ],
+   "first_added": "2026-04-07",
+   "source": "jackett"
+  },
+  {
+   "id": "SecretCinema",
+   "name": "SecretCinema",
+   "domains": [
+    "secret-cinema.pw"
+   ],
+   "first_added": "2016-12-05",
+   "source": "jackett"
+  },
+  {
+   "id": "seedcore-api",
+   "name": "SeedCore (API)",
+   "domains": [
+    "rotorrent.info",
+    "seedcore.net"
+   ],
+   "first_added": "2026-01-23",
+   "source": "jackett"
+  },
+  {
+   "id": "seedfile",
+   "name": "SeedFile",
+   "domains": [
+    "seedfile.io",
+    "seedfile.ro"
+   ],
+   "first_added": "2019-06-29",
+   "source": "jackett"
+  },
+  {
+   "id": "seedpool-api",
+   "name": "seedpool (API)",
+   "domains": [
+    "seedpool.org"
+   ],
+   "first_added": "2024-08-24",
+   "source": "jackett"
+  },
+  {
+   "id": "selezen",
+   "name": "seleZen",
+   "domains": [
+    "selezen.club",
+    "selezen.net",
+    "selezen.org",
+    "selezen.site",
+    "selezen.top"
+   ],
+   "first_added": "2020-07-20",
+   "source": "jackett"
+  },
+  {
+   "id": "sewerpt",
+   "name": "SewerPT",
+   "domains": [
+    "sewerpt.com"
+   ],
+   "first_added": "2025-04-17",
+   "source": "prowlarr"
+  },
+  {
+   "id": "sextorrent-api",
+   "name": "SexTorrent (API)",
+   "domains": [
+    "myds.me"
+   ],
+   "first_added": "2025-11-01",
+   "source": "jackett"
+  },
+  {
+   "id": "sexypics",
+   "name": "Sexy-Pics",
+   "domains": [
+    "sexy-pics.us"
+   ],
+   "first_added": "2020-04-29",
+   "source": "jackett"
+  },
+  {
+   "id": "shadow-api",
+   "name": "Shadow (API)",
+   "domains": [
+    "vip3ra.org"
+   ],
+   "first_added": "2026-11-02",
+   "source": "jackett"
+  },
+  {
+   "id": "shadowbit",
+   "name": "Shadowbit",
+   "domains": [
+    "shadowbit.cc"
+   ],
+   "first_added": "2026-05-21",
+   "source": "jackett"
+  },
+  {
+   "id": "shakaw",
+   "name": "ShaKaw",
+   "domains": [
+    "shakaw.com.br"
+   ],
+   "first_added": "2025-10-17",
+   "source": "prowlarr"
+  },
+  {
+   "id": "shanaproject",
+   "name": "Shana Project",
+   "domains": [
+    "shanaproject.com"
+   ],
+   "first_added": "2022-05-08",
+   "source": "jackett"
+  },
+  {
+   "id": "shareisland-api",
+   "name": "Shareisland (API)",
+   "domains": [
+    "shareisland.org"
+   ],
+   "first_added": "2021-10-23",
+   "source": "jackett"
+  },
+  {
+   "id": "Shazbat",
+   "name": "Shazbat",
+   "domains": [
+    "shazbat.tube"
+   ],
+   "first_added": "2015-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "showrss",
+   "name": "showRSS",
+   "domains": [
+    "showrss.info"
+   ],
+   "first_added": "2015-06-25",
+   "source": "jackett"
+  },
+  {
+   "id": "showrss-yml",
+   "name": "showRSS",
+   "domains": [
+    "showrss.info"
+   ],
+   "first_added": "2021-12-30",
+   "source": "prowlarr"
+  },
+  {
+   "id": "siambit",
+   "name": "SiamBIT",
+   "domains": [
+    "bearbit.cc",
+    "bearbit.co",
+    "bearbit.org",
+    "siambit.io",
+    "siambit.me",
+    "thaibit.net"
+   ],
+   "first_added": "2019-05-15",
+   "source": "jackett"
+  },
+  {
+   "id": "Simurg",
+   "name": "Simurg",
+   "domains": [
+    "simurg.world"
+   ],
+   "first_added": "2026-08-06",
+   "source": "jackett"
+  },
+  {
+   "id": "siqi",
+   "name": "Siqi",
+   "domains": [
+    "si-qi.xyz"
+   ],
+   "first_added": "2026-02-09",
+   "source": "jackett"
+  },
+  {
+   "id": "skidrowrepack",
+   "name": "SkidrowRepack",
+   "domains": [
+    "skidrowrepack.com"
+   ],
+   "first_added": "2025-07-10",
+   "source": "jackett"
+  },
+  {
+   "id": "skipthecommercials-api",
+   "name": "SkipTheCommercials (API)",
+   "domains": [
+    "skipthecommercials.xyz",
+    "skipthecommericals.xyz"
+   ],
+   "first_added": "2021-10-24",
+   "source": "prowlarr"
+  },
+  {
+   "id": "sktorrent",
+   "name": "Sk-CzTorrent",
+   "domains": [
+    "sktorrent.eu"
+   ],
+   "first_added": "2017-09-15",
+   "source": "jackett"
+  },
+  {
+   "id": "sktorrent-org",
+   "name": "SkTorrent.org",
+   "domains": [
+    "sktorrent.org"
+   ],
+   "first_added": "2020-04-19",
+   "source": "jackett"
+  },
+  {
+   "id": "snowpt",
+   "name": "SnowPT",
+   "domains": [
+    "skyey2.com",
+    "skyeysnow.com"
+   ],
+   "first_added": "2020-02-10",
+   "source": "jackett"
+  },
+  {
+   "id": "sosulki",
+   "name": "sosulki",
+   "domains": [
+    "bosk.cc",
+    "hlom.ru",
+    "sosulki.com",
+    "sosulki.net"
+   ],
+   "first_added": "2020-03-11",
+   "source": "jackett"
+  },
+  {
+   "id": "soulvoice",
+   "name": "SoulVoice (聆音Club)",
+   "domains": [
+    "soulvoice.club"
+   ],
+   "first_added": "2020-05-04",
+   "source": "jackett"
+  },
+  {
+   "id": "soulvoice-api",
+   "name": "SoulVoice (聆音Club) (API)",
+   "domains": [
+    "soulvoice.club"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "SpeedApp",
+   "name": "SpeedApp",
+   "domains": [
+    "speedapp.io"
+   ],
+   "first_added": "2020-11-22",
+   "source": "jackett"
+  },
+  {
+   "id": "SpeedCD",
+   "name": "SpeedCD",
+   "domains": [
+    "speed.cd"
+   ],
+   "first_added": "2015-07-18",
+   "source": "jackett"
+  },
+  {
+   "id": "speedmasterhd",
+   "name": "Speedmaster HD",
+   "domains": [
+    "speedmaster-hd.net"
+   ],
+   "first_added": "2020-04-03",
+   "source": "jackett"
+  },
+  {
+   "id": "spiritofrevolution",
+   "name": "Spirit of Revolution",
+   "domains": [
+    "sor-next.org",
+    "sor-next.tk",
+    "sor-next.top"
+   ],
+   "first_added": "2020-03-05",
+   "source": "jackett"
+  },
+  {
+   "id": "sportscora",
+   "name": "SportsCora (API)",
+   "domains": [
+    "sportscora.com"
+   ],
+   "first_added": "2026-05-09",
+   "source": "jackett"
+  },
+  {
+   "id": "sportscult",
+   "name": "SportsCult",
+   "domains": [
+    "sportscult.org"
+   ],
+   "first_added": "2017-05-04",
+   "source": "jackett"
+  },
+  {
+   "id": "sportshd-api",
+   "name": "SportsHD (API)",
+   "domains": [
+    "sportshd.online"
+   ],
+   "first_added": "2026-11-30",
+   "source": "jackett"
+  },
+  {
+   "id": "springsunday",
+   "name": "SpringSunday",
+   "domains": [
+    "springsunday.net"
+   ],
+   "first_added": "2019-12-06",
+   "source": "jackett"
+  },
+  {
+   "id": "stellarwinds",
+   "name": "Stellarwinds",
+   "domains": [
+    "stellarwinds.me"
+   ],
+   "first_added": "2026-10-03",
+   "source": "jackett"
+  },
+  {
+   "id": "SubsPlease",
+   "name": "SubsPlease",
+   "domains": [
+    "subsplease.org"
+   ],
+   "first_added": "2021-01-17",
+   "source": "jackett"
+  },
+  {
+   "id": "sukebeinyaasi",
+   "name": "sukebei.nyaa.si",
+   "domains": [
+    "nyaa.lol",
+    "nyaa.mom",
+    "nyaa.si",
+    "nyaa.wiki"
+   ],
+   "first_added": "2018-04-06",
+   "source": "jackett"
+  },
+  {
+   "id": "superbits",
+   "name": "Superbits",
+   "domains": [
+    "superbits.cc",
+    "superbits.org"
+   ],
+   "first_added": "2017-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "swarmazon-api",
+   "name": "Swarmazon (API)",
+   "domains": [
+    "swarmazon.club"
+   ],
+   "first_added": "2022-11-19",
+   "source": "jackett"
+  },
+  {
+   "id": "TamilMV",
+   "name": "TamilMV",
+   "domains": [
+    "1tamilmv.fr"
+   ],
+   "first_added": "2026-11-03",
+   "source": "jackett"
+  },
+  {
+   "id": "tangpt",
+   "name": "TangPT (躺平)",
+   "domains": [
+    "tangpt.top"
+   ],
+   "first_added": "2026-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "tapochek",
+   "name": "Tapochek",
+   "domains": [
+    "tapochek.net"
+   ],
+   "first_added": "2019-05-02",
+   "source": "jackett"
+  },
+  {
+   "id": "tasmanit",
+   "name": "Tasmanit",
+   "domains": [
+    "tasmanit.es"
+   ],
+   "first_added": "2017-04-11",
+   "source": "jackett"
+  },
+  {
+   "id": "teamctgame",
+   "name": "Team CT Game",
+   "domains": [
+    "tctg.in",
+    "tctg.pm",
+    "teamctgame.co",
+    "teamctgame.xyz"
+   ],
+   "first_added": "2022-03-20",
+   "source": "jackett"
+  },
+  {
+   "id": "teamflix",
+   "name": "TeamFlix",
+   "domains": [
+    "teamflix.cc"
+   ],
+   "first_added": "2026-03-16",
+   "source": "jackett"
+  },
+  {
+   "id": "teamhd",
+   "name": "TeamHD",
+   "domains": [
+    "teamhd.org"
+   ],
+   "first_added": "2019-05-15",
+   "source": "jackett"
+  },
+  {
+   "id": "teamos",
+   "name": "TeamOS",
+   "domains": [
+    "teamos-hkrg.com",
+    "teamos.xyz"
+   ],
+   "first_added": "2019-07-19",
+   "source": "jackett"
+  },
+  {
+   "id": "thecrazyones",
+   "name": "The Crazy Ones",
+   "domains": [
+    "hopto.org"
+   ],
+   "first_added": "2022-03-08",
+   "source": "prowlarr"
+  },
+  {
+   "id": "theempire",
+   "name": "The Empire",
+   "domains": [
+    "theempire.click"
+   ],
+   "first_added": "2017-03-28",
+   "source": "jackett"
+  },
+  {
+   "id": "thefallingangels",
+   "name": "The Falling Angels",
+   "domains": [
+    "tfa.tf"
+   ],
+   "first_added": "2020-02-14",
+   "source": "jackett"
+  },
+  {
+   "id": "thegeeks",
+   "name": "The Geeks",
+   "domains": [
+    "thegeeks.click"
+   ],
+   "first_added": "2017-04-23",
+   "source": "jackett"
+  },
+  {
+   "id": "thekitchen",
+   "name": "The Kitchen",
+   "domains": [
+    "thekitchen.click"
+   ],
+   "first_added": "2025-01-27",
+   "source": "jackett"
+  },
+  {
+   "id": "theleachzone-api",
+   "name": "TheLeachZone (API)",
+   "domains": [
+    "tlz.digital",
+    "tlzdigital.com"
+   ],
+   "first_added": "2024-05-18",
+   "source": "jackett"
+  },
+  {
+   "id": "themixingbowl",
+   "name": "themixingbowl",
+   "domains": [
+    "themixingbowl.org",
+    "tmb.dj"
+   ],
+   "first_added": "2021-03-26",
+   "source": "jackett"
+  },
+  {
+   "id": "thenewfun",
+   "name": "The-New-Fun",
+   "domains": [
+    "spdns.eu",
+    "the-new-fun.com"
+   ],
+   "first_added": "2022-04-01",
+   "source": "prowlarr"
+  },
+  {
+   "id": "theoccult",
+   "name": "The Occult",
+   "domains": [
+    "theoccult.click"
+   ],
+   "first_added": "2017-04-23",
+   "source": "jackett"
+  },
+  {
+   "id": "theoldschool-api",
+   "name": "The Old School (API)",
+   "domains": [
+    "theoldschool.cc"
+   ],
+   "first_added": "2022-11-02",
+   "source": "jackett"
+  },
+  {
+   "id": "thepiratebay",
+   "name": "The Pirate Bay",
+   "domains": [
+    "5mins.eu",
+    "5mins.shop",
+    "abcproxy.org",
+    "mirrorbay.top",
+    "ninjaproxy1.com",
+    "onion.ly",
+    "pirate-proxy.africa",
+    "pirate-proxy.date",
+    "pirate-proxy.ink",
+    "pirate-proxy.ong",
+    "pirate-proxy.page",
+    "piratebay.army",
+    "piratebay.by",
+    "piratebay.live",
+    "piratebay.party",
+    "piratebayorg.net",
+    "piratebayproxy.live",
+    "piratehaven.xyz",
+    "piratenow.xyz",
+    "pirateproxy.live",
+    "pirateproxylive.org",
+    "piratetoday.xyz",
+    "proxifiedpiratebay.org",
+    "proxyninja.net",
+    "proxyninja.org",
+    "skynetcloud.site",
+    "thehiddenbay.com",
+    "thepiratebay.cloud",
+    "thepiratebay.host",
+    "thepiratebay.org",
+    "thepiratebay.party",
+    "thepiratebay.zone",
+    "thepiratebay0.org",
+    "thepiratebay10.org",
+    "thepiratebay10.xyz",
+    "thepiratebaye.org",
+    "thepirateproxy.net",
+    "tor2web.link",
+    "tor2web.to",
+    "torrentbay.st",
+    "tpb-proxy.xyz",
+    "tpb-visit.me",
+    "tpb.monster",
+    "tpb.one",
+    "tpb.party",
+    "tpb.re",
+    "tpb.surf",
+    "tpb.wtf",
+    "tpbproxy.click",
+    "tpirbay.site",
+    "tpirbay.top",
+    "tpirbay.xyz",
+    "ukpass.co",
+    "ukpiratebay.org",
+    "unblockninja.com",
+    "unlockedpiratebay.com"
+   ],
+   "first_added": "2015-04-15",
+   "source": "jackett"
+  },
+  {
+   "id": "theplace",
+   "name": "The Place",
+   "domains": [
+    "theplace.click"
+   ],
+   "first_added": "2017-04-23",
+   "source": "jackett"
+  },
+  {
+   "id": "therarbg",
+   "name": "TheRARBG",
+   "domains": [
+    "archivebay.online",
+    "ninjaproxy1.com",
+    "proxyninja.net",
+    "proxyninja.org",
+    "rarbg.club",
+    "t-pb.org",
+    "t-rb.org",
+    "themirror.wiki",
+    "therar.site",
+    "therarbg.com",
+    "therarbg.to",
+    "torrentbay.st",
+    "torrentlite.org",
+    "torrentsbay.org",
+    "unblockninja.com"
+   ],
+   "first_added": "2023-09-30",
+   "source": "jackett"
+  },
+  {
+   "id": "theshow",
+   "name": "The Show",
+   "domains": [
+    "theshow.click"
+   ],
+   "first_added": "2017-04-23",
+   "source": "jackett"
+  },
+  {
+   "id": "thevault",
+   "name": "The Vault",
+   "domains": [
+    "thevault.click"
+   ],
+   "first_added": "2017-04-23",
+   "source": "jackett"
+  },
+  {
+   "id": "thewordmusic",
+   "name": "The Word Music",
+   "domains": [
+    "thewordmusic.org"
+   ],
+   "first_added": "2026-09-27",
+   "source": "jackett"
+  },
+  {
+   "id": "thorhub-api",
+   "name": "Thor HUB (API)",
+   "domains": [
+    "thorhub.eu"
+   ],
+   "first_added": "2026-09-03",
+   "source": "jackett"
+  },
+  {
+   "id": "tjupt",
+   "name": "TJUPT (北洋园PT)",
+   "domains": [
+    "tjupt.org"
+   ],
+   "first_added": "2020-05-17",
+   "source": "jackett"
+  },
+  {
+   "id": "tlfbits",
+   "name": "TLFBits",
+   "domains": [
+    "eastgame.org"
+   ],
+   "first_added": "2020-01-03",
+   "source": "jackett"
+  },
+  {
+   "id": "tmghub",
+   "name": "TmGHuB",
+   "domains": [
+    "tmghub.org"
+   ],
+   "first_added": "2022-04-28",
+   "source": "jackett"
+  },
+  {
+   "id": "tokyotosho",
+   "name": "Tokyo Toshokan",
+   "domains": [
+    "ind-unblock.xyz",
+    "mrunblock.bond",
+    "nocensor.cloud",
+    "proxyportal.fun",
+    "proxyportal.pw",
+    "tokyo-tosho.net",
+    "tokyotosho.info",
+    "tokyotosho.se",
+    "uk-unblock.pro",
+    "uk-unblock.xyz",
+    "unblocked.bar",
+    "unblocked.monster",
+    "unblocked.rest"
+   ],
+   "first_added": "2017-05-04",
+   "source": "jackett"
+  },
+  {
+   "id": "Toloka",
+   "name": "Toloka",
+   "domains": [
+    "toloka.to"
+   ],
+   "first_added": "2019-06-30",
+   "source": "jackett"
+  },
+  {
+   "id": "tormac",
+   "name": "Tormac",
+   "domains": [
+    "tormac.org"
+   ],
+   "first_added": "2024-03-08",
+   "source": "jackett"
+  },
+  {
+   "id": "tornado",
+   "name": "Tornado",
+   "domains": [
+    "tornado.si"
+   ],
+   "first_added": "2023-01-15",
+   "source": "jackett"
+  },
+  {
+   "id": "torrent-heaven",
+   "name": "Torrent Heaven",
+   "domains": [
+    "torrentheaven.org"
+   ],
+   "first_added": "2016-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "torrent-pirat",
+   "name": "torrent-pirat",
+   "domains": [
+    "torrent-pirat.com"
+   ],
+   "first_added": "2020-03-12",
+   "source": "jackett"
+  },
+  {
+   "id": "torrent-turk",
+   "name": "TOrrent-tuRK",
+   "domains": [
+    "torrent-turk.co",
+    "torrent-turk.de",
+    "torrent-turk.org"
+   ],
+   "first_added": "2018-05-29",
+   "source": "jackett"
+  },
+  {
+   "id": "torrent9",
+   "name": "Torrent9",
+   "domains": [
+    "oxtorrent.me",
+    "torrent9.club",
+    "torrent9.fi",
+    "torrent9.fm",
+    "torrent9.gg",
+    "torrent9.is",
+    "torrent9.la",
+    "torrent9.li",
+    "torrent9.pl",
+    "torrent9.se",
+    "torrent9.to",
+    "torrent9.zone"
+   ],
+   "first_added": "2017-04-08",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentbd",
+   "name": "TorrentBD",
+   "domains": [
+    "torrentbd.com",
+    "torrentbd.net",
+    "torrentbd.org"
+   ],
+   "first_added": "2016-11-29",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentby",
+   "name": "torrent.by",
+   "domains": [
+    "torrent.by"
+   ],
+   "first_added": "2021-12-06",
+   "source": "prowlarr"
+  },
+  {
+   "id": "torrentbyte",
+   "name": "TorrentByte",
+   "domains": [
+    "torrentbyte.cc"
+   ],
+   "first_added": "2026-08-09",
+   "source": "jackett"
+  },
+  {
+   "id": "TorrentBytes",
+   "name": "TorrentBytes",
+   "domains": [
+    "torrentbytes.net"
+   ],
+   "first_added": "2015-07-30",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentccf",
+   "name": "TorrentCCF",
+   "domains": [
+    "et8.org"
+   ],
+   "first_added": "2017-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentclaw",
+   "name": "TorrentClaw",
+   "domains": [
+    "torrentclaw.com",
+    "torrentclaw.to"
+   ],
+   "first_added": "2026-05-19",
+   "source": "jackett"
+  },
+  {
+   "id": "TorrentDay",
+   "name": "TorrentDay",
+   "domains": [
+    "tday.love"
+   ],
+   "first_added": "2015-05-04",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentdd",
+   "name": "TorrentDD",
+   "domains": [
+    "torrentdd.com"
+   ],
+   "first_added": "2023-12-01",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentdownload",
+   "name": "TorrentDownload",
+   "domains": [
+    "mrunblock.bond",
+    "nocensor.cloud",
+    "torrentdownload.info",
+    "unblockit.download"
+   ],
+   "first_added": "2019-12-01",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentdownloads",
+   "name": "Torrent Downloads",
+   "domains": [
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "nocensor.cloud",
+    "proxyninja.net",
+    "proxyninja.org",
+    "torrentdownloads.info",
+    "torrentdownloads.me",
+    "torrentdownloads.pro",
+    "unblockit.download",
+    "unblockninja.com"
+   ],
+   "first_added": "2017-07-16",
+   "source": "jackett"
+  },
+  {
+   "id": "torrenteros-api",
+   "name": "Torrenteros (API)",
+   "domains": [
+    "torrenteros.org"
+   ],
+   "first_added": "2023-06-03",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentgalaxyclone",
+   "name": "TorrentGalaxyClone",
+   "domains": [
+    "torrentgalaxy.info",
+    "torrentgalaxy.one",
+    "torrentgalaxy.online",
+    "torrentgalaxy.space"
+   ],
+   "first_added": "2025-05-17",
+   "source": "jackett"
+  },
+  {
+   "id": "torrenthr-api",
+   "name": "TorrentHR (API)",
+   "domains": [
+    "torrenthr.org"
+   ],
+   "first_added": "2026-07-08",
+   "source": "prowlarr"
+  },
+  {
+   "id": "torrenting",
+   "name": "Torrenting",
+   "domains": [
+    "torrenting.com"
+   ],
+   "first_added": "2017-01-06",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentkitty",
+   "name": "TorrentKitty",
+   "domains": [
+    "torkitty.com",
+    "torrentkitty.app",
+    "torrentkitty.best",
+    "torrentkitty.cam",
+    "torrentkitty.ink",
+    "torrentkitty.io",
+    "torrentkitty.lol",
+    "torrentkitty.red",
+    "torrentkitty.se",
+    "torrentkitty.tv",
+    "torrentkitty.vip"
+   ],
+   "first_added": "2019-01-30",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentleech",
+   "name": "TorrentLeech",
+   "domains": [
+    "tleechreload.org",
+    "tlgetin.cc",
+    "torrentleech.cc",
+    "torrentleech.me",
+    "torrentleech.org"
+   ],
+   "first_added": "2015-04-25",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentlt",
+   "name": "Torrent.LT",
+   "domains": [
+    "torrent.ai",
+    "torrent.lt"
+   ],
+   "first_added": "2017-12-20",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentmasters",
+   "name": "TorrentMasters",
+   "domains": [
+    "torrentmasters.info",
+    "torrentmasters.org"
+   ],
+   "first_added": "2021-11-05",
+   "source": "prowlarr"
+  },
+  {
+   "id": "TorrentNetwork",
+   "name": "TorrentNetwork",
+   "domains": [
+    "tntracker.org"
+   ],
+   "first_added": "2016-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentproject2",
+   "name": "TorrentProject2",
+   "domains": [
+    "torrentbay.st",
+    "torrentproject.biz",
+    "torrentproject.cc",
+    "torrentproject.info",
+    "torrentproject.xyz",
+    "torrentproject2.com",
+    "torrentproject2.net",
+    "torrentproject2.org",
+    "torrentproject2.se"
+   ],
+   "first_added": "2019-02-20",
+   "source": "jackett"
+  },
+  {
+   "id": "TorrentsCSV",
+   "name": "TorrentsCSV",
+   "domains": [
+    "torrents-csv.com"
+   ],
+   "first_added": "2019-02-15",
+   "source": "jackett"
+  },
+  {
+   "id": "torrentsome",
+   "name": "Torrentsome",
+   "domains": [
+    "torrentsome260.com",
+    "torrentsome261.com",
+    "torrentsome262.com",
+    "torrentsome263.com",
+    "torrentsome264.com",
+    "torrentsome265.com",
+    "torrentsome266.com",
+    "torrentsome267.com",
+    "torrentsome268.com",
+    "torrentsome269.com",
+    "torrentsome270.com",
+    "torrentsome271.com",
+    "torrentsome272.com",
+    "torrentsome273.com",
+    "torrentsome274.com",
+    "torrentsome275.com",
+    "torrentsome276.com"
+   ],
+   "first_added": "2025-03-07",
+   "source": "prowlarr"
+  },
+  {
+   "id": "TorrentSyndikat",
+   "name": "TorrentSyndikat",
+   "domains": [
+    "torrent-syndikat.org"
+   ],
+   "first_added": "2016-09-07",
+   "source": "jackett"
+  },
+  {
+   "id": "torrenttip",
+   "name": "Torrenttip",
+   "domains": [
+    "torrenttip240.top",
+    "torrenttip241.top",
+    "torrenttip242.top",
+    "torrenttip243.top",
+    "torrenttip244.top",
+    "torrenttip245.top",
+    "torrenttip246.top",
+    "torrenttip247.top",
+    "torrenttip248.top",
+    "torrenttip249.top",
+    "torrenttip250.top",
+    "torrenttip251.top",
+    "torrenttip252.top",
+    "torrenttip253.top",
+    "torrenttip254.top",
+    "torrenttip255.top",
+    "torrenttip256.top"
+   ],
+   "first_added": "2025-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "torrenttrader",
+   "name": "Torrent Trader",
+   "domains": [
+    "the-torrent-trader.com"
+   ],
+   "first_added": "2023-11-04",
+   "source": "jackett"
+  },
+  {
+   "id": "totheglory",
+   "name": "ToTheGlory",
+   "domains": [
+    "totheglory.im"
+   ],
+   "first_added": "2016-12-10",
+   "source": "jackett"
+  },
+  {
+   "id": "totheglory2fa",
+   "name": "ToTheGlory2FA",
+   "domains": [
+    "totheglory.im"
+   ],
+   "first_added": "2020-07-27",
+   "source": "jackett"
+  },
+  {
+   "id": "tr4ker",
+   "name": "TR4KER",
+   "domains": [
+    "tr4ker.net"
+   ],
+   "first_added": "2026-06-03",
+   "source": "jackett"
+  },
+  {
+   "id": "trackerformers",
+   "name": "Trackerformers",
+   "domains": [
+    "trackerformers.org"
+   ],
+   "first_added": "2026-11-20",
+   "source": "jackett"
+  },
+  {
+   "id": "trackermk",
+   "name": "TrackerMK",
+   "domains": [
+    "trackermk.com"
+   ],
+   "first_added": "2023-08-03",
+   "source": "jackett"
+  },
+  {
+   "id": "trackerzero",
+   "name": "TrackerZero",
+   "domains": [
+    "trackerzero.it"
+   ],
+   "first_added": "2026-02-20",
+   "source": "prowlarr"
+  },
+  {
+   "id": "traht",
+   "name": "TrahT",
+   "domains": [
+    "traht.org"
+   ],
+   "first_added": "2022-10-17",
+   "source": "jackett"
+  },
+  {
+   "id": "trancetraffic",
+   "name": "TranceTraffic",
+   "domains": [
+    "trancetraffic.com"
+   ],
+   "first_added": "2016-12-27",
+   "source": "jackett"
+  },
+  {
+   "id": "trezzor",
+   "name": "TreZzoR",
+   "domains": [
+    "czech-server.com"
+   ],
+   "first_added": "2017-05-14",
+   "source": "jackett"
+  },
+  {
+   "id": "trezzorcookie",
+   "name": "TreZzoRCookie",
+   "domains": [
+    "czech-server.com"
+   ],
+   "first_added": "2023-05-27",
+   "source": "jackett"
+  },
+  {
+   "id": "tribalmixes",
+   "name": "TribalMixes",
+   "domains": [
+    "tribalmixes.com"
+   ],
+   "first_added": "2019-10-28",
+   "source": "jackett"
+  },
+  {
+   "id": "turkseed-api",
+   "name": "TurkSeed (API)",
+   "domains": [
+    "turkseed.com",
+    "turkseed.net"
+   ],
+   "first_added": "2024-04-29",
+   "source": "jackett"
+  },
+  {
+   "id": "turktorrent",
+   "name": "TurkTorrent",
+   "domains": [
+    "turktorrent.us",
+    "turktorrent1.in"
+   ],
+   "first_added": "2019-02-06",
+   "source": "jackett"
+  },
+  {
+   "id": "TVStore",
+   "name": "TVStore",
+   "domains": [
+    "tvstore.me"
+   ],
+   "first_added": "2019-02-22",
+   "source": "jackett"
+  },
+  {
+   "id": "u2",
+   "name": "U2",
+   "domains": [
+    "dmhy.org"
+   ],
+   "first_added": "2020-02-29",
+   "source": "jackett"
+  },
+  {
+   "id": "u3c3",
+   "name": "U3C3",
+   "domains": [
+    "25img.com",
+    "mnmnmnmnmn.com",
+    "u3c3.com",
+    "u3c3.in",
+    "u3c3.life",
+    "u3c3u3c3u3c3.com"
+   ],
+   "first_added": "2024-03-27",
+   "source": "jackett"
+  },
+  {
+   "id": "uatorrent",
+   "name": "UATorrent",
+   "domains": [
+    "uator.to"
+   ],
+   "first_added": "2026-10-27",
+   "source": "jackett"
+  },
+  {
+   "id": "ubits",
+   "name": "UBits",
+   "domains": [
+    "ubits.club"
+   ],
+   "first_added": "2023-05-02",
+   "source": "jackett"
+  },
+  {
+   "id": "uindex",
+   "name": "Uindex",
+   "domains": [
+    "uindex.org"
+   ],
+   "first_added": "2025-03-13",
+   "source": "jackett"
+  },
+  {
+   "id": "ultrabits-api",
+   "name": "Ultrabits (API)",
+   "domains": [
+    "ultrabits.org"
+   ],
+   "first_added": "2026-04-29",
+   "source": "jackett"
+  },
+  {
+   "id": "ultrahd",
+   "name": "UltraHD",
+   "domains": [
+    "ultrahd.net"
+   ],
+   "first_added": "2023-05-01",
+   "source": "jackett"
+  },
+  {
+   "id": "ultrahd-api",
+   "name": "UltraHD (API)",
+   "domains": [
+    "ultrahd.net"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "unbreakable",
+   "name": "Unbreakable",
+   "domains": [
+    "unbreakable5.eu"
+   ],
+   "first_added": "2026-06-19",
+   "source": "jackett"
+  },
+  {
+   "id": "unionfansub",
+   "name": "Union Fansub",
+   "domains": [
+    "unionfansub.com"
+   ],
+   "first_added": "2018-02-12",
+   "source": "jackett"
+  },
+  {
+   "id": "Uniotaku",
+   "name": "Uniotaku",
+   "domains": [
+    "uniotaku.com"
+   ],
+   "first_added": "2020-04-26",
+   "source": "jackett"
+  },
+  {
+   "id": "unlimitz",
+   "name": "Unlimitz",
+   "domains": [
+    "unlimitz.biz"
+   ],
+   "first_added": "2019-07-30",
+   "source": "jackett"
+  },
+  {
+   "id": "uploadcx",
+   "name": "upload.cx (API)",
+   "domains": [
+    "upload.cx"
+   ],
+   "first_added": "2023-10-04",
+   "source": "jackett"
+  },
+  {
+   "id": "upscalevault-api",
+   "name": "Upscale Vault (API)",
+   "domains": [
+    "upscalevault.com"
+   ],
+   "first_added": "2024-08-15",
+   "source": "jackett"
+  },
+  {
+   "id": "utopia",
+   "name": "UTOPIA (API)",
+   "domains": [
+    "utp.to"
+   ],
+   "first_added": "2023-05-24",
+   "source": "jackett"
+  },
+  {
+   "id": "uztracker",
+   "name": "UzTracker",
+   "domains": [
+    "uztracker.me",
+    "uztracker.net"
+   ],
+   "first_added": "2025-08-23",
+   "source": "jackett"
+  },
+  {
+   "id": "v3x",
+   "name": "V3X",
+   "domains": [
+    "v3x.club",
+    "v3x.tw"
+   ],
+   "first_added": "2026-08-21",
+   "source": "jackett"
+  },
+  {
+   "id": "vault-network",
+   "name": "Vault network",
+   "domains": [
+    "vault-network.net"
+   ],
+   "first_added": "2024-10-12",
+   "source": "jackett"
+  },
+  {
+   "id": "vc-lib",
+   "name": "VC-Lib",
+   "domains": [
+    "vclib.online"
+   ],
+   "first_added": "2026-07-09",
+   "source": "jackett"
+  },
+  {
+   "id": "vc-lib-api",
+   "name": "VC-Lib (API)",
+   "domains": [
+    "vclib.online"
+   ],
+   "first_added": "2026-10-14",
+   "source": "prowlarr"
+  },
+  {
+   "id": "vietmediaf",
+   "name": "VietMediaF",
+   "domains": [
+    "vietmediaf.store"
+   ],
+   "first_added": "2026-02-28",
+   "source": "jackett"
+  },
+  {
+   "id": "vsthouse",
+   "name": "VSTHouse",
+   "domains": [
+    "vsthouse.org",
+    "vsthouse.ru"
+   ],
+   "first_added": "2020-10-19",
+   "source": "prowlarr"
+  },
+  {
+   "id": "vstorrent",
+   "name": "VSTorrent",
+   "domains": [
+    "vstorrent.org"
+   ],
+   "first_added": "2023-05-28",
+   "source": "jackett"
+  },
+  {
+   "id": "vsttorrents",
+   "name": "VST Torrentz",
+   "domains": [
+    "looptorrent.net",
+    "vsttorrents.net",
+    "vsttorrentz.net"
+   ],
+   "first_added": "2020-10-11",
+   "source": "jackett"
+  },
+  {
+   "id": "whiteangel",
+   "name": "White Angel",
+   "domains": [
+    "white-angel.hu"
+   ],
+   "first_added": "2021-11-10",
+   "source": "jackett"
+  },
+  {
+   "id": "wihd",
+   "name": "World-In-HD",
+   "domains": [
+    "world-in-hd.net"
+   ],
+   "first_added": "2015-12-29",
+   "source": "jackett"
+  },
+  {
+   "id": "wintersakura",
+   "name": "WinterSakura",
+   "domains": [
+    "wintersakura.net"
+   ],
+   "first_added": "2023-07-31",
+   "source": "jackett"
+  },
+  {
+   "id": "world-of-tomorrow-api",
+   "name": "World-of-Tomorrow (API)",
+   "domains": [
+    "w-o-t.pro",
+    "world-of-tomorrow.eu",
+    "wotreworked.xyz"
+   ],
+   "first_added": "2026-10-22",
+   "source": "jackett"
+  },
+  {
+   "id": "world-torrent",
+   "name": "World-torrent",
+   "domains": [
+    "darkflix.cc",
+    "darkfox.cc",
+    "darkfox.my",
+    "darkfox.run",
+    "darkfox.store",
+    "darkfox.ws",
+    "darkfox4.cc",
+    "darkfox5.cc",
+    "darkfox6.cc",
+    "darkfox8.cc",
+    "officiel.cc",
+    "officiel.pw",
+    "oxtorrent.lat",
+    "oxtorrent.ml",
+    "oxtorrent.run",
+    "oxtorrent.store",
+    "oxtorrent.win",
+    "oxtorrent.ws",
+    "oxtorrent2.my",
+    "oxtorrent5.ws",
+    "oxtorrent8.cc",
+    "protege-liens.net",
+    "proxy-site.cc",
+    "proxy-site2.cc",
+    "rantop.my",
+    "rantop.org",
+    "rantop.xyz",
+    "sharkibox.cc",
+    "sharkibox.pw",
+    "sharkibox.run",
+    "sharkibox.store",
+    "sharkibox.ws",
+    "sharkibox1.cc",
+    "site-torrent.cc",
+    "site-torrent.com",
+    "torrent-p2p.cc",
+    "torrent-p2p.my",
+    "torrent-site.cc",
+    "torrent-site.com",
+    "torrent-site.my",
+    "torrent.onl",
+    "torrent911.lat",
+    "torrent911.pw",
+    "torrent911.run",
+    "torrent911.store",
+    "torrent911.wiki",
+    "torrent911.win",
+    "vidlox.my",
+    "vidlox.pw",
+    "vidlox.run",
+    "vidlox.store",
+    "vidlox.ws",
+    "vidlox5.cc",
+    "vidlox6.cc",
+    "vidlox7.cc",
+    "wikibox.my",
+    "wikibox.run",
+    "wikibox.store",
+    "wikibox.ws",
+    "wikibox3.cc",
+    "wikibox4.cc",
+    "wikibox5.cc",
+    "workino.cc",
+    "workino.pw",
+    "workino.run",
+    "workino.store",
+    "workino.ws",
+    "worldivx.cc",
+    "worldivx.pw",
+    "worldivx.run",
+    "worldivx.store",
+    "worldivx.ws",
+    "worldivx1.cc",
+    "ww1.fit"
+   ],
+   "first_added": "2020-03-12",
+   "source": "jackett"
+  },
+  {
+   "id": "xdy",
+   "name": "XDY (修道院)",
+   "domains": [
+    "xdypt.vip"
+   ],
+   "first_added": "2026-08-25",
+   "source": "jackett"
+  },
+  {
+   "id": "xdy-api",
+   "name": "XDY (修道院) (API)",
+   "domains": [
+    "xdypt.vip"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "xingtan",
+   "name": "Xingtan (杏坛)",
+   "domains": [
+    "xingtan.one"
+   ],
+   "first_added": "2026-05-14",
+   "source": "jackett"
+  },
+  {
+   "id": "xingwan",
+   "name": "Xingwan (星湾)",
+   "domains": [
+    "xingwan.cc"
+   ],
+   "first_added": "2026-02-17",
+   "source": "jackett"
+  },
+  {
+   "id": "xingyung",
+   "name": "Xingyung (星陨阁)",
+   "domains": [
+    "xingyungept.org"
+   ],
+   "first_added": "2026-02-10",
+   "source": "jackett"
+  },
+  {
+   "id": "xloli",
+   "name": "xloli",
+   "domains": [
+    "ilolicon.com",
+    "xloli.cc"
+   ],
+   "first_added": "2026-01-19",
+   "source": "jackett"
+  },
+  {
+   "id": "xloli-api",
+   "name": "xloli (API)",
+   "domains": [
+    "ilolicon.com",
+    "xloli.cc"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "XSpeeds",
+   "name": "XSpeeds",
+   "domains": [
+    "xspeeds.eu"
+   ],
+   "first_added": "2015-12-18",
+   "source": "jackett"
+  },
+  {
+   "id": "xtremebytes",
+   "name": "Xtreme Bytes",
+   "domains": [
+    "xtremebytes.net"
+   ],
+   "first_added": "2022-11-02",
+   "source": "jackett"
+  },
+  {
+   "id": "xwtclassics",
+   "name": "XWT-Classics",
+   "domains": [
+    "xwt-classics.net"
+   ],
+   "first_added": "2019-12-19",
+   "source": "jackett"
+  },
+  {
+   "id": "xwtclassics2fa",
+   "name": "XWT-Classics2FA",
+   "domains": [
+    "xwt-classics.net"
+   ],
+   "first_added": "2026-07-15",
+   "source": "prowlarr"
+  },
+  {
+   "id": "xwtorrents",
+   "name": "XWtorrents",
+   "domains": [
+    "xtremewrestlingtorrents.net"
+   ],
+   "first_added": "2019-02-05",
+   "source": "jackett"
+  },
+  {
+   "id": "xwtorrents2fa",
+   "name": "XWtorrents2FA",
+   "domains": [
+    "xtremewrestlingtorrents.net"
+   ],
+   "first_added": "2026-07-15",
+   "source": "prowlarr"
+  },
+  {
+   "id": "xxxclub",
+   "name": "XXXClub",
+   "domains": [
+    "xxxclub.cc",
+    "xxxclub.me",
+    "xxxclub.to"
+   ],
+   "first_added": "2023-04-01",
+   "source": "jackett"
+  },
+  {
+   "id": "xxxtor",
+   "name": "xxxtor",
+   "domains": [
+    "xxxtor.com",
+    "xxxtor.info",
+    "xxxtor.org"
+   ],
+   "first_added": "2020-03-05",
+   "source": "jackett"
+  },
+  {
+   "id": "yggreborn-api",
+   "name": "YggReborn (API)",
+   "domains": [
+    "yggreborn.org"
+   ],
+   "first_added": "2026-06-01",
+   "source": "jackett"
+  },
+  {
+   "id": "yts",
+   "name": "YTS",
+   "domains": [
+    "mrunblock.bond",
+    "ninjaproxy1.com",
+    "nocensor.cloud",
+    "proxyninja.net",
+    "proxyninja.org",
+    "torrentbay.st",
+    "torrentsbay.org",
+    "unblockit.download",
+    "unblockninja.com",
+    "yifystatus.com",
+    "yts.ag",
+    "yts.am",
+    "yts.bz",
+    "yts.gg",
+    "yts.lt",
+    "yts.mx",
+    "yts.pw",
+    "ytsproxies.com"
+   ],
+   "first_added": "2017-07-22",
+   "source": "jackett"
+  },
+  {
+   "id": "yuscene-api",
+   "name": "YUSCENE (API)",
+   "domains": [
+    "yu-scene.net"
+   ],
+   "first_added": "2024-12-26",
+   "source": "prowlarr"
+  },
+  {
+   "id": "zamundalife",
+   "name": "Zamunda LIFE",
+   "domains": [
+    "zamunda.life",
+    "zamunda.rip"
+   ],
+   "first_added": "2026-02-09",
+   "source": "jackett"
+  },
+  {
+   "id": "zappateers",
+   "name": "Zappateers",
+   "domains": [
+    "zappateers.com"
+   ],
+   "first_added": "2025-03-22",
+   "source": "jackett"
+  },
+  {
+   "id": "zenith",
+   "name": "Zenith",
+   "domains": [
+    "znth.cx"
+   ],
+   "first_added": "2026-05-28",
+   "source": "jackett"
+  },
+  {
+   "id": "zmpt",
+   "name": "ZmPT (织梦)",
+   "domains": [
+    "zmpt.cc"
+   ],
+   "first_added": "2023-01-13",
+   "source": "jackett"
+  },
+  {
+   "id": "zmpt-api",
+   "name": "ZmPT (织梦) (API)",
+   "domains": [
+    "zmpt.cc"
+   ],
+   "first_added": "2026-09-22",
+   "source": "jackett"
+  },
+  {
+   "id": "zootoons",
+   "name": "ZooToons",
+   "domains": [
+    "zootoons.org"
+   ],
+   "first_added": "2026-11-01",
+   "source": "jackett"
+  },
+  {
+   "id": "zrpt",
+   "name": "ZRPT (自然)",
+   "domains": [
+    "naturept.top",
+    "zrpt.cc"
+   ],
+   "first_added": "2026-02-17",
+   "source": "jackett"
+  },
+  {
+   "id": "ztracker",
+   "name": "Ztracker",
+   "domains": [
+    "ztracker.cc",
+    "ztracker.org"
+   ],
+   "first_added": "2017-03-07",
+   "source": "jackett"
+  },
+  {
+   "id": "zxxclub",
+   "name": "ZXX CLUB",
+   "domains": [
+    "zxxclub.com"
+   ],
+   "first_added": "2026-11-23",
+   "source": "jackett"
+  }
+ ]
+}
