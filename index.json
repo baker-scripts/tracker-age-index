@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "sources": {
-  "jackett": "0bd98622b4bb7f42ed1e930f77eccf63b7ea1c8c",
+  "jackett": "eab39667b04eba9498f532e40e78822467a259c6",
   "prowlarr": "b654d8d953398a6f7735bf57a0ef7420dff21d02"
  },
  "trackers": [
@@ -6200,6 +6200,7 @@
     "torrent911.store",
     "torrent911.wiki",
     "torrent911.win",
+    "vidlox.mom",
     "vidlox.my",
     "vidlox.pw",
     "vidlox.run",
