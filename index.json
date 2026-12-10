@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "sources": {
-  "jackett": "eab39667b04eba9498f532e40e78822467a259c6",
-  "prowlarr": "b654d8d953398a6f7735bf57a0ef7420dff21d02"
+  "jackett": "560b56c56231628a42eac43cece673e68bd084d9",
+  "prowlarr": "99add58c7e039705b5955f54f3960390155e235c"
  },
  "trackers": [
   {
@@ -567,7 +567,8 @@
    "id": "beload",
    "name": "Beload",
    "domains": [
-    "beload.org"
+    "beload.org",
+    "beload.pro"
    ],
    "first_added": "2023-10-30",
    "source": "jackett"
@@ -5693,7 +5694,6 @@
    "id": "torrentsome",
    "name": "Torrentsome",
    "domains": [
-    "torrentsome260.com",
     "torrentsome261.com",
     "torrentsome262.com",
     "torrentsome263.com",
@@ -5727,7 +5727,6 @@
    "id": "torrenttip",
    "name": "Torrenttip",
    "domains": [
-    "torrenttip240.top",
     "torrenttip241.top",
     "torrenttip242.top",
     "torrenttip243.top",
@@ -6195,6 +6194,7 @@
     "torrent-site.my",
     "torrent.onl",
     "torrent911.lat",
+    "torrent911.mom",
     "torrent911.pw",
     "torrent911.run",
     "torrent911.store",
