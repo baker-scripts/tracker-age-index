@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "sources": {
-  "jackett": "560b56c56231628a42eac43cece673e68bd084d9",
-  "prowlarr": "99add58c7e039705b5955f54f3960390155e235c"
+  "jackett": "6c070d6d379377fe178214497ab9cf64a216ad01",
+  "prowlarr": "9c97272eaa0b6fd5b622352aa4d94d128f728f0e"
  },
  "trackers": [
   {
@@ -269,6 +269,15 @@
     "amigos-share.club"
    ],
    "first_added": "2019-02-12",
+   "source": "jackett"
+  },
+  {
+   "id": "angel-of-liberty",
+   "name": "Angel-of-Liberty",
+   "domains": [
+    "angel-of-liberty.com"
+   ],
+   "first_added": "2026-12-11",
    "source": "jackett"
   },
   {
@@ -745,6 +754,15 @@
     "bj-share.me"
    ],
    "first_added": "2016-10-29",
+   "source": "jackett"
+  },
+  {
+   "id": "bluebirdhd",
+   "name": "BlueBird",
+   "domains": [
+    "bluebird-hd.org"
+   ],
+   "first_added": "2017-01-20",
    "source": "jackett"
   },
   {
@@ -6209,6 +6227,7 @@
     "vidlox5.cc",
     "vidlox6.cc",
     "vidlox7.cc",
+    "wikibox.mom",
     "wikibox.my",
     "wikibox.run",
     "wikibox.store",
@@ -6217,6 +6236,7 @@
     "wikibox4.cc",
     "wikibox5.cc",
     "workino.cc",
+    "workino.mom",
     "workino.pw",
     "workino.run",
     "workino.store",
