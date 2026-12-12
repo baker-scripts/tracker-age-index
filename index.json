@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "sources": {
-  "jackett": "6c070d6d379377fe178214497ab9cf64a216ad01",
+  "jackett": "1a479c021203593004a90971dd6062f315d70495",
   "prowlarr": "9c97272eaa0b6fd5b622352aa4d94d128f728f0e"
  },
  "trackers": [
@@ -3101,6 +3101,16 @@
    "source": "jackett"
   },
   {
+   "id": "magnetissimo",
+   "name": "Magnetissimo (Local DHT)",
+   "domains": [
+    "127.0.0.1",
+    "magnetissimo"
+   ],
+   "first_added": "2026-12-12",
+   "source": "jackett"
+  },
+  {
    "id": "magnetz",
    "name": "Magnetz",
    "domains": [
@@ -5056,7 +5066,7 @@
    "id": "TamilMV",
    "name": "TamilMV",
    "domains": [
-    "1tamilmv.fr"
+    "1tamilmv.de"
    ],
    "first_added": "2026-11-03",
    "source": "jackett"
@@ -6242,6 +6252,7 @@
     "workino.store",
     "workino.ws",
     "worldivx.cc",
+    "worldivx.mom",
     "worldivx.pw",
     "worldivx.run",
     "worldivx.store",
