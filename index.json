@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "sources": {
-  "jackett": "587dd40a40096f28344f1ce7ad11ee8059e03f32",
-  "prowlarr": "087e4e662a2bcf71e8d4e45c7bb35434b7f78a19"
+  "jackett": "3a8702de3a547554a4d7c0ecd8c4c80accc7fc99",
+  "prowlarr": "75ba54022917dce16f8e58e055744d455f61cb80"
  },
  "trackers": [
   {
@@ -4562,8 +4562,8 @@
     "rudub.bet",
     "rudub.world"
    ],
-   "first_added": "2019-07-23",
-   "source": "jackett"
+   "first_added": "2020-10-19",
+   "source": "prowlarr"
   },
   {
    "id": "rustorka",
@@ -5678,7 +5678,8 @@
    "name": "TorrentMasters",
    "domains": [
     "torrentmasters.info",
-    "torrentmasters.org"
+    "torrentmasters.org",
+    "torrentmasters.pro"
    ],
    "first_added": "2021-11-05",
    "source": "prowlarr"
