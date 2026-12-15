@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "sources": {
-  "jackett": "3a8702de3a547554a4d7c0ecd8c4c80accc7fc99",
-  "prowlarr": "75ba54022917dce16f8e58e055744d455f61cb80"
+  "jackett": "e3810036547e895f0042f21159eaba42ce54534f",
+  "prowlarr": "0afd421098be9e9971b2f6d8ae4c68a951ac7ab5"
  },
  "trackers": [
   {
@@ -324,6 +324,15 @@
    ],
    "first_added": "2015-06-28",
    "source": "jackett"
+  },
+  {
+   "id": "animecove-api",
+   "name": "AnimeCove (API)",
+   "domains": [
+    "animecove.moe"
+   ],
+   "first_added": "2026-12-14",
+   "source": "prowlarr"
   },
   {
    "id": "animelayer",
@@ -4556,16 +4565,6 @@
    "source": "jackett"
   },
   {
-   "id": "rudub",
-   "name": "RUDUB",
-   "domains": [
-    "rudub.bet",
-    "rudub.world"
-   ],
-   "first_added": "2020-10-19",
-   "source": "prowlarr"
-  },
-  {
    "id": "rustorka",
    "name": "Rustorka",
    "domains": [
@@ -6389,6 +6388,15 @@
     "xxxtor.org"
    ],
    "first_added": "2020-03-05",
+   "source": "jackett"
+  },
+  {
+   "id": "yemapt",
+   "name": "YemaPT",
+   "domains": [
+    "yemapt.org"
+   ],
+   "first_added": "2026-12-15",
    "source": "jackett"
   },
   {
