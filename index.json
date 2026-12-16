@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "sources": {
-  "jackett": "e3810036547e895f0042f21159eaba42ce54534f",
-  "prowlarr": "0afd421098be9e9971b2f6d8ae4c68a951ac7ab5"
+  "jackett": "59af8a7093f6ebbb51886edf1d62617452b64a42",
+  "prowlarr": "84efb4528e4121d43a692200a43c6be836dd8376"
  },
  "trackers": [
   {
