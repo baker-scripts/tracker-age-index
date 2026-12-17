@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "sources": {
-  "jackett": "59af8a7093f6ebbb51886edf1d62617452b64a42",
+  "jackett": "200fc9e71f4b54c12d2b391b7de2ce0fcea7aeb2",
   "prowlarr": "84efb4528e4121d43a692200a43c6be836dd8376"
  },
  "trackers": [
@@ -145,6 +145,15 @@
     "52pt.site"
    ],
    "first_added": "2020-01-01",
+   "source": "jackett"
+  },
+  {
+   "id": "97d",
+   "name": "97D",
+   "domains": [
+    "97d.org"
+   ],
+   "first_added": "2026-12-16",
    "source": "jackett"
   },
   {
@@ -2889,7 +2898,8 @@
    "domains": [
     "lesaloonv2-0.lol",
     "lesaloonv2-0.net",
-    "lesaloonv2-0.xyz"
+    "lesaloonv2-0.xyz",
+    "lsv3.net"
    ],
    "first_added": "2019-02-07",
    "source": "jackett"
@@ -4680,8 +4690,8 @@
    "source": "jackett"
   },
   {
-   "id": "SecretCinema",
-   "name": "SecretCinema",
+   "id": "secretcinema",
+   "name": "Secret Cinema",
    "domains": [
     "secret-cinema.pw"
    ],
@@ -5737,7 +5747,8 @@
     "torrentsome273.com",
     "torrentsome274.com",
     "torrentsome275.com",
-    "torrentsome276.com"
+    "torrentsome276.com",
+    "torrentsome277.com"
    ],
    "first_added": "2025-03-07",
    "source": "prowlarr"
@@ -5770,7 +5781,8 @@
     "torrenttip253.top",
     "torrenttip254.top",
     "torrenttip255.top",
-    "torrenttip256.top"
+    "torrenttip256.top",
+    "torrenttip257.top"
    ],
    "first_added": "2025-03-07",
    "source": "jackett"
