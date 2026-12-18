@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "sources": {
-  "jackett": "200fc9e71f4b54c12d2b391b7de2ce0fcea7aeb2",
-  "prowlarr": "84efb4528e4121d43a692200a43c6be836dd8376"
+  "jackett": "8a3f34769068c994b9c585c63206e1e2d63f15d7",
+  "prowlarr": "974842d4ef100dfdcec207ce08f76075c749168b"
  },
  "trackers": [
   {
@@ -1341,7 +1341,7 @@
     "deep-water.info"
    ],
    "first_added": "2026-11-01",
-   "source": "jackett"
+   "source": "prowlarr"
   },
   {
    "id": "deildu",
@@ -5732,7 +5732,6 @@
    "id": "torrentsome",
    "name": "Torrentsome",
    "domains": [
-    "torrentsome261.com",
     "torrentsome262.com",
     "torrentsome263.com",
     "torrentsome264.com",
@@ -5766,7 +5765,6 @@
    "id": "torrenttip",
    "name": "Torrenttip",
    "domains": [
-    "torrenttip241.top",
     "torrenttip242.top",
     "torrenttip243.top",
     "torrenttip244.top",
