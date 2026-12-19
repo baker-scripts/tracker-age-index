@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "sources": {
-  "jackett": "8a3f34769068c994b9c585c63206e1e2d63f15d7",
-  "prowlarr": "974842d4ef100dfdcec207ce08f76075c749168b"
+  "jackett": "9261788b5b985dc10bb8aebdb58768d827986c4a",
+  "prowlarr": "35a87d1c93a1f255313c631b4936b2cca287c531"
  },
  "trackers": [
   {
@@ -903,6 +903,7 @@
     "btmulu.digital",
     "btmulu.help",
     "btmulu.live",
+    "btmulu.net",
     "btmulu.one",
     "btmulu.pw",
     "btmulu.quest",
@@ -1333,15 +1334,6 @@
    ],
    "first_added": "2026-09-22",
    "source": "jackett"
-  },
-  {
-   "id": "deep-water-api",
-   "name": "Deep-Water (API)",
-   "domains": [
-    "deep-water.info"
-   ],
-   "first_added": "2026-11-01",
-   "source": "prowlarr"
   },
   {
    "id": "deildu",
@@ -5716,8 +5708,8 @@
     "torrentproject2.org",
     "torrentproject2.se"
    ],
-   "first_added": "2019-02-20",
-   "source": "jackett"
+   "first_added": "2020-10-19",
+   "source": "prowlarr"
   },
   {
    "id": "TorrentsCSV",
