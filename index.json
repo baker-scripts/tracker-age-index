@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "sources": {
-  "jackett": "9261788b5b985dc10bb8aebdb58768d827986c4a",
-  "prowlarr": "35a87d1c93a1f255313c631b4936b2cca287c531"
+  "jackett": "0fe470ece5029bfe2aa37b9fd371fb7581949182",
+  "prowlarr": "a38c03f80f5a9bdb48c2580712c7de380562bfa5"
  },
  "trackers": [
   {
@@ -251,7 +251,7 @@
     "aling.de"
    ],
    "first_added": "2025-10-11",
-   "source": "jackett"
+   "source": "prowlarr"
   },
   {
    "id": "alingpt-api",
@@ -260,7 +260,7 @@
     "aling.de"
    ],
    "first_added": "2026-09-22",
-   "source": "jackett"
+   "source": "prowlarr"
   },
   {
    "id": "AlphaRatio",
@@ -5695,23 +5695,6 @@
    "source": "jackett"
   },
   {
-   "id": "torrentproject2",
-   "name": "TorrentProject2",
-   "domains": [
-    "torrentbay.st",
-    "torrentproject.biz",
-    "torrentproject.cc",
-    "torrentproject.info",
-    "torrentproject.xyz",
-    "torrentproject2.com",
-    "torrentproject2.net",
-    "torrentproject2.org",
-    "torrentproject2.se"
-   ],
-   "first_added": "2020-10-19",
-   "source": "prowlarr"
-  },
-  {
    "id": "TorrentsCSV",
    "name": "TorrentsCSV",
    "domains": [
@@ -5802,15 +5785,6 @@
     "totheglory.im"
    ],
    "first_added": "2020-07-27",
-   "source": "jackett"
-  },
-  {
-   "id": "tr4ker",
-   "name": "TR4KER",
-   "domains": [
-    "tr4ker.net"
-   ],
-   "first_added": "2026-06-03",
    "source": "jackett"
   },
   {
