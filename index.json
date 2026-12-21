@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "sources": {
-  "jackett": "0fe470ece5029bfe2aa37b9fd371fb7581949182",
-  "prowlarr": "a38c03f80f5a9bdb48c2580712c7de380562bfa5"
+  "jackett": "5ade3cee6ff6dfd19d86bb7323122d46561f371c",
+  "prowlarr": "fe4d6710fa6dbd3eb620f83c5c6b13e3b53dec6b"
  },
  "trackers": [
   {
@@ -245,24 +245,6 @@
    "source": "jackett"
   },
   {
-   "id": "alingpt",
-   "name": "alingPT",
-   "domains": [
-    "aling.de"
-   ],
-   "first_added": "2025-10-11",
-   "source": "prowlarr"
-  },
-  {
-   "id": "alingpt-api",
-   "name": "alingPT (API)",
-   "domains": [
-    "aling.de"
-   ],
-   "first_added": "2026-09-22",
-   "source": "prowlarr"
-  },
-  {
    "id": "AlphaRatio",
    "name": "AlphaRatio",
    "domains": [
@@ -489,7 +471,7 @@
     "astratorrent.la"
    ],
    "first_added": "2026-09-22",
-   "source": "jackett"
+   "source": "prowlarr"
   },
   {
    "id": "audiences",
@@ -827,6 +809,15 @@
     "booktracker.org"
    ],
    "first_added": "2019-08-18",
+   "source": "jackett"
+  },
+  {
+   "id": "bookvault-api",
+   "name": "BookVault (API)",
+   "domains": [
+    "bookvault.cc"
+   ],
+   "first_added": "2026-12-21",
    "source": "jackett"
   },
   {
@@ -2688,12 +2679,14 @@
     "kickass.sh",
     "kickass.ws",
     "kickasshydra.dev",
+    "kickasskat.org",
     "kickasst.net",
     "kickasstorrent.cr",
     "kickasstorrents.bz",
     "kickasstorrents.id",
     "kkat.net",
     "kkickass.com",
+    "thekat.app",
     "thekat.cc",
     "thekat.nz",
     "thekat.se",
