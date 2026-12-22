@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "sources": {
-  "jackett": "5ade3cee6ff6dfd19d86bb7323122d46561f371c",
-  "prowlarr": "fe4d6710fa6dbd3eb620f83c5c6b13e3b53dec6b"
+  "jackett": "29cf14bf443964250e943b4566412e8dd0c37db9",
+  "prowlarr": "23615e3a2e1ac5dd049bb3495a2f5c3c81e9123a"
  },
  "trackers": [
   {
@@ -463,15 +463,6 @@
    ],
    "first_added": "2017-02-06",
    "source": "jackett"
-  },
-  {
-   "id": "astratorrent",
-   "name": "AstraTorrent",
-   "domains": [
-    "astratorrent.la"
-   ],
-   "first_added": "2026-09-22",
-   "source": "prowlarr"
   },
   {
    "id": "audiences",
@@ -4258,6 +4249,16 @@
     "pttime.org"
    ],
    "first_added": "2020-12-08",
+   "source": "jackett"
+  },
+  {
+   "id": "ptying",
+   "name": "PTYING (樱花)",
+   "domains": [
+    "us.kg",
+    "yinghuapt.top"
+   ],
+   "first_added": "2026-02-17",
    "source": "jackett"
   },
   {
