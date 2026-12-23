@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "sources": {
-  "jackett": "29cf14bf443964250e943b4566412e8dd0c37db9",
+  "jackett": "41ca48e6dfd7b2dfc7e5fb1bda903b5f0797deb2",
   "prowlarr": "23615e3a2e1ac5dd049bb3495a2f5c3c81e9123a"
  },
  "trackers": [
@@ -3874,6 +3874,15 @@
    "source": "jackett"
   },
   {
+   "id": "pepetorrent",
+   "name": "pepetorrent",
+   "domains": [
+    "pepetorrent.org"
+   ],
+   "first_added": "2026-12-23",
+   "source": "jackett"
+  },
+  {
    "id": "phoenixproject",
    "name": "Phoenix Project",
    "domains": [
@@ -4459,9 +4468,10 @@
    "source": "jackett"
   },
   {
-   "id": "RetroFlix",
+   "id": "retroflix",
    "name": "RetroFlix",
    "domains": [
+    "retroflix.club",
     "retroflix.net"
    ],
    "first_added": "2018-08-28",
@@ -4935,10 +4945,15 @@
    "source": "jackett"
   },
   {
-   "id": "SpeedApp",
+   "id": "speedapp",
    "name": "SpeedApp",
    "domains": [
-    "speedapp.io"
+    "icetorrent.org",
+    "myxz.eu",
+    "myxz.org",
+    "scenefz.me",
+    "speedapp.io",
+    "u-torrents.ro"
    ],
    "first_added": "2020-11-22",
    "source": "jackett"
@@ -5716,7 +5731,8 @@
     "torrentsome274.com",
     "torrentsome275.com",
     "torrentsome276.com",
-    "torrentsome277.com"
+    "torrentsome277.com",
+    "torrentsome278.com"
    ],
    "first_added": "2025-03-07",
    "source": "prowlarr"
@@ -5749,7 +5765,8 @@
     "torrenttip254.top",
     "torrenttip255.top",
     "torrenttip256.top",
-    "torrenttip257.top"
+    "torrenttip257.top",
+    "torrenttip258.top"
    ],
    "first_added": "2025-03-07",
    "source": "jackett"
