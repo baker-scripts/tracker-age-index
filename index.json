@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "sources": {
-  "jackett": "41ca48e6dfd7b2dfc7e5fb1bda903b5f0797deb2",
-  "prowlarr": "23615e3a2e1ac5dd049bb3495a2f5c3c81e9123a"
+  "jackett": "d9eda4ae90754698a304380c87bc71cd30adbf18",
+  "prowlarr": "c1756e4dc9ed73b3f3fcef1f2f6ff6ac7bf0db8f"
  },
  "trackers": [
   {
@@ -2300,6 +2300,18 @@
    "source": "jackett"
   },
   {
+   "id": "hdtorrents2fa",
+   "name": "HD-Torrents (2FA)",
+   "domains": [
+    "hd-torrents.me",
+    "hd-torrents.net",
+    "hd-torrents.org",
+    "hdts.ru"
+   ],
+   "first_added": "2026-12-23",
+   "source": "prowlarr"
+  },
+  {
    "id": "hdtorrentsit",
    "name": "HDTorrents.it (API)",
    "domains": [
@@ -3879,8 +3891,8 @@
    "domains": [
     "pepetorrent.org"
    ],
-   "first_added": "2026-12-23",
-   "source": "jackett"
+   "first_added": "2026-12-22",
+   "source": "prowlarr"
   },
   {
    "id": "phoenixproject",
@@ -5716,7 +5728,6 @@
    "id": "torrentsome",
    "name": "Torrentsome",
    "domains": [
-    "torrentsome262.com",
     "torrentsome263.com",
     "torrentsome264.com",
     "torrentsome265.com",
@@ -5750,7 +5761,6 @@
    "id": "torrenttip",
    "name": "Torrenttip",
    "domains": [
-    "torrenttip242.top",
     "torrenttip243.top",
     "torrenttip244.top",
     "torrenttip245.top",
@@ -6123,6 +6133,15 @@
     "vsttorrentz.net"
    ],
    "first_added": "2020-10-11",
+   "source": "jackett"
+  },
+  {
+   "id": "vultu",
+   "name": "vultu",
+   "domains": [
+    "vultu.org"
+   ],
+   "first_added": "2026-12-23",
    "source": "jackett"
   },
   {
