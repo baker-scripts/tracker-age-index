@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "sources": {
-  "jackett": "d9eda4ae90754698a304380c87bc71cd30adbf18",
-  "prowlarr": "c1756e4dc9ed73b3f3fcef1f2f6ff6ac7bf0db8f"
+  "jackett": "3802e401f3cc29c42d68fab38d09aad4c25129da",
+  "prowlarr": "c32bc145a2495dd647248b3abaaa21c3457b693c"
  },
  "trackers": [
   {
@@ -4237,24 +4237,6 @@
    "source": "prowlarr"
   },
   {
-   "id": "ptskit",
-   "name": "PTSKIT",
-   "domains": [
-    "ptskit.org"
-   ],
-   "first_added": "2025-08-08",
-   "source": "jackett"
-  },
-  {
-   "id": "ptskit-api",
-   "name": "PTSKIT (API)",
-   "domains": [
-    "ptskit.org"
-   ],
-   "first_added": "2026-09-22",
-   "source": "jackett"
-  },
-  {
    "id": "pttey",
    "name": "PTTey",
    "domains": [
@@ -5033,6 +5015,16 @@
     "springsunday.net"
    ],
    "first_added": "2019-12-06",
+   "source": "jackett"
+  },
+  {
+   "id": "stageabove-api",
+   "name": "StageAbove (API)",
+   "domains": [
+    "ptskit.org",
+    "stageabove.top"
+   ],
+   "first_added": "2026-12-24",
    "source": "jackett"
   },
   {
@@ -6187,6 +6179,7 @@
    "name": "World-torrent",
    "domains": [
     "darkfox.cc",
+    "darkfox.rocks",
     "darkfox.run",
     "darkfox.store",
     "darkfox.ws",
