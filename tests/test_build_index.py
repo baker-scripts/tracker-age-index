@@ -95,6 +95,22 @@ def test_registrable():
     assert bi.registrable("10.0.0.1") == "10.0.0.1"
 
 
+@pytest.mark.parametrize(
+    "suffix",
+    ["net.br", "org.pl", "edu.cn", "kiev.ua", "hopto.org", "bounceme.net", "us.kg", "myds.me", "spdns.eu"],
+)
+def test_registrable_keeps_site_label_on_shared_suffix(suffix):
+    assert bi.registrable(f"www.tracker.{suffix}") == f"tracker.{suffix}"
+
+
+@pytest.mark.parametrize(
+    ("host", "domain"),
+    [("www.example.pl", "example.pl"), ("www.kiev.com", "kiev.com"), ("www.tracker.edu.cn.net", "cn.net")],
+)
+def test_registrable_leaves_ordinary_domains(host, domain):
+    assert bi.registrable(host) == domain
+
+
 def test_norm_key():
     assert bi.norm_key("Beyond-HD") == bi.norm_key("BeyondHD") == "beyondhd"
 

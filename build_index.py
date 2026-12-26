@@ -37,7 +37,8 @@ MULTI_PART_SUFFIXES = frozenset(
     [
         "co.uk", "org.uk", "ac.uk", "me.uk", "com.au", "net.au", "org.au", "co.nz", "co.jp", "ne.jp",
         "or.jp", "com.br", "com.mx", "com.ar", "com.tr", "co.za", "co.in", "co.il", "com.cn", "com.hk",
-        "com.sg", "com.tw",
+        "com.sg", "com.tw", "net.br", "org.pl", "edu.cn", "kiev.ua",
+        "hopto.org", "bounceme.net", "us.kg", "myds.me", "spdns.eu",
     ]
 )  # fmt: skip
 URL_RE = re.compile(r"https?://[^\s'\",\]\)>]+")
