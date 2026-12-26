@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "sources": {
-  "jackett": "3802e401f3cc29c42d68fab38d09aad4c25129da",
-  "prowlarr": "c32bc145a2495dd647248b3abaaa21c3457b693c"
+  "jackett": "f29e29c23ad9b598ea98cd219b192ae2b898fdeb",
+  "prowlarr": "03c8a668f7a76e281b82156318f411568d913183"
  },
  "trackers": [
   {
@@ -1760,8 +1760,8 @@
    "domains": [
     "f1carreras.xyz"
    ],
-   "first_added": "2024-04-24",
-   "source": "jackett"
+   "first_added": "2024-04-25",
+   "source": "prowlarr"
   },
   {
    "id": "fanoin",
@@ -2102,8 +2102,8 @@
    "domains": [
     "hdbao.cc"
    ],
-   "first_added": "2025-03-08",
-   "source": "jackett"
+   "first_added": "2025-03-09",
+   "source": "prowlarr"
   },
   {
    "id": "hdbao-api",
@@ -2112,7 +2112,7 @@
     "hdbao.cc"
    ],
    "first_added": "2026-10-08",
-   "source": "jackett"
+   "source": "prowlarr"
   },
   {
    "id": "HDBitsApi",
@@ -3658,6 +3658,15 @@
    "source": "jackett"
   },
   {
+   "id": "novahd-api",
+   "name": "NovaHD (API)",
+   "domains": [
+    "nicept.net"
+   ],
+   "first_added": "2026-12-25",
+   "source": "jackett"
+  },
+  {
    "id": "nyaasi",
    "name": "Nyaa.si",
    "domains": [
@@ -5006,7 +5015,7 @@
     "sportshd.online"
    ],
    "first_added": "2026-11-30",
-   "source": "jackett"
+   "source": "prowlarr"
   },
   {
    "id": "springsunday",
@@ -5527,8 +5536,8 @@
    "domains": [
     "torrentbyte.cc"
    ],
-   "first_added": "2026-08-09",
-   "source": "jackett"
+   "first_added": "2026-08-10",
+   "source": "prowlarr"
   },
   {
    "id": "TorrentBytes",
@@ -6189,6 +6198,7 @@
     "officiel.cc",
     "officiel.pw",
     "oxtorrent.ml",
+    "oxtorrent.rocks",
     "oxtorrent.run",
     "oxtorrent.store",
     "oxtorrent.ws",
@@ -6221,6 +6231,7 @@
     "torrent911.store",
     "torrent911.wiki",
     "vidlox.mom",
+    "vidlox.rocks",
     "vidlox.run",
     "vidlox.store",
     "vidlox.ws",
