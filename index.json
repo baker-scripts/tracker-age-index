@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "sources": {
-  "jackett": "f29e29c23ad9b598ea98cd219b192ae2b898fdeb",
+  "jackett": "3d83d543c111d29053e6115f254a905ce0c0b0a5",
   "prowlarr": "03c8a668f7a76e281b82156318f411568d913183"
  },
  "trackers": [
@@ -20,7 +20,7 @@
    "name": "0day.kiev",
    "domains": [
     "0day.community",
-    "kiev.ua"
+    "0day.kiev.ua"
    ],
    "first_added": "2019-08-05",
    "source": "jackett"
@@ -42,20 +42,20 @@
    "id": "1337x",
    "name": "1337x",
    "domains": [
+    "1337x.abcproxy.org",
     "1337x.gd",
     "1337x.is",
+    "1337x.mrunblock.bond",
+    "1337x.ninjaproxy1.com",
+    "1337x.proxyninja.net",
+    "1337x.proxyninja.org",
     "1337x.so",
     "1337x.st",
     "1337x.to",
-    "abcproxy.org",
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "proxyninja.net",
-    "proxyninja.org",
-    "torrentbay.st",
-    "torrentsbay.org",
-    "unblockit.download",
-    "unblockninja.com",
+    "1337x.torrentbay.st",
+    "1337x.torrentsbay.org",
+    "1337x.unblockit.download",
+    "1337x.unblockninja.com",
     "x1337x.cc",
     "x1337x.eu",
     "x1337x.se",
@@ -1103,7 +1103,7 @@
    "id": "coastalcrew",
    "name": "Coastal-Music-Crew",
    "domains": [
-    "bounceme.net"
+    "coastal-crew.bounceme.net"
    ],
    "first_added": "2021-01-10",
    "source": "jackett"
@@ -1671,8 +1671,8 @@
    "name": "Explosiv-World",
    "domains": [
     "explosiv-world.biz",
-    "hopto.org",
     "torrent-explosiv.eu",
+    "torrent-explosiv.hopto.org",
     "torrent-explosiv.me"
    ],
    "first_added": "2023-06-18",
@@ -1682,13 +1682,13 @@
    "id": "extratorrent-st",
    "name": "ExtraTorrent.st",
    "domains": [
+    "extratorrent.mrunblock.bond",
+    "extratorrent.ninjaproxy1.com",
+    "extratorrent.nocensor.cloud",
+    "extratorrent.proxyninja.net",
+    "extratorrent.proxyninja.org",
     "extratorrent.st",
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "nocensor.cloud",
-    "proxyninja.net",
-    "proxyninja.org",
-    "unblockit.download"
+    "extratorrent.unblockit.download"
    ],
    "first_added": "2021-10-10",
    "source": "prowlarr"
@@ -1706,24 +1706,24 @@
    "id": "eztv",
    "name": "EZTV",
    "domains": [
-    "abcproxy.org",
+    "eztv.abcproxy.org",
     "eztv.ag",
     "eztv.ch",
     "eztv.io",
     "eztv.it",
     "eztv.li",
+    "eztv.mrunblock.bond",
+    "eztv.ninjaproxy1.com",
+    "eztv.nocensor.cloud",
+    "eztv.proxyninja.org",
     "eztv.re",
     "eztv.tf",
+    "eztv.unblockit.download",
+    "eztv.unblockninja.com",
     "eztv.wf",
     "eztv.yt",
     "eztv1.xyz",
-    "eztvx.to",
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "nocensor.cloud",
-    "proxyninja.org",
-    "unblockit.download",
-    "unblockninja.com"
+    "eztvx.to"
    ],
    "first_added": "2017-01-24",
    "source": "jackett"
@@ -1732,24 +1732,24 @@
    "id": "eztvl",
    "name": "EZTVL",
    "domains": [
-    "abcproxy.org",
+    "eztv.abcproxy.org",
     "eztv.ag",
     "eztv.ch",
     "eztv.io",
     "eztv.it",
     "eztv.li",
+    "eztv.mrunblock.bond",
+    "eztv.ninjaproxy1.com",
+    "eztv.nocensor.cloud",
+    "eztv.proxyninja.org",
     "eztv.re",
     "eztv.tf",
+    "eztv.unblockit.download",
+    "eztv.unblockninja.com",
     "eztv.wf",
     "eztv.yt",
     "eztv1.xyz",
-    "eztvx.to",
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "nocensor.cloud",
-    "proxyninja.org",
-    "unblockit.download",
-    "unblockninja.com"
+    "eztvx.to"
    ],
    "first_added": "2025-08-09",
    "source": "jackett"
@@ -2004,8 +2004,8 @@
    "id": "goldengate",
    "name": "Golden Gate (GG)",
    "domains": [
-    "bounceme.net",
-    "leo-test.store"
+    "leo-test.store",
+    "the-brothers.bounceme.net"
    ],
    "first_added": "2026-02-02",
    "source": "jackett"
@@ -2465,7 +2465,7 @@
    "id": "hudbt",
    "name": "HUDBT (蝴蝶)",
    "domains": [
-    "edu.cn"
+    "hust.edu.cn"
    ],
    "first_added": "2024-05-12",
    "source": "jackett"
@@ -2651,18 +2651,18 @@
    "id": "kickasstorrents-to",
    "name": "kickasstorrents.to",
    "domains": [
-    "abcproxy.org",
+    "kat.root.yt",
     "katcr.to",
+    "kickass.torrentbay.st",
+    "kickass.torrentsbay.org",
     "kickasstorrent.cr",
+    "kickasstorrents.abcproxy.org",
     "kickasstorrents.do",
+    "kickasstorrents.ninjaproxy1.com",
+    "kickasstorrents.proxyninja.net",
+    "kickasstorrents.proxyninja.org",
     "kickasstorrents.to",
-    "ninjaproxy1.com",
-    "proxyninja.net",
-    "proxyninja.org",
-    "root.yt",
-    "torrentbay.st",
-    "torrentsbay.org",
-    "unblockninja.com"
+    "kickasstorrents.unblockninja.com"
    ],
    "first_added": "2020-10-26",
    "source": "jackett"
@@ -2687,13 +2687,13 @@
     "kickasstorrent.cr",
     "kickasstorrents.bz",
     "kickasstorrents.id",
+    "kickasstorrents.unblockninja.com",
     "kkat.net",
     "kkickass.com",
     "thekat.app",
     "thekat.cc",
     "thekat.nz",
-    "thekat.se",
-    "unblockninja.com"
+    "thekat.se"
    ],
    "first_added": "2017-01-28",
    "source": "jackett"
@@ -2711,7 +2711,8 @@
    "id": "kinozal",
    "name": "Kinozal",
    "domains": [
-    "appspot.com",
+    "kinozal-guru.appspot.com",
+    "kinozal-tv.appspot.com",
     "kinozal.guru",
     "kinozal.me",
     "kinozal.tv"
@@ -2723,7 +2724,8 @@
    "id": "kinozal-magnet",
    "name": "Kinozal (M)",
    "domains": [
-    "appspot.com",
+    "kinozal-guru.appspot.com",
+    "kinozal-tv.appspot.com",
     "kinozal.guru",
     "kinozal.me",
     "kinozal.tv"
@@ -2923,18 +2925,18 @@
    "id": "limetorrents",
    "name": "LimeTorrents",
    "domains": [
-    "abcproxy.org",
+    "limetorrents.abcproxy.org",
     "limetorrents.fun",
     "limetorrents.lol",
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "nocensor.cloud",
-    "proxyninja.net",
-    "proxyninja.org",
-    "torrentbay.st",
-    "torrentsbay.org",
-    "unblockit.download",
-    "unblockninja.com"
+    "limetorrents.mrunblock.bond",
+    "limetorrents.ninjaproxy1.com",
+    "limetorrents.nocensor.cloud",
+    "limetorrents.proxyninja.net",
+    "limetorrents.proxyninja.org",
+    "limetorrents.torrentbay.st",
+    "limetorrents.torrentsbay.org",
+    "limetorrents.unblockit.download",
+    "limetorrents.unblockninja.com"
    ],
    "first_added": "2017-01-24",
    "source": "jackett"
@@ -3671,24 +3673,24 @@
    "name": "Nyaa.si",
    "domains": [
     "black-mirror.xyz",
-    "ind-unblock.xyz",
     "iss.ink",
-    "mrunblock.bond",
-    "nocensor.cloud",
+    "nyaa.ind-unblock.xyz",
     "nyaa.land",
     "nyaa.lol",
     "nyaa.media",
     "nyaa.mom",
+    "nyaa.mrunblock.bond",
+    "nyaa.nocensor.cloud",
+    "nyaa.proxyportal.fun",
+    "nyaa.proxyportal.pw",
+    "nyaa.root.yt",
     "nyaa.si",
+    "nyaa.uk-unblock.pro",
+    "nyaa.uk-unblock.xyz",
+    "nyaa.unblocked.bar",
+    "nyaa.unblockninja.com",
     "nyaa.wiki",
-    "proxyportal.fun",
-    "proxyportal.pw",
-    "root.yt",
-    "uk-unblock.pro",
-    "uk-unblock.xyz",
-    "unblocked.bar",
-    "unblocked.casa",
-    "unblockninja.com"
+    "unblocked.casa"
    ],
    "first_added": "2017-05-14",
    "source": "jackett"
@@ -4037,9 +4039,9 @@
    "id": "pornotorrent",
    "name": "PornoTorrent",
    "domains": [
-    "net.br",
     "pornotorrent.com.br",
-    "pornotorrent.eu"
+    "pornotorrent.eu",
+    "pornotorrent.net.br"
    ],
    "first_added": "2021-09-28",
    "source": "prowlarr"
@@ -4267,7 +4269,7 @@
    "id": "ptying",
    "name": "PTYING (樱花)",
    "domains": [
-    "us.kg",
+    "ying.us.kg",
     "yinghuapt.top"
    ],
    "first_added": "2026-02-17",
@@ -4323,7 +4325,7 @@
    "id": "putao",
    "name": "PuTao (葡萄)",
    "domains": [
-    "edu.cn"
+    "sjtu.edu.cn"
    ],
    "first_added": "2021-11-14",
    "source": "prowlarr"
@@ -4454,7 +4456,7 @@
    "id": "redstartorrent",
    "name": "Red Star Torrent",
    "domains": [
-    "org.pl"
+    "rstorrent.org.pl"
    ],
    "first_added": "2018-08-17",
    "source": "jackett"
@@ -4587,19 +4589,19 @@
    "name": "RuTor",
    "domains": [
     "6tor.org",
-    "ind-unblock.xyz",
-    "mrunblock.bond",
     "new-rutor.org",
-    "nocensor.cloud",
-    "proxyportal.pw",
-    "root.yt",
+    "rutor.ind-unblock.xyz",
     "rutor.info",
     "rutor.is",
-    "uk-unblock.pro",
-    "uk-unblock.xyz",
-    "unblocked.bar",
-    "unblocked.monster",
-    "unblocked.rest"
+    "rutor.mrunblock.bond",
+    "rutor.nocensor.cloud",
+    "rutor.proxyportal.pw",
+    "rutor.root.yt",
+    "rutor.uk-unblock.pro",
+    "rutor.uk-unblock.xyz",
+    "rutor.unblocked.bar",
+    "rutor.unblocked.monster",
+    "rutor.unblocked.rest"
    ],
    "first_added": "2015-08-06",
    "source": "jackett"
@@ -4752,7 +4754,7 @@
    "id": "sextorrent-api",
    "name": "SexTorrent (API)",
    "domains": [
-    "myds.me"
+    "sextorrent.myds.me"
    ],
    "first_added": "2025-11-01",
    "source": "jackett"
@@ -5165,7 +5167,7 @@
    "id": "thecrazyones",
    "name": "The Crazy Ones",
    "domains": [
-    "hopto.org"
+    "thecrazyones.hopto.org"
    ],
    "first_added": "2022-03-08",
    "source": "prowlarr"
@@ -5230,8 +5232,8 @@
    "id": "thenewfun",
    "name": "The-New-Fun",
    "domains": [
-    "spdns.eu",
-    "the-new-fun.com"
+    "the-new-fun.com",
+    "the-new-fun.spdns.eu"
    ],
    "first_added": "2022-04-01",
    "source": "prowlarr"
@@ -5260,9 +5262,7 @@
    "domains": [
     "5mins.eu",
     "5mins.shop",
-    "abcproxy.org",
     "mirrorbay.top",
-    "ninjaproxy1.com",
     "onion.ly",
     "pirate-proxy.africa",
     "pirate-proxy.date",
@@ -5281,14 +5281,17 @@
     "pirateproxylive.org",
     "piratetoday.xyz",
     "proxifiedpiratebay.org",
-    "proxyninja.net",
-    "proxyninja.org",
     "skynetcloud.site",
     "thehiddenbay.com",
+    "thepiratebay.abcproxy.org",
     "thepiratebay.cloud",
     "thepiratebay.host",
+    "thepiratebay.ninjaproxy1.com",
     "thepiratebay.org",
     "thepiratebay.party",
+    "thepiratebay.proxyninja.net",
+    "thepiratebay.torrentbay.st",
+    "thepiratebay.unblockninja.com",
     "thepiratebay.zone",
     "thepiratebay0.org",
     "thepiratebay10.org",
@@ -5297,12 +5300,13 @@
     "thepirateproxy.net",
     "tor2web.link",
     "tor2web.to",
-    "torrentbay.st",
     "tpb-proxy.xyz",
     "tpb-visit.me",
     "tpb.monster",
     "tpb.one",
     "tpb.party",
+    "tpb.proxyninja.net",
+    "tpb.proxyninja.org",
     "tpb.re",
     "tpb.surf",
     "tpb.wtf",
@@ -5312,7 +5316,6 @@
     "tpirbay.xyz",
     "ukpass.co",
     "ukpiratebay.org",
-    "unblockninja.com",
     "unlockedpiratebay.com"
    ],
    "first_added": "2015-04-15",
@@ -5332,20 +5335,20 @@
    "name": "TheRARBG",
    "domains": [
     "archivebay.online",
-    "ninjaproxy1.com",
-    "proxyninja.net",
-    "proxyninja.org",
     "rarbg.club",
+    "rarbg.ninjaproxy1.com",
+    "rarbg.proxyninja.net",
+    "rarbg.proxyninja.org",
+    "rarbg.torrentbay.st",
+    "rarbg.torrentsbay.org",
+    "rarbg.unblockninja.com",
     "t-pb.org",
     "t-rb.org",
     "themirror.wiki",
     "therar.site",
     "therarbg.com",
     "therarbg.to",
-    "torrentbay.st",
-    "torrentlite.org",
-    "torrentsbay.org",
-    "unblockninja.com"
+    "torrentlite.org"
    ],
    "first_added": "2023-09-30",
    "source": "jackett"
@@ -5417,19 +5420,19 @@
    "id": "tokyotosho",
    "name": "Tokyo Toshokan",
    "domains": [
-    "ind-unblock.xyz",
-    "mrunblock.bond",
-    "nocensor.cloud",
-    "proxyportal.fun",
-    "proxyportal.pw",
     "tokyo-tosho.net",
+    "tokyotosho.ind-unblock.xyz",
     "tokyotosho.info",
+    "tokyotosho.mrunblock.bond",
+    "tokyotosho.nocensor.cloud",
+    "tokyotosho.proxyportal.fun",
+    "tokyotosho.proxyportal.pw",
     "tokyotosho.se",
-    "uk-unblock.pro",
-    "uk-unblock.xyz",
-    "unblocked.bar",
-    "unblocked.monster",
-    "unblocked.rest"
+    "tokyotosho.uk-unblock.pro",
+    "tokyotosho.uk-unblock.xyz",
+    "tokyotosho.unblocked.bar",
+    "tokyotosho.unblocked.monster",
+    "tokyotosho.unblocked.rest"
    ],
    "first_added": "2017-05-04",
    "source": "jackett"
@@ -5589,10 +5592,10 @@
    "id": "torrentdownload",
    "name": "TorrentDownload",
    "domains": [
-    "mrunblock.bond",
-    "nocensor.cloud",
     "torrentdownload.info",
-    "unblockit.download"
+    "torrentdownload.mrunblock.bond",
+    "torrentdownload.nocensor.cloud",
+    "torrentdownload.unblockit.download"
    ],
    "first_added": "2019-12-01",
    "source": "jackett"
@@ -5601,16 +5604,16 @@
    "id": "torrentdownloads",
    "name": "Torrent Downloads",
    "domains": [
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "nocensor.cloud",
-    "proxyninja.net",
-    "proxyninja.org",
     "torrentdownloads.info",
     "torrentdownloads.me",
+    "torrentdownloads.mrunblock.bond",
+    "torrentdownloads.ninjaproxy1.com",
+    "torrentdownloads.nocensor.cloud",
     "torrentdownloads.pro",
-    "unblockit.download",
-    "unblockninja.com"
+    "torrentdownloads.proxyninja.net",
+    "torrentdownloads.proxyninja.org",
+    "torrentdownloads.unblockit.download",
+    "torrentdownloads.unblockninja.com"
    ],
    "first_added": "2017-07-16",
    "source": "jackett"
@@ -6238,6 +6241,7 @@
     "vidlox6.cc",
     "vidlox7.cc",
     "wikibox.mom",
+    "wikibox.rocks",
     "wikibox.run",
     "wikibox.store",
     "wikibox.ws",
@@ -6422,23 +6426,23 @@
    "id": "yts",
    "name": "YTS",
    "domains": [
-    "mrunblock.bond",
-    "ninjaproxy1.com",
-    "nocensor.cloud",
-    "proxyninja.net",
-    "proxyninja.org",
-    "torrentbay.st",
-    "torrentsbay.org",
-    "unblockit.download",
-    "unblockninja.com",
     "yifystatus.com",
     "yts.ag",
     "yts.am",
     "yts.bz",
     "yts.gg",
     "yts.lt",
+    "yts.mrunblock.bond",
     "yts.mx",
+    "yts.ninjaproxy1.com",
+    "yts.nocensor.cloud",
+    "yts.proxyninja.net",
+    "yts.proxyninja.org",
     "yts.pw",
+    "yts.torrentbay.st",
+    "yts.torrentsbay.org",
+    "yts.unblockit.download",
+    "yts.unblockninja.com",
     "ytsproxies.com"
    ],
    "first_added": "2017-07-22",
