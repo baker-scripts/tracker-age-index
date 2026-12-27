@@ -168,3 +168,12 @@ def test_cli_build_writes_json(repos, tmp_path):
         check=True,
     )
     assert json.loads(out.read_text())["trackers"]
+
+
+@pytest.mark.parametrize("host", ["kinozal-tv.appspot.com", "1337x.ninjaproxy1.com", "rutor.root.yt"])
+def test_registrable_keeps_site_label_on_shared_proxy_hosts(host):
+    assert bi.registrable(host) == host
+
+
+def test_registrable_leaves_two_trackers_of_one_owner_on_their_domain():
+    assert bi.registrable("u2.dmhy.org") == bi.registrable("share.dmhy.org") == "dmhy.org"
