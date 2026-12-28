@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "sources": {
-  "jackett": "3d83d543c111d29053e6115f254a905ce0c0b0a5",
-  "prowlarr": "03c8a668f7a76e281b82156318f411568d913183"
+  "jackett": "e4cda0f579fc35e8f92ab78b3adc34fc7cf5bec8",
+  "prowlarr": "3672a5a3f0536404e7346878cb7a982fe5be3964"
  },
  "trackers": [
   {
@@ -965,7 +965,8 @@
    "id": "c411",
    "name": "C411",
    "domains": [
-    "c411.org"
+    "c411.org",
+    "c411.tw"
    ],
    "first_added": "2026-01-03",
    "source": "jackett"
@@ -1703,67 +1704,6 @@
    "source": "jackett"
   },
   {
-   "id": "eztv",
-   "name": "EZTV",
-   "domains": [
-    "eztv.abcproxy.org",
-    "eztv.ag",
-    "eztv.ch",
-    "eztv.io",
-    "eztv.it",
-    "eztv.li",
-    "eztv.mrunblock.bond",
-    "eztv.ninjaproxy1.com",
-    "eztv.nocensor.cloud",
-    "eztv.proxyninja.org",
-    "eztv.re",
-    "eztv.tf",
-    "eztv.unblockit.download",
-    "eztv.unblockninja.com",
-    "eztv.wf",
-    "eztv.yt",
-    "eztv1.xyz",
-    "eztvx.to"
-   ],
-   "first_added": "2017-01-24",
-   "source": "jackett"
-  },
-  {
-   "id": "eztvl",
-   "name": "EZTVL",
-   "domains": [
-    "eztv.abcproxy.org",
-    "eztv.ag",
-    "eztv.ch",
-    "eztv.io",
-    "eztv.it",
-    "eztv.li",
-    "eztv.mrunblock.bond",
-    "eztv.ninjaproxy1.com",
-    "eztv.nocensor.cloud",
-    "eztv.proxyninja.org",
-    "eztv.re",
-    "eztv.tf",
-    "eztv.unblockit.download",
-    "eztv.unblockninja.com",
-    "eztv.wf",
-    "eztv.yt",
-    "eztv1.xyz",
-    "eztvx.to"
-   ],
-   "first_added": "2025-08-09",
-   "source": "jackett"
-  },
-  {
-   "id": "f1carreras-api",
-   "name": "F1Carreras (API)",
-   "domains": [
-    "f1carreras.xyz"
-   ],
-   "first_added": "2024-04-25",
-   "source": "prowlarr"
-  },
-  {
    "id": "fanoin",
    "name": "FANO.IN",
    "domains": [
@@ -2095,24 +2035,6 @@
    ],
    "first_added": "2019-02-12",
    "source": "jackett"
-  },
-  {
-   "id": "hdbao",
-   "name": "HDBao",
-   "domains": [
-    "hdbao.cc"
-   ],
-   "first_added": "2025-03-09",
-   "source": "prowlarr"
-  },
-  {
-   "id": "hdbao-api",
-   "name": "HDBao (API)",
-   "domains": [
-    "hdbao.cc"
-   ],
-   "first_added": "2026-10-08",
-   "source": "prowlarr"
   },
   {
    "id": "HDBitsApi",
@@ -3427,6 +3349,15 @@
     "myspleen.org"
    ],
    "first_added": "2016-12-09",
+   "source": "jackett"
+  },
+  {
+   "id": "myspleen-api",
+   "name": "MySpleen (API)",
+   "domains": [
+    "myspleen.org"
+   ],
+   "first_added": "2026-12-27",
    "source": "jackett"
   },
   {
@@ -4772,6 +4703,7 @@
    "id": "shadow-api",
    "name": "Shadow (API)",
    "domains": [
+    "shadow-hd.org",
     "vip3ra.org"
    ],
    "first_added": "2026-11-02",
@@ -5011,15 +4943,6 @@
    "source": "jackett"
   },
   {
-   "id": "sportshd-api",
-   "name": "SportsHD (API)",
-   "domains": [
-    "sportshd.online"
-   ],
-   "first_added": "2026-11-30",
-   "source": "prowlarr"
-  },
-  {
    "id": "springsunday",
    "name": "SpringSunday",
    "domains": [
@@ -5091,7 +5014,7 @@
    "id": "TamilMV",
    "name": "TamilMV",
    "domains": [
-    "1tamilmv.de"
+    "1tamilmv.nl"
    ],
    "first_added": "2026-11-03",
    "source": "jackett"
@@ -5534,15 +5457,6 @@
    "source": "prowlarr"
   },
   {
-   "id": "torrentbyte",
-   "name": "TorrentByte",
-   "domains": [
-    "torrentbyte.cc"
-   ],
-   "first_added": "2026-08-10",
-   "source": "prowlarr"
-  },
-  {
    "id": "TorrentBytes",
    "name": "TorrentBytes",
    "domains": [
@@ -5898,6 +5812,7 @@
    "id": "turktorrent",
    "name": "TurkTorrent",
    "domains": [
+    "turktorrent.net",
     "turktorrent.us",
     "turktorrent1.in"
    ],
@@ -6230,6 +6145,7 @@
     "torrent.onl",
     "torrent911.mom",
     "torrent911.pw",
+    "torrent911.rocks",
     "torrent911.run",
     "torrent911.store",
     "torrent911.wiki",
@@ -6254,6 +6170,7 @@
     "workino.ws",
     "worldivx.cc",
     "worldivx.mom",
+    "worldivx.rocks",
     "worldivx.run",
     "worldivx.store",
     "worldivx.ws",
