@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "sources": {
-  "jackett": "e4cda0f579fc35e8f92ab78b3adc34fc7cf5bec8",
-  "prowlarr": "3672a5a3f0536404e7346878cb7a982fe5be3964"
+  "jackett": "7c07d197d180b5a02400220845b72a04959fd422",
+  "prowlarr": "230d753a51a3a3766d2a3aca20d8359511626aea"
  },
  "trackers": [
   {
@@ -5646,7 +5646,6 @@
    "id": "torrentsome",
    "name": "Torrentsome",
    "domains": [
-    "torrentsome263.com",
     "torrentsome264.com",
     "torrentsome265.com",
     "torrentsome266.com",
@@ -5661,7 +5660,8 @@
     "torrentsome275.com",
     "torrentsome276.com",
     "torrentsome277.com",
-    "torrentsome278.com"
+    "torrentsome278.com",
+    "torrentsome279.com"
    ],
    "first_added": "2025-03-07",
    "source": "prowlarr"
@@ -5679,7 +5679,6 @@
    "id": "torrenttip",
    "name": "Torrenttip",
    "domains": [
-    "torrenttip243.top",
     "torrenttip244.top",
     "torrenttip245.top",
     "torrenttip246.top",
@@ -5694,7 +5693,8 @@
     "torrenttip255.top",
     "torrenttip256.top",
     "torrenttip257.top",
-    "torrenttip258.top"
+    "torrenttip258.top",
+    "torrenttip259.top"
    ],
    "first_added": "2025-03-07",
    "source": "jackett"
@@ -6131,6 +6131,7 @@
     "rantop.xyz",
     "sharkibox.cc",
     "sharkibox.mom",
+    "sharkibox.rocks",
     "sharkibox.run",
     "sharkibox.store",
     "sharkibox.ws",
@@ -6165,6 +6166,7 @@
     "wikibox4.cc",
     "workino.cc",
     "workino.mom",
+    "workino.rocks",
     "workino.run",
     "workino.store",
     "workino.ws",
