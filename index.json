@@ -1,20 +1,11 @@
 {
  "version": 1,
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "sources": {
-  "jackett": "7c07d197d180b5a02400220845b72a04959fd422",
-  "prowlarr": "230d753a51a3a3766d2a3aca20d8359511626aea"
+  "jackett": "fce469ffe1dbe71a2d15fce92c8921f1127b67bc",
+  "prowlarr": "ed76c8a33982323ed26881b330c68d103a95b83d"
  },
  "trackers": [
-  {
-   "id": "0dayfiles-api",
-   "name": "0DayFiles (API)",
-   "domains": [
-    "0dayfiles.net"
-   ],
-   "first_added": "2026-09-10",
-   "source": "jackett"
-  },
   {
    "id": "0daykiev",
    "name": "0day.kiev",
@@ -425,15 +416,6 @@
     "arabp2p.net"
    ],
    "first_added": "2020-04-21",
-   "source": "jackett"
-  },
-  {
-   "id": "arabscene",
-   "name": "ArabScene",
-   "domains": [
-    "arabscene.me"
-   ],
-   "first_added": "2026-01-16",
    "source": "jackett"
   },
   {
@@ -1006,15 +988,6 @@
    ],
    "first_added": "2022-07-20",
    "source": "prowlarr"
-  },
-  {
-   "id": "cathoderaytube",
-   "name": "Cathode-Ray.Tube",
-   "domains": [
-    "cathode-ray.tube"
-   ],
-   "first_added": "2021-08-26",
-   "source": "jackett"
   },
   {
    "id": "catorrent",
@@ -2015,15 +1988,6 @@
     "hd-czech.eu"
    ],
    "first_added": "2016-12-23",
-   "source": "jackett"
-  },
-  {
-   "id": "hd-unit3d-api",
-   "name": "HD-UNiT3D (API)",
-   "domains": [
-    "hd-united.vn"
-   ],
-   "first_added": "2022-10-07",
    "source": "jackett"
   },
   {
@@ -3132,15 +3096,6 @@
     "mejortorrent.eu"
    ],
    "first_added": "2018-06-22",
-   "source": "jackett"
-  },
-  {
-   "id": "mesevilag",
-   "name": "MeseVilág",
-   "domains": [
-    "mese-vilag.net"
-   ],
-   "first_added": "2020-11-15",
    "source": "jackett"
   },
   {
@@ -6429,16 +6384,6 @@
     "zootoons.org"
    ],
    "first_added": "2026-11-01",
-   "source": "jackett"
-  },
-  {
-   "id": "zrpt",
-   "name": "ZRPT (自然)",
-   "domains": [
-    "naturept.top",
-    "zrpt.cc"
-   ],
-   "first_added": "2026-02-17",
    "source": "jackett"
   },
   {
