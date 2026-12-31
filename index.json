@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "sources": {
-  "jackett": "fce469ffe1dbe71a2d15fce92c8921f1127b67bc",
+  "jackett": "44b985a046d9a92ab879c3076a8179d802c895cc",
   "prowlarr": "ed76c8a33982323ed26881b330c68d103a95b83d"
  },
  "trackers": [
@@ -142,7 +142,9 @@
    "id": "97d",
    "name": "97D",
    "domains": [
-    "97d.org"
+    "97d.org",
+    "cangshu02.cc",
+    "guale.cc"
    ],
    "first_added": "2026-12-16",
    "source": "jackett"
@@ -2790,7 +2792,7 @@
    "source": "jackett"
   },
   {
-   "id": "Libble",
+   "id": "libble",
    "name": "Libble",
    "domains": [
     "libble.me"
@@ -4969,7 +4971,7 @@
    "id": "TamilMV",
    "name": "TamilMV",
    "domains": [
-    "1tamilmv.nl"
+    "1tamilmv.ch"
    ],
    "first_added": "2026-11-03",
    "source": "jackett"
