@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "sources": {
-  "jackett": "44b985a046d9a92ab879c3076a8179d802c895cc",
+  "jackett": "615c744175e0b17acdf06f94ddd75e4e03b63fe4",
   "prowlarr": "ed76c8a33982323ed26881b330c68d103a95b83d"
  },
  "trackers": [
@@ -869,11 +869,13 @@
     "btmulu.digital",
     "btmulu.help",
     "btmulu.live",
+    "btmulu.mom",
     "btmulu.net",
     "btmulu.one",
     "btmulu.pw",
     "btmulu.quest",
-    "btmulu.work"
+    "btmulu.work",
+    "btmulu8.com"
    ],
    "first_added": "2024-07-30",
    "source": "jackett"
@@ -1842,6 +1844,15 @@
    "source": "jackett"
   },
   {
+   "id": "fyqtracker",
+   "name": "FYQ Tracker",
+   "domains": [
+    "fyq-tracker.net"
+   ],
+   "first_added": "2027-01-01",
+   "source": "jackett"
+  },
+  {
    "id": "g3minitr4ck3r-api",
    "name": "G3MINI TR4CK3R (API)",
    "domains": [
@@ -2649,6 +2660,15 @@
     "krazyzone.net"
    ],
    "first_added": "2021-12-10",
+   "source": "jackett"
+  },
+  {
+   "id": "krazyzone-api",
+   "name": "KrazyZone (API)",
+   "domains": [
+    "krazyzone.net"
+   ],
+   "first_added": "2027-01-01",
    "source": "jackett"
   },
   {
@@ -3551,7 +3571,8 @@
    "id": "novahd-api",
    "name": "NovaHD (API)",
    "domains": [
-    "nicept.net"
+    "nicept.net",
+    "novahd.top"
    ],
    "first_added": "2026-12-25",
    "source": "jackett"
@@ -4614,6 +4635,15 @@
     "seedpool.org"
    ],
    "first_added": "2024-08-24",
+   "source": "jackett"
+  },
+  {
+   "id": "seeduction",
+   "name": "Seeduction",
+   "domains": [
+    "seeduction.org"
+   ],
+   "first_added": "2027-01-01",
    "source": "jackett"
   },
   {
