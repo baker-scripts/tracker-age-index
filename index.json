@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "sources": {
-  "jackett": "615c744175e0b17acdf06f94ddd75e4e03b63fe4",
-  "prowlarr": "ed76c8a33982323ed26881b330c68d103a95b83d"
+  "jackett": "d138bd5f48fb39cec94f76f7afb61797b060b3ac",
+  "prowlarr": "298e8733747acfeb5e4a9e195fb66745a18915df"
  },
  "trackers": [
   {
@@ -992,6 +992,15 @@
    ],
    "first_added": "2022-07-20",
    "source": "prowlarr"
+  },
+  {
+   "id": "cathoderaytube",
+   "name": "Cathode-Ray.Tube",
+   "domains": [
+    "cathode-ray.tube"
+   ],
+   "first_added": "2021-08-26",
+   "source": "jackett"
   },
   {
    "id": "catorrent",
